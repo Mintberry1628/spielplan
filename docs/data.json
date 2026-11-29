@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T01:53:37.490277+00:00",
+  "generatedAt": "2026-11-29T11:32:02.247989+00:00",
   "timezone": "Europe/Berlin",
   "isSample": false,
   "favoriteTeams": [
@@ -259,22 +259,7 @@
         "known": false
       },
       "prediction": {
-        "available": true,
-        "outcome": "Sieg RB Leipzig",
-        "scoreline": "1:2",
-        "confidence": 0.4,
-        "probs": {
-          "home": 0.3,
-          "draw": 0.3,
-          "away": 0.4
-        },
-        "reasons": [
-          "Freiburgs Form zuletzt schwankend",
-          "Leipzig mit starker Offensive",
-          "Freiburgs Heimstärke wird herausgefordert"
-        ],
-        "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-11-28T11:23:06.692743+00:00"
+        "available": false
       }
     },
     {
