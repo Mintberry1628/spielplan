@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T02:27:58.855530+00:00",
+  "generatedAt": "2026-11-30T12:58:08.754772+00:00",
   "timezone": "Europe/Berlin",
   "isSample": false,
   "favoriteTeams": [
@@ -988,7 +988,22 @@
         "known": false
       },
       "prediction": {
-        "available": false
+        "available": true,
+        "outcome": "Sieg Heim",
+        "scoreline": "2:1",
+        "confidence": 0.55,
+        "probs": {
+          "home": 0.55,
+          "draw": 0.25,
+          "away": 0.2
+        },
+        "reasons": [
+          "Freiburg hat Heimstärke",
+          "Hoffenheim zeigt Formschwankungen",
+          "Direkter Vergleich spricht leicht für Freiburg"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generatedAt": "2026-11-30T12:58:07.754393+00:00"
       }
     },
     {
