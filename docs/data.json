@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T05:32:51.543132+00:00",
+  "generatedAt": "2026-12-02T01:16:39.732429+00:00",
   "timezone": "Europe/Berlin",
   "isSample": false,
   "favoriteTeams": [
@@ -8,186 +8,6 @@
     "Bosnien"
   ],
   "matches": [
-    {
-      "id": "fd-565866",
-      "competition": "Bundesliga",
-      "competitionStage": "11. Spieltag",
-      "dateLocal": "2026-11-28",
-      "kickoff": "2026-11-28T15:30:00+01:00",
-      "kickoffKnown": true,
-      "status": "finished",
-      "minute": null,
-      "home": {
-        "name": "1. FC Köln",
-        "short": "KOE",
-        "crest": "https://crests.football-data.org/1.png",
-        "score": 5
-      },
-      "away": {
-        "name": "SV 07 Elversberg",
-        "short": "ELV",
-        "crest": "https://crests.football-data.org/719.png",
-        "score": 0
-      },
-      "tv": {
-        "known": true,
-        "channels": [
-          "Sky"
-        ],
-        "free": false,
-        "note": "Konferenz auf DAZN"
-      },
-      "odds": {
-        "known": false
-      },
-      "prediction": {
-        "available": false
-      }
-    },
-    {
-      "id": "fd-565867",
-      "competition": "Bundesliga",
-      "competitionStage": "11. Spieltag",
-      "dateLocal": "2026-11-28",
-      "kickoff": "2026-11-28T15:30:00+01:00",
-      "kickoffKnown": true,
-      "status": "finished",
-      "minute": null,
-      "home": {
-        "name": "1. FSV Mainz 05",
-        "short": "M05",
-        "crest": "https://crests.football-data.org/15.png",
-        "score": 2
-      },
-      "away": {
-        "name": "1. FC Union Berlin",
-        "short": "UNB",
-        "crest": "https://crests.football-data.org/28.png",
-        "score": 1
-      },
-      "tv": {
-        "known": true,
-        "channels": [
-          "Sky"
-        ],
-        "free": false,
-        "note": "Konferenz auf DAZN"
-      },
-      "odds": {
-        "known": false
-      },
-      "prediction": {
-        "available": false
-      }
-    },
-    {
-      "id": "fd-565868",
-      "competition": "Bundesliga",
-      "competitionStage": "11. Spieltag",
-      "dateLocal": "2026-11-28",
-      "kickoff": "2026-11-28T15:30:00+01:00",
-      "kickoffKnown": true,
-      "status": "finished",
-      "minute": null,
-      "home": {
-        "name": "SC Paderborn 07",
-        "short": "SCP",
-        "crest": "https://crests.football-data.org/29.png",
-        "score": 8
-      },
-      "away": {
-        "name": "FC Schalke 04",
-        "short": "S04",
-        "crest": "https://crests.football-data.org/6.png",
-        "score": 1
-      },
-      "tv": {
-        "known": true,
-        "channels": [
-          "Sky"
-        ],
-        "free": false,
-        "note": "Konferenz auf DAZN"
-      },
-      "odds": {
-        "known": false
-      },
-      "prediction": {
-        "available": false
-      }
-    },
-    {
-      "id": "fd-565874",
-      "competition": "Bundesliga",
-      "competitionStage": "11. Spieltag",
-      "dateLocal": "2026-11-28",
-      "kickoff": "2026-11-28T15:30:00+01:00",
-      "kickoffKnown": true,
-      "status": "finished",
-      "minute": null,
-      "home": {
-        "name": "Hamburger SV",
-        "short": "HSV",
-        "crest": "https://crests.football-data.org/7.png",
-        "score": 0
-      },
-      "away": {
-        "name": "FC Bayern München",
-        "short": "FCB",
-        "crest": "https://crests.football-data.org/5.png",
-        "score": 0
-      },
-      "tv": {
-        "known": true,
-        "channels": [
-          "Sky"
-        ],
-        "free": false,
-        "note": "Konferenz auf DAZN"
-      },
-      "odds": {
-        "known": false
-      },
-      "prediction": {
-        "available": false
-      }
-    },
-    {
-      "id": "fd-565870",
-      "competition": "Bundesliga",
-      "competitionStage": "11. Spieltag",
-      "dateLocal": "2026-11-28",
-      "kickoff": "2026-11-28T18:30:00+01:00",
-      "kickoffKnown": true,
-      "status": "finished",
-      "minute": null,
-      "home": {
-        "name": "VfB Stuttgart",
-        "short": "VFB",
-        "crest": "https://crests.football-data.org/10.png",
-        "score": 2
-      },
-      "away": {
-        "name": "Eintracht Frankfurt",
-        "short": "SGE",
-        "crest": "https://crests.football-data.org/19.png",
-        "score": 2
-      },
-      "tv": {
-        "known": true,
-        "channels": [
-          "Sky"
-        ],
-        "free": false,
-        "note": null
-      },
-      "odds": {
-        "known": false
-      },
-      "prediction": {
-        "available": false
-      }
-    },
     {
       "id": "fd-565873",
       "competition": "Bundesliga",
@@ -303,49 +123,33 @@
       "dateLocal": "2026-12-01",
       "kickoff": "2026-12-01T18:00:00+01:00",
       "kickoffKnown": true,
-      "status": "scheduled",
+      "status": "finished",
       "minute": null,
       "home": {
         "name": "VfB Stuttgart",
         "short": "Stuttgart",
         "crest": "https://i.imgur.com/v0tkpNx.png",
-        "score": null
+        "score": 2
       },
       "away": {
         "name": "Dynamo Dresden",
         "short": "Dresden",
         "crest": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Logo_SG_Dynamo_Dresden_neu.svg/960px-Logo_SG_Dynamo_Dresden_neu.svg.png",
-        "score": null
+        "score": 1
       },
       "tv": {
         "known": true,
         "channels": [
-          "RTL",
           "Sky"
         ],
-        "free": true,
-        "note": null
+        "free": false,
+        "note": "ausgewählte Spiele frei im ZDF/ARD/Sat.1"
       },
       "odds": {
         "known": false
       },
       "prediction": {
-        "available": true,
-        "outcome": "Sieg VfB Stuttgart",
-        "scoreline": "3:1",
-        "confidence": 0.65,
-        "probs": {
-          "home": 0.65,
-          "draw": 0.2,
-          "away": 0.15
-        },
-        "reasons": [
-          "Stuttgart in starker Form, besonders zuhause",
-          "Dynamo Dresden mit Schwächen in der Defensive",
-          "VfB Stuttgart hat die höhere individuelle Qualität"
-        ],
-        "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-01T05:32:38.819054+00:00"
+        "available": false
       }
     },
     {
@@ -355,19 +159,19 @@
       "dateLocal": "2026-12-01",
       "kickoff": "2026-12-01T18:00:00+01:00",
       "kickoffKnown": true,
-      "status": "scheduled",
+      "status": "finished",
       "minute": null,
       "home": {
         "name": "Holstein Kiel",
         "short": "Kiel",
         "crest": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Holstein_Kiel_Logo.svg/330px-Holstein_Kiel_Logo.svg.png",
-        "score": null
+        "score": 5
       },
       "away": {
         "name": "1. FC Köln",
         "short": "Köln",
         "crest": "https://upload.wikimedia.org/wikipedia/commons/0/01/1._FC_Koeln_Logo_2014%E2%80%93.svg",
-        "score": null
+        "score": 2
       },
       "tv": {
         "known": true,
@@ -375,28 +179,13 @@
           "Sky"
         ],
         "free": false,
-        "note": null
+        "note": "ausgewählte Spiele frei im ZDF/ARD/Sat.1"
       },
       "odds": {
         "known": false
       },
       "prediction": {
-        "available": true,
-        "outcome": "Sieg Holstein Kiel",
-        "scoreline": "1:0",
-        "confidence": 0.55,
-        "probs": {
-          "home": 0.55,
-          "draw": 0.3,
-          "away": 0.15
-        },
-        "reasons": [
-          "Kiel in guter Form in der 2. Bundesliga",
-          "Köln kämpft in der 1. Bundesliga um den Klassenerhalt",
-          "Heimvorteil für Kiel im Pokal"
-        ],
-        "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-01T05:32:40.453337+00:00"
+        "available": false
       }
     },
     {
@@ -406,49 +195,33 @@
       "dateLocal": "2026-12-01",
       "kickoff": "2026-12-01T20:45:00+01:00",
       "kickoffKnown": true,
-      "status": "scheduled",
+      "status": "finished",
       "minute": null,
       "home": {
         "name": "FC Bayern München",
         "short": "Bayern",
         "crest": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Logo_FC_Bayern_M%C3%BCnchen_%282002%E2%80%932017%29.svg",
-        "score": null
+        "score": 6
       },
       "away": {
         "name": "Hertha BSC",
         "short": "Hertha",
         "crest": "https://i.imgur.com/apFwbYZ.png",
-        "score": null
+        "score": 1
       },
       "tv": {
         "known": true,
         "channels": [
-          "RTL",
           "Sky"
         ],
-        "free": true,
-        "note": null
+        "free": false,
+        "note": "ausgewählte Spiele frei im ZDF/ARD/Sat.1"
       },
       "odds": {
         "known": false
       },
       "prediction": {
-        "available": true,
-        "outcome": "Sieg FC Bayern München",
-        "scoreline": "3:0",
-        "confidence": 0.8,
-        "probs": {
-          "home": 0.8,
-          "draw": 0.15,
-          "away": 0.05
-        },
-        "reasons": [
-          "FC Bayern ist klarer Favorit aufgrund der individuellen Klasse und der breiteren Kaderbreite.",
-          "Hertha BSC kämpft in der Liga und hat aktuell nicht die Form, um gegen Bayern zu bestehen.",
-          "Der Heimvorteil im heimischen Stadion spricht deutlich für den FC Bayern."
-        ],
-        "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-01T05:32:42.255727+00:00"
+        "available": false
       }
     },
     {
@@ -458,19 +231,19 @@
       "dateLocal": "2026-12-01",
       "kickoff": "2026-12-01T20:45:00+01:00",
       "kickoffKnown": true,
-      "status": "scheduled",
+      "status": "finished",
       "minute": null,
       "home": {
         "name": "Borussia Mönchengladbach",
         "short": "Gladbach",
         "crest": "https://i.imgur.com/KSIk0Eu.png",
-        "score": null
+        "score": 1
       },
       "away": {
         "name": "SV Darmstadt 98",
         "short": "Darmstadt",
         "crest": "https://upload.wikimedia.org/wikipedia/commons/e/e5/SV_Darmstadt_98_Logo.svg",
-        "score": null
+        "score": 2
       },
       "tv": {
         "known": true,
@@ -478,28 +251,13 @@
           "Sky"
         ],
         "free": false,
-        "note": null
+        "note": "ausgewählte Spiele frei im ZDF/ARD/Sat.1"
       },
       "odds": {
         "known": false
       },
       "prediction": {
-        "available": true,
-        "outcome": "Sieg Borussia Mönchengladbach",
-        "scoreline": "3:1",
-        "confidence": 0.65,
-        "probs": {
-          "home": 0.65,
-          "draw": 0.2,
-          "away": 0.15
-        },
-        "reasons": [
-          "Gladbach ist in der Liga stabiler und heimstark.",
-          "Darmstadt kämpft mit Verletzungssorgen und Auswärtsschwäche.",
-          "Pokal-Überraschungen sind möglich, aber die Favoritenrolle liegt klar bei Gladbach."
-        ],
-        "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-01T05:32:43.887983+00:00"
+        "available": false
       }
     },
     {
@@ -954,20 +712,20 @@
       "prediction": {
         "available": true,
         "outcome": "Sieg Heim",
-        "scoreline": "2:1",
+        "scoreline": "1:0",
         "confidence": 0.55,
         "probs": {
           "home": 0.55,
-          "draw": 0.25,
-          "away": 0.2
+          "draw": 0.3,
+          "away": 0.15
         },
         "reasons": [
-          "Freiburg hat Heimstärke",
-          "Hoffenheim zeigt Formschwankungen",
-          "Direkter Vergleich spricht leicht für Freiburg"
+          "Freiburg zu Hause stark",
+          "Hoffenheim auswärts schwach",
+          "Beide Teams in ähnlicher Form"
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-11-30T12:58:07.754393+00:00"
+        "generatedAt": "2026-12-02T01:16:35.327826+00:00"
       }
     },
     {
@@ -1108,7 +866,22 @@
         "known": false
       },
       "prediction": {
-        "available": false
+        "available": true,
+        "outcome": "Sieg Borussia Dortmund",
+        "scoreline": "1:2",
+        "confidence": 0.4,
+        "probs": {
+          "home": 0.3,
+          "draw": 0.3,
+          "away": 0.4
+        },
+        "reasons": [
+          "Schalke 04 kämpft um den Klassenerhalt und zeigt inkonsistente Leistungen.",
+          "Borussia Dortmund ist in der oberen Tabellenhälfte etabliert und hat mehr individuelle Klasse.",
+          "Die Auswärtsform von Dortmund ist solide, auch wenn sie zu Hause stärker sind."
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generatedAt": "2026-12-02T01:16:37.013192+00:00"
       }
     },
     {
@@ -1145,7 +918,22 @@
         "known": false
       },
       "prediction": {
-        "available": false
+        "available": true,
+        "outcome": "Sieg VfB Stuttgart",
+        "scoreline": "1:2",
+        "confidence": 0.45,
+        "probs": {
+          "home": 0.25,
+          "draw": 0.3,
+          "away": 0.45
+        },
+        "reasons": [
+          "Stuttgart in starker Form und deutlich höherer Tabellenplatz",
+          "Elversberg kämpft um den Klassenerhalt und hat zuletzt schwächelt",
+          "Stuttgarts Offensivstärke spricht für Auswärtstor(e)"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generatedAt": "2026-12-02T01:16:38.732147+00:00"
       }
     },
     {
