@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T03:56:21.089151+00:00",
+  "generatedAt": "2026-12-04T14:21:47.940632+00:00",
   "timezone": "Europe/Berlin",
   "isSample": false,
   "favoriteTeams": [
@@ -539,7 +539,22 @@
         "known": false
       },
       "prediction": {
-        "available": false
+        "available": true,
+        "outcome": "Sieg Heim",
+        "scoreline": "2:1",
+        "confidence": 0.55,
+        "probs": {
+          "home": 0.55,
+          "draw": 0.25,
+          "away": 0.2
+        },
+        "reasons": [
+          "Freiburg heimstark und in guter Form",
+          "Hoffenheim auswärts anfällig",
+          "Direkter Vergleich spricht für Freiburg"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generatedAt": "2026-12-04T14:21:46.940269+00:00"
       }
     },
     {
@@ -1233,8 +1248,7 @@
       "tv": {
         "known": true,
         "channels": [
-          "Sky",
-          "DAZN"
+          "Sky"
         ],
         "free": false,
         "note": null
@@ -1285,8 +1299,7 @@
       "tv": {
         "known": true,
         "channels": [
-          "Sky",
-          "DAZN"
+          "Sky"
         ],
         "free": false,
         "note": null
@@ -1439,8 +1452,7 @@
       "tv": {
         "known": true,
         "channels": [
-          "Sky",
-          "DAZN"
+          "Sky"
         ],
         "free": false,
         "note": null
@@ -1491,8 +1503,7 @@
       "tv": {
         "known": true,
         "channels": [
-          "Sky",
-          "DAZN"
+          "Sky"
         ],
         "free": false,
         "note": null
@@ -1543,8 +1554,7 @@
       "tv": {
         "known": true,
         "channels": [
-          "Sky",
-          "DAZN"
+          "Sky"
         ],
         "free": false,
         "note": null
