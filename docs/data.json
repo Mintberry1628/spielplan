@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T14:21:47.940632+00:00",
+  "generatedAt": "2026-12-04T22:19:41.468076+00:00",
   "timezone": "Europe/Berlin",
   "isSample": false,
   "favoriteTeams": [
@@ -303,19 +303,19 @@
       "dateLocal": "2026-12-04",
       "kickoff": "2026-12-04T20:30:00+01:00",
       "kickoffKnown": true,
-      "status": "scheduled",
+      "status": "finished",
       "minute": null,
       "home": {
         "name": "FC Bayern München",
         "short": "FCB",
         "crest": "https://crests.football-data.org/5.png",
-        "score": null
+        "score": 1
       },
       "away": {
         "name": "SC Paderborn 07",
         "short": "SCP",
         "crest": "https://crests.football-data.org/29.png",
-        "score": null
+        "score": 0
       },
       "tv": {
         "known": true,
@@ -329,22 +329,7 @@
         "known": false
       },
       "prediction": {
-        "available": true,
-        "outcome": "Sieg FC Bayern München",
-        "scoreline": "4:0",
-        "confidence": 0.9,
-        "probs": {
-          "home": 0.9,
-          "draw": 0.05,
-          "away": 0.05
-        },
-        "reasons": [
-          "FC Bayern ist Tabellenführer und in bestechender Form.",
-          "SC Paderborn kämpft gegen den Abstieg und hat eine schwache Auswärtsbilanz.",
-          "Die Heimstärke des FC Bayern ist unbestritten."
-        ],
-        "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-04T03:55:59.011933+00:00"
+        "available": false
       }
     },
     {
@@ -371,9 +356,9 @@
       "tv": {
         "known": true,
         "channels": [
+          "DAZN 1",
           "Sky",
-          "DAZN",
-          "WOW"
+          "DAZN"
         ],
         "free": false,
         "note": null
@@ -424,6 +409,7 @@
       "tv": {
         "known": true,
         "channels": [
+          "DAZN 1",
           "Sky"
         ],
         "free": false,
@@ -475,9 +461,9 @@
       "tv": {
         "known": true,
         "channels": [
+          "DAZN 1",
           "Sky",
-          "DAZN",
-          "WOW"
+          "DAZN"
         ],
         "free": false,
         "note": null
@@ -528,9 +514,9 @@
       "tv": {
         "known": true,
         "channels": [
+          "DAZN 1",
           "Sky",
-          "DAZN",
-          "WOW"
+          "DAZN"
         ],
         "free": false,
         "note": null
@@ -581,9 +567,9 @@
       "tv": {
         "known": true,
         "channels": [
+          "DAZN 1",
           "Sky",
-          "DAZN",
-          "WOW"
+          "DAZN"
         ],
         "free": false,
         "note": null
