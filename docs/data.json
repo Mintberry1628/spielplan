@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T06:08:19.520121+00:00",
+  "generatedAt": "2026-12-05T17:45:50.847318+00:00",
   "timezone": "Europe/Berlin",
   "isSample": false,
   "favoriteTeams": [
@@ -195,19 +195,19 @@
       "dateLocal": "2026-12-05",
       "kickoff": "2026-12-05T15:30:00+01:00",
       "kickoffKnown": true,
-      "status": "scheduled",
+      "status": "finished",
       "minute": null,
       "home": {
         "name": "1. FC Union Berlin",
         "short": "UNB",
         "crest": "https://crests.football-data.org/28.png",
-        "score": null
+        "score": 1
       },
       "away": {
         "name": "Hamburger SV",
         "short": "HSV",
         "crest": "https://crests.football-data.org/7.png",
-        "score": null
+        "score": 2
       },
       "tv": {
         "known": true,
@@ -223,22 +223,7 @@
         "known": false
       },
       "prediction": {
-        "available": true,
-        "outcome": "Sieg Heim",
-        "scoreline": "2:1",
-        "confidence": 0.55,
-        "probs": {
-          "home": 0.55,
-          "draw": 0.25,
-          "away": 0.2
-        },
-        "reasons": [
-          "Union Berlin mit starker Heimform",
-          "HSV kämpft auswärts um Punkte",
-          "Tabellarische Dichte spricht für Heimvorteil"
-        ],
-        "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-05T06:07:56.239281+00:00"
+        "available": false
       }
     },
     {
@@ -248,19 +233,19 @@
       "dateLocal": "2026-12-05",
       "kickoff": "2026-12-05T15:30:00+01:00",
       "kickoffKnown": true,
-      "status": "scheduled",
+      "status": "finished",
       "minute": null,
       "home": {
         "name": "Bayer 04 Leverkusen",
         "short": "B04",
         "crest": "https://crests.football-data.org/3.png",
-        "score": null
+        "score": 3
       },
       "away": {
         "name": "Borussia Mönchengladbach",
         "short": "BMG",
         "crest": "https://crests.football-data.org/18.png",
-        "score": null
+        "score": 1
       },
       "tv": {
         "known": true,
@@ -275,22 +260,7 @@
         "known": false
       },
       "prediction": {
-        "available": true,
-        "outcome": "Sieg Bayer 04 Leverkusen",
-        "scoreline": "3:1",
-        "confidence": 0.7,
-        "probs": {
-          "home": 0.7,
-          "draw": 0.2,
-          "away": 0.1
-        },
-        "reasons": [
-          "Leverkusen ist in überragender Verfassung und ungeschlagen",
-          "Mönchengladbach hat Probleme in der Defensive und auswärts",
-          "Leverkusen hat eine starke Heimbilanz und mehr Qualität im Kader"
-        ],
-        "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-05T06:07:57.873175+00:00"
+        "available": false
       }
     },
     {
@@ -300,19 +270,19 @@
       "dateLocal": "2026-12-05",
       "kickoff": "2026-12-05T15:30:00+01:00",
       "kickoffKnown": true,
-      "status": "scheduled",
+      "status": "finished",
       "minute": null,
       "home": {
         "name": "RB Leipzig",
         "short": "RBL",
         "crest": "https://crests.football-data.org/721.png",
-        "score": null
+        "score": 1
       },
       "away": {
         "name": "1. FSV Mainz 05",
         "short": "M05",
         "crest": "https://crests.football-data.org/15.png",
-        "score": null
+        "score": 3
       },
       "tv": {
         "known": true,
@@ -328,22 +298,7 @@
         "known": false
       },
       "prediction": {
-        "available": true,
-        "outcome": "Sieg RB Leipzig",
-        "scoreline": "3:1",
-        "confidence": 0.7,
-        "probs": {
-          "home": 0.7,
-          "draw": 0.2,
-          "away": 0.1
-        },
-        "reasons": [
-          "RB Leipzig mit starker Heimform und offensiver Durchschlagskraft",
-          "Mainz 05 kämpft mit Konstanz und Auswärtsschwäche",
-          "Leipzig hat den klar besseren Kader und die höhere individuelle Qualität"
-        ],
-        "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-05T06:07:59.467437+00:00"
+        "available": false
       }
     },
     {
@@ -353,19 +308,19 @@
       "dateLocal": "2026-12-05",
       "kickoff": "2026-12-05T15:30:00+01:00",
       "kickoffKnown": true,
-      "status": "scheduled",
+      "status": "finished",
       "minute": null,
       "home": {
         "name": "SC Freiburg",
         "short": "SCF",
         "crest": "https://crests.football-data.org/17.png",
-        "score": null
+        "score": 1
       },
       "away": {
         "name": "TSG 1899 Hoffenheim",
         "short": "TSG",
         "crest": "https://crests.football-data.org/2.png",
-        "score": null
+        "score": 1
       },
       "tv": {
         "known": true,
@@ -381,22 +336,7 @@
         "known": false
       },
       "prediction": {
-        "available": true,
-        "outcome": "Sieg Heim",
-        "scoreline": "2:1",
-        "confidence": 0.55,
-        "probs": {
-          "home": 0.55,
-          "draw": 0.25,
-          "away": 0.2
-        },
-        "reasons": [
-          "Freiburg heimstark und in guter Form",
-          "Hoffenheim auswärts anfällig",
-          "Direkter Vergleich spricht für Freiburg"
-        ],
-        "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-04T14:21:46.940269+00:00"
+        "available": false
       }
     },
     {
@@ -406,19 +346,19 @@
       "dateLocal": "2026-12-05",
       "kickoff": "2026-12-05T15:30:00+01:00",
       "kickoffKnown": true,
-      "status": "scheduled",
+      "status": "finished",
       "minute": null,
       "home": {
         "name": "FC Augsburg",
         "short": "FCA",
         "crest": "https://crests.football-data.org/16.png",
-        "score": null
+        "score": 2
       },
       "away": {
         "name": "1. FC Köln",
         "short": "KOE",
         "crest": "https://crests.football-data.org/1.png",
-        "score": null
+        "score": 0
       },
       "tv": {
         "known": true,
@@ -434,22 +374,7 @@
         "known": false
       },
       "prediction": {
-        "available": true,
-        "outcome": "Sieg FC Augsburg",
-        "scoreline": "1:0",
-        "confidence": 0.55,
-        "probs": {
-          "home": 0.55,
-          "draw": 0.25,
-          "away": 0.2
-        },
-        "reasons": [
-          "Augsburg zuhause stärker",
-          "Kölns Auswärtsschwäche",
-          "Beide Teams im Abstiegskampf, Augsburg mit mehr Siegeswillen"
-        ],
-        "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-05T06:08:01.023381+00:00"
+        "available": false
       }
     },
     {
@@ -527,6 +452,7 @@
       "tv": {
         "known": true,
         "channels": [
+          "DAZN 1",
           "DAZN",
           "Sky"
         ],
@@ -579,6 +505,7 @@
       "tv": {
         "known": true,
         "channels": [
+          "DAZN 2",
           "DAZN",
           "Sky"
         ],
@@ -1756,7 +1683,22 @@
         "known": false
       },
       "prediction": {
-        "available": false
+        "available": true,
+        "outcome": "Sieg RB Leipzig",
+        "scoreline": "1:2",
+        "confidence": 0.4,
+        "probs": {
+          "home": 0.3,
+          "draw": 0.3,
+          "away": 0.4
+        },
+        "reasons": [
+          "Kölns Heimschwäche in dieser Saison",
+          "Leipzigs offensive Stärke und Konstanz",
+          "Leipzig hat die bessere aktuelle Form"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generatedAt": "2026-12-05T17:45:48.278109+00:00"
       }
     },
     {
@@ -1896,7 +1838,22 @@
         "known": false
       },
       "prediction": {
-        "available": false
+        "available": true,
+        "outcome": "Sieg FC Bayern München",
+        "scoreline": "1:3",
+        "confidence": 0.6,
+        "probs": {
+          "home": 0.15,
+          "draw": 0.25,
+          "away": 0.6
+        },
+        "reasons": [
+          "Bayern mit starker Saisonleistung und breiterem Kader",
+          "Hoffenheim kämpft mit Konstanz und Ausfällen",
+          "Historisch klare Überlegenheit des FC Bayern in direkten Duellen"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generatedAt": "2026-12-05T17:45:49.846930+00:00"
       }
     },
     {
