@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T17:45:50.847318+00:00",
+  "generatedAt": "2026-12-05T23:51:32.633260+00:00",
   "timezone": "Europe/Berlin",
   "isSample": false,
   "favoriteTeams": [
@@ -384,19 +384,19 @@
       "dateLocal": "2026-12-05",
       "kickoff": "2026-12-05T18:30:00+01:00",
       "kickoffKnown": true,
-      "status": "scheduled",
+      "status": "finished",
       "minute": null,
       "home": {
         "name": "Eintracht Frankfurt",
         "short": "SGE",
         "crest": "https://crests.football-data.org/19.png",
-        "score": null
+        "score": 2
       },
       "away": {
         "name": "SV Werder Bremen",
         "short": "SVW",
         "crest": "https://crests.football-data.org/12.png",
-        "score": null
+        "score": 1
       },
       "tv": {
         "known": true,
@@ -410,22 +410,7 @@
         "known": false
       },
       "prediction": {
-        "available": true,
-        "outcome": "Sieg Eintracht Frankfurt",
-        "scoreline": "2:1",
-        "confidence": 0.55,
-        "probs": {
-          "home": 0.55,
-          "draw": 0.25,
-          "away": 0.2
-        },
-        "reasons": [
-          "Frankfurt mit starker Heimform in dieser Saison.",
-          "Bremen kämpft auswärts oft mit der Defensive.",
-          "Frankfurt hat die breitere und qualitativ hochwertigere Kaderbreite."
-        ],
-        "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-05T06:08:02.630454+00:00"
+        "available": false
       }
     },
     {
