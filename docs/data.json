@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T05:55:49.521217+00:00",
+  "generatedAt": "2026-12-06T15:17:00.753702+00:00",
   "timezone": "Europe/Berlin",
   "isSample": false,
   "favoriteTeams": [
@@ -267,19 +267,19 @@
       "dateLocal": "2026-12-06",
       "kickoff": "2026-12-06T15:30:00+01:00",
       "kickoffKnown": true,
-      "status": "scheduled",
+      "status": "live",
       "minute": null,
       "home": {
         "name": "FC Schalke 04",
         "short": "S04",
         "crest": "https://crests.football-data.org/6.png",
-        "score": null
+        "score": 0
       },
       "away": {
         "name": "Borussia Dortmund",
         "short": "BVB",
         "crest": "https://crests.football-data.org/4.png",
-        "score": null
+        "score": 1
       },
       "tv": {
         "known": true,
@@ -348,7 +348,22 @@
         "known": false
       },
       "prediction": {
-        "available": false
+        "available": true,
+        "outcome": "Sieg VfB Stuttgart",
+        "scoreline": "1:3",
+        "confidence": 0.5,
+        "probs": {
+          "home": 0.2,
+          "draw": 0.3,
+          "away": 0.5
+        },
+        "reasons": [
+          "Stuttgart in starker Verfassung",
+          "Elversberg mit Heimschwäche",
+          "Stuttgarts Offensivstärke"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generatedAt": "2026-12-06T15:16:56.494574+00:00"
       }
     },
     {
@@ -1510,12 +1525,12 @@
           "away": 0.4
         },
         "reasons": [
-          "Kölns Heimschwäche in dieser Saison",
-          "Leipzigs offensive Stärke und Konstanz",
-          "Leipzig hat die bessere aktuelle Form"
+          "Kölns schwache Heimform",
+          "Leipzigs offensive Stärke",
+          "Kölns defensive Anfälligkeit"
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-05T17:45:48.278109+00:00"
+        "generatedAt": "2026-12-06T15:16:58.075303+00:00"
       }
     },
     {
@@ -1666,11 +1681,11 @@
         },
         "reasons": [
           "Bayern mit starker Saisonleistung und breiterem Kader",
-          "Hoffenheim kämpft mit Konstanz und Ausfällen",
+          "Hoffenheim zuletzt inkonsistent mit einigen Ausfällen",
           "Historisch klare Überlegenheit des FC Bayern in direkten Duellen"
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-05T17:45:49.846930+00:00"
+        "generatedAt": "2026-12-06T15:16:59.753314+00:00"
       }
     },
     {
