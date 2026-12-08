@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T22:30:30.909351+00:00",
+  "generatedAt": "2026-12-08T09:55:17.001055+00:00",
   "timezone": "Europe/Berlin",
   "isSample": false,
   "favoriteTeams": [
@@ -8,42 +8,6 @@
     "Bosnien"
   ],
   "matches": [
-    {
-      "id": "fd-565882",
-      "competition": "Bundesliga",
-      "competitionStage": "12. Spieltag",
-      "dateLocal": "2026-12-04",
-      "kickoff": "2026-12-04T20:30:00+01:00",
-      "kickoffKnown": true,
-      "status": "finished",
-      "minute": null,
-      "home": {
-        "name": "FC Bayern München",
-        "short": "FCB",
-        "crest": "https://crests.football-data.org/5.png",
-        "score": 1
-      },
-      "away": {
-        "name": "SC Paderborn 07",
-        "short": "SCP",
-        "crest": "https://crests.football-data.org/29.png",
-        "score": 0
-      },
-      "tv": {
-        "known": true,
-        "channels": [
-          "Sky"
-        ],
-        "free": false,
-        "note": null
-      },
-      "odds": {
-        "known": false
-      },
-      "prediction": {
-        "available": false
-      }
-    },
     {
       "id": "fd-565875",
       "competition": "Bundesliga",
@@ -377,12 +341,12 @@
           "away": 0.1
         },
         "reasons": [
-          "Villarreal CF hat Heimvorteil",
-          "Sabah FK ist in schwacher Verfassung",
-          "Villarreal CF ist offensivstark"
+          "Villarreal CF mit starker Form und Heimstärke",
+          "Sabah FK hat auswärts Probleme",
+          "Villarreal CF benötigt Sieg für Weiterkommen"
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-07T06:44:48.950779+00:00"
+        "generatedAt": "2026-12-08T09:54:42.455682+00:00"
       }
     },
     {
@@ -429,12 +393,12 @@
           "away": 0.2
         },
         "reasons": [
-          "Viking FK mit starkem Heimvorteil in der Gruppenphase",
-          "Feyenoord Rotterdam hat zuletzt eine stabile Form gezeigt",
-          "Beide Teams kämpfen um den Einzug in die nächste Runde und werden defensiv agieren"
+          "Viking FK hat Heimvorteil",
+          "Feyenoord ist in besserer Form",
+          "Beide Teams kämpfen um den Einzug in die nächste Runde"
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-07T06:44:50.661029+00:00"
+        "generatedAt": "2026-12-08T09:54:44.059333+00:00"
       }
     },
     {
@@ -472,21 +436,21 @@
       },
       "prediction": {
         "available": true,
-        "outcome": "Sieg FC Barcelona",
-        "scoreline": "2:1",
+        "outcome": "Sieg Manchester City FC",
+        "scoreline": "1:2",
         "confidence": 0.5,
         "probs": {
-          "home": 0.5,
-          "draw": 0.3,
-          "away": 0.2
+          "home": 0.3,
+          "draw": 0.2,
+          "away": 0.5
         },
         "reasons": [
-          "Barcelona hat Heimvorteil und eine starke Saisonleistung",
-          "Manchester City hatte zuletzt eine Formschwäche und Ausfälle wichtiger Spieler",
-          "Beide Teams sind offensivstark, aber Barcelona ist zu Hause schwer zu schlagen"
+          "Barcelona zuletzt formschwach und mit einigen Ausfällen",
+          "Manchester City konstant stark und offensiv gefährlich",
+          "Historisch gesehen leichte Vorteile für City in direkten Duellen"
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-07T06:44:52.564700+00:00"
+        "generatedAt": "2026-12-08T09:54:45.668766+00:00"
       }
     },
     {
@@ -524,21 +488,21 @@
       },
       "prediction": {
         "available": true,
-        "outcome": "Unentschieden",
-        "scoreline": "1:1",
-        "confidence": 0.4,
+        "outcome": "Sieg Aston Villa FC",
+        "scoreline": "2:1",
+        "confidence": 0.5,
         "probs": {
-          "home": 0.4,
-          "draw": 0.35,
-          "away": 0.25
+          "home": 0.5,
+          "draw": 0.3,
+          "away": 0.2
         },
         "reasons": [
-          "Aston Villa mit starker Heimform in der Liga.",
-          "PSG hat offensiv Qualität, aber defensiv anfällig.",
-          "Beide Teams könnten auf ein Unentschieden spielen, um die Platzierung zu sichern."
+          "Aston Villa FC hat Heimvorteil",
+          "Paris Saint-Germain FC zeigt auswärts Schwächen",
+          "Beide Teams sind offensivstark, aber Villa ist heimstark"
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-07T06:44:55.848797+00:00"
+        "generatedAt": "2026-12-08T09:54:47.242232+00:00"
       }
     },
     {
@@ -584,12 +548,12 @@
           "away": 0.1
         },
         "reasons": [
-          "FC Bayern München hat Heimvorteil und starke Form",
-          "SK Slavia Praha hat Probleme auswärts",
-          "FC Bayern München ist in der Tabelle deutlich besser platziert"
+          "Bayern München hat eine starke Heimbilanz in der Champions League.",
+          "Slavia Prag hat auswärts in dieser Saison Schwierigkeiten.",
+          "Bayern München ist in besserer Form und hat den größeren Kader."
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-07T06:44:58.926846+00:00"
+        "generatedAt": "2026-12-08T09:54:48.839185+00:00"
       }
     },
     {
@@ -636,12 +600,12 @@
           "away": 0.1
         },
         "reasons": [
-          "Napoli hat Heimvorteil und ist in besserer Form",
-          "Club Brügge hat keine Chance mehr auf das Weiterkommen",
-          "Napoli benötigt einen Sieg für die Gruppenphase-Tabellenspitze"
+          "Napoli ist in besserer Form und hat Heimvorteil",
+          "Club Brugge hat bereits keine Chance mehr auf das Weiterkommen",
+          "Napoli benötigt einen Sieg für die K.O.-Runde"
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-07T06:45:01.336871+00:00"
+        "generatedAt": "2026-12-08T09:54:50.517951+00:00"
       }
     },
     {
@@ -681,19 +645,19 @@
         "available": true,
         "outcome": "Sieg AS Roma",
         "scoreline": "2:1",
-        "confidence": 0.55,
+        "confidence": 0.5,
         "probs": {
-          "home": 0.55,
-          "draw": 0.25,
+          "home": 0.5,
+          "draw": 0.3,
           "away": 0.2
         },
         "reasons": [
           "AS Roma hat Heimvorteil",
-          "Sporting CP zeigt inkonsistente Auswärtsform",
-          "AS Roma benötigt Sieg für Weiterkommen"
+          "Sporting CP zeigt schwankende Leistungen auswärts",
+          "AS Roma ist in der Liga in guter Form"
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-07T06:45:05.472073+00:00"
+        "generatedAt": "2026-12-08T09:54:51.998024+00:00"
       }
     },
     {
@@ -743,10 +707,10 @@
         "reasons": [
           "Manchester United hat Heimvorteil",
           "RB Leipzig zeigt auswärts Schwächen",
-          "Beide Teams kämpfen um den Einzug in die nächste Runde"
+          "Beide Teams sind offensivstark"
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-07T06:45:10.891136+00:00"
+        "generatedAt": "2026-12-08T09:54:53.544155+00:00"
       }
     },
     {
@@ -793,12 +757,12 @@
           "away": 0.2
         },
         "reasons": [
-          "AEK mit Heimvorteil und zuletzt stabiler Form",
-          "Galatasaray kämpft auswärts oft um den Anschluss",
-          "Beide Teams benötigen Punkte für das Weiterkommen, was zu einem vorsichtigen Spiel führen könnte"
+          "AEK mit starkem Heimvorteil in der Qualifikation",
+          "Galatasaray zuletzt formschwach in der Liga",
+          "Beide Teams kämpfen um Platz 3 in der Europa League"
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-07T06:45:25.625238+00:00"
+        "generatedAt": "2026-12-08T09:54:55.163887+00:00"
       }
     },
     {
@@ -846,12 +810,12 @@
           "away": 0.1
         },
         "reasons": [
-          "Real Betis hat Heimvorteil und ist in besserer Form",
-          "Como 1907 hat Schwierigkeiten auswärts",
-          "Real Betis benötigt den Sieg für die nächste Runde"
+          "Real Betis hat Heimvorteil",
+          "Como 1907 zeigt schwache Auswärtsform",
+          "Real Betis ist in besserer Verfassung"
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-07T06:45:32.955878+00:00"
+        "generatedAt": "2026-12-08T09:54:56.673901+00:00"
       }
     },
     {
@@ -898,12 +862,12 @@
           "away": 0.4
         },
         "reasons": [
-          "Shakhtar Donetsk hat die stärkere Form und die besseren individuellen Spieler.",
-          "Slovan Bratislava hat zu Hause Schwierigkeiten gegen stärkere Gegner.",
-          "Shakhtar Donetsk benötigt einen Sieg, um die nächste Runde zu erreichen."
+          "Shakhtar Donetsk hat die bessere aktuelle Form und ist international erfahrener.",
+          "Slovan Bratislava hat bereits keine Chance mehr auf das Weiterkommen und spielt ohne Druck.",
+          "Shakhtar Donetsk benötigt einen Sieg, um sich für die nächste Runde zu qualifizieren."
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-07T06:45:38.181147+00:00"
+        "generatedAt": "2026-12-08T09:54:58.293587+00:00"
       }
     },
     {
@@ -941,21 +905,21 @@
       },
       "prediction": {
         "available": true,
-        "outcome": "Unentschieden",
-        "scoreline": "1:1",
-        "confidence": 0.4,
+        "outcome": "Sieg Arsenal FC",
+        "scoreline": "2:1",
+        "confidence": 0.55,
         "probs": {
-          "home": 0.4,
-          "draw": 0.4,
+          "home": 0.55,
+          "draw": 0.25,
           "away": 0.2
         },
         "reasons": [
-          "Arsenal zuletzt heimstark, aber Real Madrid international erfahren.",
-          "Beide Teams haben gute Offensivreihen, aber auch defensive Anfälligkeiten.",
-          "Die Tabellensituation könnte zu einem vorsichtigen Spiel beider Seiten führen."
+          "Arsenal hat Heimvorteil und ist in guter Form",
+          "Real Madrid hat bereits das Weiterkommen gesichert und könnte rotieren",
+          "Arsenal benötigt einen Sieg für die Gruppenphase-Platzierung"
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-07T06:45:41.545845+00:00"
+        "generatedAt": "2026-12-08T09:54:59.940744+00:00"
       }
     },
     {
@@ -1004,11 +968,11 @@
         },
         "reasons": [
           "Dortmunds Form zuletzt schwankend",
-          "Inter hat die stabilere Saisonleistung gezeigt",
+          "Inter hat die stabilere Defensive",
           "Auswärtsstärke von Inter in der Champions League"
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-07T06:45:44.419972+00:00"
+        "generatedAt": "2026-12-08T09:55:01.474119+00:00"
       }
     },
     {
@@ -1055,12 +1019,12 @@
           "away": 0.2
         },
         "reasons": [
-          "PSV zu Hause stark, aber Atletico defensiv solide",
-          "Beide Teams brauchen das Ergebnis für die nächste Runde",
-          "Atletico hat die Erfahrung in solchen Spielen"
+          "PSV mit starker Heimform in der Gruppenphase",
+          "Atlético defensiv stabil, aber auswärts oft torarm",
+          "Beide Teams benötigen mindestens einen Punkt für das Weiterkommen"
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-07T06:45:47.279655+00:00"
+        "generatedAt": "2026-12-08T09:55:02.996133+00:00"
       }
     },
     {
@@ -1107,12 +1071,12 @@
           "away": 0.1
         },
         "reasons": [
-          "Liverpool hat Heimvorteil und starke Offensive.",
-          "Porto ist in der Gruppenphase oft schwächer auswärts.",
-          "Liverpool ist in besserer Form und hat mehr Qualität im Kader."
+          "Liverpool hat Heimvorteil und starke Offensive",
+          "Porto ist bereits ausgeschieden und hat wenig zu gewinnen",
+          "Liverpool benötigt einen Sieg für die Gruppenphase-Platzierung"
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-07T06:45:49.019526+00:00"
+        "generatedAt": "2026-12-08T09:55:04.633790+00:00"
       }
     },
     {
@@ -1186,21 +1150,21 @@
       },
       "prediction": {
         "available": true,
-        "outcome": "Unentschieden",
-        "scoreline": "1:1",
+        "outcome": "Sieg Fenerbahçe SK",
+        "scoreline": "1:2",
         "confidence": 0.4,
         "probs": {
-          "home": 0.4,
-          "draw": 0.4,
-          "away": 0.2
+          "home": 0.3,
+          "draw": 0.3,
+          "away": 0.4
         },
         "reasons": [
-          "LASK zu Hause stark, aber Fenerbahce mit guter Auswärtsform",
-          "Beide Teams brauchen ein Ergebnis, um weiterzukommen",
-          "Fenerbahce hat die etwas erfahrenere Mannschaft in europäischen Wettbewerben"
+          "Fenerbahçe hat die bessere aktuelle Form",
+          "LASK hat bereits keine Chance mehr auf das Weiterkommen",
+          "Fenerbahçe benötigt einen Sieg für die Europa League Qualifikation"
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-07T06:45:50.820570+00:00"
+        "generatedAt": "2026-12-08T09:55:06.221553+00:00"
       }
     },
     {
@@ -1247,12 +1211,12 @@
           "away": 0.2
         },
         "reasons": [
-          "Stuttgart mit starker Heimform in der Liga",
-          "Lille hat zuletzt auswärts geschwächelt",
-          "Stuttgart benötigt den Sieg für die K.O.-Phase"
+          "Stuttgart in guter Form und heimstark",
+          "Lille mit Auswärtsschwächen in der Liga",
+          "Stuttgart benötigt Sieg für Weiterkommen"
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-07T06:45:53.863950+00:00"
+        "generatedAt": "2026-12-08T09:55:07.841892+00:00"
       }
     },
     {
@@ -1291,20 +1255,20 @@
       "prediction": {
         "available": true,
         "outcome": "Sieg Hamburger SV",
-        "scoreline": "2:0",
-        "confidence": 0.6,
+        "scoreline": "2:1",
+        "confidence": 0.55,
         "probs": {
-          "home": 0.6,
+          "home": 0.55,
           "draw": 0.25,
-          "away": 0.15
+          "away": 0.2
         },
         "reasons": [
-          "Hamburger SV mit starker Heimform",
-          "FC Schalke 04 auswärtsschwach",
-          "HSV hat den besseren Kader und die höhere Tabellenplatzierung"
+          "HSV mit starker Heimbilanz",
+          "Schalke kämpft mit Auswärtsschwäche",
+          "Formkurve spricht leicht für HSV"
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-07T06:45:55.504731+00:00"
+        "generatedAt": "2026-12-08T09:55:09.352946+00:00"
       }
     },
     {
@@ -1342,22 +1306,7 @@
         "known": false
       },
       "prediction": {
-        "available": true,
-        "outcome": "Unentschieden",
-        "scoreline": "1:1",
-        "confidence": 0.4,
-        "probs": {
-          "home": 0.4,
-          "draw": 0.4,
-          "away": 0.2
-        },
-        "reasons": [
-          "Paderborn zuletzt formschwach",
-          "Elversberg mit stabiler Defensive",
-          "Beide Teams im Tabellenmittelfeld ohne großen Druck"
-        ],
-        "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-07T06:45:58.132462+00:00"
+        "available": false
       }
     },
     {
@@ -1398,19 +1347,19 @@
         "available": true,
         "outcome": "Sieg VfB Stuttgart",
         "scoreline": "2:0",
-        "confidence": 0.6,
+        "confidence": 0.65,
         "probs": {
-          "home": 0.6,
-          "draw": 0.25,
+          "home": 0.65,
+          "draw": 0.2,
           "away": 0.15
         },
         "reasons": [
-          "Stuttgart in starker Form und heimstark",
-          "Union Berlin mit zuletzt schwankenden Leistungen",
-          "Stuttgarts Offensivkraft übertrifft die Defensive der Berliner"
+          "Starke Heimform des VfB Stuttgart",
+          "Aktuell schwache Auswärtsform von Union Berlin",
+          "VfB Stuttgart hat die klar bessere Tabellensituation"
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-07T06:46:00.105232+00:00"
+        "generatedAt": "2026-12-08T09:55:11.535632+00:00"
       }
     },
     {
@@ -1448,20 +1397,20 @@
       "prediction": {
         "available": true,
         "outcome": "Sieg Borussia Dortmund",
-        "scoreline": "2:0",
+        "scoreline": "3:1",
         "confidence": 0.65,
         "probs": {
           "home": 0.65,
-          "draw": 0.25,
-          "away": 0.1
+          "draw": 0.2,
+          "away": 0.15
         },
         "reasons": [
           "Dortmund hat Heimvorteil und starke Offensive",
-          "Augsburg schwächelt auswärts",
-          "Dortmunds Form zuletzt stabil"
+          "Augsburg zeigt zuletzt schwankende Leistungen",
+          "Dortmunds Tabellenposition motiviert zu einem Sieg"
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-07T06:46:01.933738+00:00"
+        "generatedAt": "2026-12-08T09:55:13.051377+00:00"
       }
     },
     {
@@ -1551,21 +1500,21 @@
       },
       "prediction": {
         "available": true,
-        "outcome": "Sieg Borussia Mönchengladbach",
-        "scoreline": "2:1",
-        "confidence": 0.5,
+        "outcome": "Unentschieden",
+        "scoreline": "1:1",
+        "confidence": 0.4,
         "probs": {
-          "home": 0.5,
-          "draw": 0.3,
+          "home": 0.4,
+          "draw": 0.4,
           "away": 0.2
         },
         "reasons": [
-          "Gladbach zuletzt heimstark",
-          "Frankfurt auswärts anfällig",
-          "Beide Teams im Mittelfeld der Tabelle, wenig Druck"
+          "Gladbach heimstark, aber unkonstant",
+          "Frankfurt defensiv stabil, aber auswärts schwächer",
+          "Beide Teams im Mittelfeld der Tabelle ohne klaren Vorteil"
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-07T06:46:05.259072+00:00"
+        "generatedAt": "2026-12-08T09:55:14.530267+00:00"
       }
     },
     {
@@ -1613,11 +1562,11 @@
         },
         "reasons": [
           "Mainz heimstark, aber Freiburg konstant",
-          "Beide Teams defensiv stabil",
-          "Fehlende Durchschlagskraft bei beiden Offensiven"
+          "Beide Teams defensiv solide",
+          "Formkurve beider Teams zuletzt ausgeglichen"
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-07T06:46:07.972237+00:00"
+        "generatedAt": "2026-12-08T09:55:16.000548+00:00"
       }
     },
     {
