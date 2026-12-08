@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T09:55:17.001055+00:00",
+  "generatedAt": "2026-12-08T23:08:21.311527+00:00",
   "timezone": "Europe/Berlin",
   "isSample": false,
   "favoriteTeams": [
@@ -303,19 +303,19 @@
       "dateLocal": "2026-12-08",
       "kickoff": "2026-12-08T18:45:00+01:00",
       "kickoffKnown": true,
-      "status": "scheduled",
+      "status": "finished",
       "minute": null,
       "home": {
         "name": "Villarreal CF",
         "short": "VIL",
         "crest": "https://crests.football-data.org/94.png",
-        "score": null
+        "score": 4
       },
       "away": {
         "name": "Sabah FK",
         "short": "SAB",
         "crest": "https://crests.football-data.org/10233.png",
-        "score": null
+        "score": 2
       },
       "tv": {
         "known": true,
@@ -331,22 +331,7 @@
         "known": false
       },
       "prediction": {
-        "available": true,
-        "outcome": "Sieg Villarreal CF",
-        "scoreline": "3:0",
-        "confidence": 0.7,
-        "probs": {
-          "home": 0.7,
-          "draw": 0.2,
-          "away": 0.1
-        },
-        "reasons": [
-          "Villarreal CF mit starker Form und Heimstärke",
-          "Sabah FK hat auswärts Probleme",
-          "Villarreal CF benötigt Sieg für Weiterkommen"
-        ],
-        "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-08T09:54:42.455682+00:00"
+        "available": false
       }
     },
     {
@@ -356,19 +341,19 @@
       "dateLocal": "2026-12-08",
       "kickoff": "2026-12-08T18:45:00+01:00",
       "kickoffKnown": true,
-      "status": "scheduled",
+      "status": "finished",
       "minute": null,
       "home": {
         "name": "Viking FK",
         "short": "VIK",
         "crest": "https://crests.football-data.org/5720.png",
-        "score": null
+        "score": 3
       },
       "away": {
         "name": "Feyenoord Rotterdam",
         "short": "FEY",
         "crest": "https://crests.football-data.org/675.png",
-        "score": null
+        "score": 2
       },
       "tv": {
         "known": true,
@@ -383,22 +368,7 @@
         "known": false
       },
       "prediction": {
-        "available": true,
-        "outcome": "Unentschieden",
-        "scoreline": "1:1",
-        "confidence": 0.4,
-        "probs": {
-          "home": 0.4,
-          "draw": 0.4,
-          "away": 0.2
-        },
-        "reasons": [
-          "Viking FK hat Heimvorteil",
-          "Feyenoord ist in besserer Form",
-          "Beide Teams kämpfen um den Einzug in die nächste Runde"
-        ],
-        "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-08T09:54:44.059333+00:00"
+        "available": false
       }
     },
     {
@@ -408,19 +378,19 @@
       "dateLocal": "2026-12-08",
       "kickoff": "2026-12-08T21:00:00+01:00",
       "kickoffKnown": true,
-      "status": "scheduled",
+      "status": "finished",
       "minute": null,
       "home": {
         "name": "FC Barcelona",
         "short": "FCB",
         "crest": "https://crests.football-data.org/81.png",
-        "score": null
+        "score": 2
       },
       "away": {
         "name": "Manchester City FC",
         "short": "MCI",
         "crest": "https://crests.football-data.org/65.png",
-        "score": null
+        "score": 1
       },
       "tv": {
         "known": true,
@@ -435,22 +405,7 @@
         "known": false
       },
       "prediction": {
-        "available": true,
-        "outcome": "Sieg Manchester City FC",
-        "scoreline": "1:2",
-        "confidence": 0.5,
-        "probs": {
-          "home": 0.3,
-          "draw": 0.2,
-          "away": 0.5
-        },
-        "reasons": [
-          "Barcelona zuletzt formschwach und mit einigen Ausfällen",
-          "Manchester City konstant stark und offensiv gefährlich",
-          "Historisch gesehen leichte Vorteile für City in direkten Duellen"
-        ],
-        "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-08T09:54:45.668766+00:00"
+        "available": false
       }
     },
     {
@@ -460,19 +415,19 @@
       "dateLocal": "2026-12-08",
       "kickoff": "2026-12-08T21:00:00+01:00",
       "kickoffKnown": true,
-      "status": "scheduled",
+      "status": "finished",
       "minute": null,
       "home": {
         "name": "Aston Villa FC",
         "short": "AVL",
         "crest": "https://crests.football-data.org/58.png",
-        "score": null
+        "score": 1
       },
       "away": {
         "name": "Paris Saint-Germain FC",
         "short": "PSG",
         "crest": "https://crests.football-data.org/524.png",
-        "score": null
+        "score": 1
       },
       "tv": {
         "known": true,
@@ -487,22 +442,7 @@
         "known": false
       },
       "prediction": {
-        "available": true,
-        "outcome": "Sieg Aston Villa FC",
-        "scoreline": "2:1",
-        "confidence": 0.5,
-        "probs": {
-          "home": 0.5,
-          "draw": 0.3,
-          "away": 0.2
-        },
-        "reasons": [
-          "Aston Villa FC hat Heimvorteil",
-          "Paris Saint-Germain FC zeigt auswärts Schwächen",
-          "Beide Teams sind offensivstark, aber Villa ist heimstark"
-        ],
-        "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-08T09:54:47.242232+00:00"
+        "available": false
       }
     },
     {
@@ -512,19 +452,19 @@
       "dateLocal": "2026-12-08",
       "kickoff": "2026-12-08T21:00:00+01:00",
       "kickoffKnown": true,
-      "status": "scheduled",
+      "status": "finished",
       "minute": null,
       "home": {
         "name": "FC Bayern München",
         "short": "FCB",
         "crest": "https://crests.football-data.org/5.png",
-        "score": null
+        "score": 3
       },
       "away": {
         "name": "SK Slavia Praha",
         "short": "SLP",
         "crest": "https://crests.football-data.org/930.png",
-        "score": null
+        "score": 5
       },
       "tv": {
         "known": true,
@@ -538,22 +478,7 @@
         "known": false
       },
       "prediction": {
-        "available": true,
-        "outcome": "Sieg FC Bayern München",
-        "scoreline": "3:0",
-        "confidence": 0.8,
-        "probs": {
-          "home": 0.8,
-          "draw": 0.1,
-          "away": 0.1
-        },
-        "reasons": [
-          "Bayern München hat eine starke Heimbilanz in der Champions League.",
-          "Slavia Prag hat auswärts in dieser Saison Schwierigkeiten.",
-          "Bayern München ist in besserer Form und hat den größeren Kader."
-        ],
-        "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-08T09:54:48.839185+00:00"
+        "available": false
       }
     },
     {
@@ -563,19 +488,19 @@
       "dateLocal": "2026-12-08",
       "kickoff": "2026-12-08T21:00:00+01:00",
       "kickoffKnown": true,
-      "status": "scheduled",
+      "status": "finished",
       "minute": null,
       "home": {
         "name": "SSC Napoli",
         "short": "NAP",
         "crest": "https://crests.football-data.org/113.png",
-        "score": null
+        "score": 2
       },
       "away": {
         "name": "Club Brugge KV",
         "short": "BRU",
         "crest": "https://crests.football-data.org/851.png",
-        "score": null
+        "score": 1
       },
       "tv": {
         "known": true,
@@ -590,22 +515,7 @@
         "known": false
       },
       "prediction": {
-        "available": true,
-        "outcome": "Sieg Napoli",
-        "scoreline": "2:0",
-        "confidence": 0.7,
-        "probs": {
-          "home": 0.7,
-          "draw": 0.2,
-          "away": 0.1
-        },
-        "reasons": [
-          "Napoli ist in besserer Form und hat Heimvorteil",
-          "Club Brugge hat bereits keine Chance mehr auf das Weiterkommen",
-          "Napoli benötigt einen Sieg für die K.O.-Runde"
-        ],
-        "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-08T09:54:50.517951+00:00"
+        "available": false
       }
     },
     {
@@ -615,19 +525,19 @@
       "dateLocal": "2026-12-08",
       "kickoff": "2026-12-08T21:00:00+01:00",
       "kickoffKnown": true,
-      "status": "scheduled",
+      "status": "finished",
       "minute": null,
       "home": {
         "name": "AS Roma",
         "short": "ROM",
         "crest": "https://crests.football-data.org/100.png",
-        "score": null
+        "score": 0
       },
       "away": {
         "name": "Sporting Clube de Portugal",
         "short": "SPO",
         "crest": "https://crests.football-data.org/498.png",
-        "score": null
+        "score": 0
       },
       "tv": {
         "known": true,
@@ -642,22 +552,7 @@
         "known": false
       },
       "prediction": {
-        "available": true,
-        "outcome": "Sieg AS Roma",
-        "scoreline": "2:1",
-        "confidence": 0.5,
-        "probs": {
-          "home": 0.5,
-          "draw": 0.3,
-          "away": 0.2
-        },
-        "reasons": [
-          "AS Roma hat Heimvorteil",
-          "Sporting CP zeigt schwankende Leistungen auswärts",
-          "AS Roma ist in der Liga in guter Form"
-        ],
-        "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-08T09:54:51.998024+00:00"
+        "available": false
       }
     },
     {
@@ -667,19 +562,19 @@
       "dateLocal": "2026-12-08",
       "kickoff": "2026-12-08T21:00:00+01:00",
       "kickoffKnown": true,
-      "status": "scheduled",
+      "status": "finished",
       "minute": null,
       "home": {
         "name": "Manchester United FC",
         "short": "MUN",
         "crest": "https://crests.football-data.org/66.png",
-        "score": null
+        "score": 1
       },
       "away": {
         "name": "RB Leipzig",
         "short": "RBL",
         "crest": "https://crests.football-data.org/721.png",
-        "score": null
+        "score": 1
       },
       "tv": {
         "known": true,
@@ -695,22 +590,7 @@
         "known": false
       },
       "prediction": {
-        "available": true,
-        "outcome": "Sieg Manchester United FC",
-        "scoreline": "2:1",
-        "confidence": 0.55,
-        "probs": {
-          "home": 0.55,
-          "draw": 0.25,
-          "away": 0.2
-        },
-        "reasons": [
-          "Manchester United hat Heimvorteil",
-          "RB Leipzig zeigt auswärts Schwächen",
-          "Beide Teams sind offensivstark"
-        ],
-        "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-08T09:54:53.544155+00:00"
+        "available": false
       }
     },
     {
@@ -720,19 +600,19 @@
       "dateLocal": "2026-12-08",
       "kickoff": "2026-12-08T21:00:00+01:00",
       "kickoffKnown": true,
-      "status": "scheduled",
+      "status": "finished",
       "minute": null,
       "home": {
         "name": "PAE AEK",
         "short": "AEK",
         "crest": "https://crests.football-data.org/1899.png",
-        "score": null
+        "score": 3
       },
       "away": {
         "name": "Galatasaray SK",
         "short": "GAL",
         "crest": "https://crests.football-data.org/610.png",
-        "score": null
+        "score": 3
       },
       "tv": {
         "known": true,
@@ -747,22 +627,7 @@
         "known": false
       },
       "prediction": {
-        "available": true,
-        "outcome": "Unentschieden",
-        "scoreline": "1:1",
-        "confidence": 0.4,
-        "probs": {
-          "home": 0.4,
-          "draw": 0.4,
-          "away": 0.2
-        },
-        "reasons": [
-          "AEK mit starkem Heimvorteil in der Qualifikation",
-          "Galatasaray zuletzt formschwach in der Liga",
-          "Beide Teams kämpfen um Platz 3 in der Europa League"
-        ],
-        "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-08T09:54:55.163887+00:00"
+        "available": false
       }
     },
     {
@@ -1306,7 +1171,22 @@
         "known": false
       },
       "prediction": {
-        "available": false
+        "available": true,
+        "outcome": "Unentschieden",
+        "scoreline": "1:1",
+        "confidence": 0.4,
+        "probs": {
+          "home": 0.4,
+          "draw": 0.4,
+          "away": 0.2
+        },
+        "reasons": [
+          "Beide Teams kämpfen um den Klassenerhalt und sind formschwach.",
+          "Paderborn hat Heimvorteil, Elversberg zeigt auswärts aber auch Stärke.",
+          "Die knappe Tabellensituation deutet auf ein ausgeglichenes Spiel hin."
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generatedAt": "2026-12-08T23:08:15.522790+00:00"
       }
     },
     {
@@ -1451,19 +1331,19 @@
         "available": true,
         "outcome": "Sieg RB Leipzig",
         "scoreline": "1:2",
-        "confidence": 0.5,
+        "confidence": 0.4,
         "probs": {
           "home": 0.3,
-          "draw": 0.2,
-          "away": 0.5
+          "draw": 0.3,
+          "away": 0.4
         },
         "reasons": [
-          "Köln in schlechter Verfassung",
-          "Leipzig mit starker Auswärtsform",
-          "Kölns Heimschwäche"
+          "Kölns schwache Heimform",
+          "Leipzigs offensive Stärke",
+          "Kölns defensive Anfälligkeit"
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-07T22:30:26.704592+00:00"
+        "generatedAt": "2026-12-08T23:08:17.115979+00:00"
       }
     },
     {
@@ -1613,12 +1493,12 @@
           "away": 0.6
         },
         "reasons": [
-          "Bayern mit klarer Dominanz in den direkten Duellen",
-          "Hoffenheim kämpft mit Konstanz in der Rückrunde",
-          "Bayern hat die höhere individuelle Qualität im Kader"
+          "Bayern mit starker Saisonleistung und offensiver Durchschlagskraft",
+          "Hoffenheim kämpft mit Konstanz und defensiven Schwächen",
+          "Historisch klare Überlegenheit des FC Bayern im direkten Vergleich"
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-07T22:30:28.331829+00:00"
+        "generatedAt": "2026-12-08T23:08:18.746123+00:00"
       }
     },
     {
@@ -1658,19 +1538,19 @@
         "available": true,
         "outcome": "Sieg Bayer 04 Leverkusen",
         "scoreline": "1:3",
-        "confidence": 0.6,
+        "confidence": 0.5,
         "probs": {
-          "home": 0.2,
-          "draw": 0.2,
-          "away": 0.6
+          "home": 0.25,
+          "draw": 0.25,
+          "away": 0.5
         },
         "reasons": [
-          "Leverkusen in starker Verfassung",
-          "Bremen mit Schwächen in der Defensive",
-          "Leverkusen hat die bessere Offensive"
+          "Leverkusen in starker Form und Tabellenführer",
+          "Bremen kämpft mit Konstanz und Verletzungssorgen",
+          "Leverkusen hat die stärkere Offensive und Defensive"
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-07T22:30:29.909057+00:00"
+        "generatedAt": "2026-12-08T23:08:20.311149+00:00"
       }
     },
     {
