@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T23:08:21.311527+00:00",
+  "generatedAt": "2026-12-09T09:46:52.830600+00:00",
   "timezone": "Europe/Berlin",
   "isSample": false,
   "favoriteTeams": [
@@ -8,222 +8,6 @@
     "Bosnien"
   ],
   "matches": [
-    {
-      "id": "fd-565875",
-      "competition": "Bundesliga",
-      "competitionStage": "12. Spieltag",
-      "dateLocal": "2026-12-05",
-      "kickoff": "2026-12-05T15:30:00+01:00",
-      "kickoffKnown": true,
-      "status": "finished",
-      "minute": null,
-      "home": {
-        "name": "1. FC Union Berlin",
-        "short": "UNB",
-        "crest": "https://crests.football-data.org/28.png",
-        "score": 1
-      },
-      "away": {
-        "name": "Hamburger SV",
-        "short": "HSV",
-        "crest": "https://crests.football-data.org/7.png",
-        "score": 2
-      },
-      "tv": {
-        "known": true,
-        "channels": [
-          "Sky"
-        ],
-        "free": false,
-        "note": "Konferenz auf DAZN"
-      },
-      "odds": {
-        "known": false
-      },
-      "prediction": {
-        "available": false
-      }
-    },
-    {
-      "id": "fd-565877",
-      "competition": "Bundesliga",
-      "competitionStage": "12. Spieltag",
-      "dateLocal": "2026-12-05",
-      "kickoff": "2026-12-05T15:30:00+01:00",
-      "kickoffKnown": true,
-      "status": "finished",
-      "minute": null,
-      "home": {
-        "name": "Bayer 04 Leverkusen",
-        "short": "B04",
-        "crest": "https://crests.football-data.org/3.png",
-        "score": 3
-      },
-      "away": {
-        "name": "Borussia Mönchengladbach",
-        "short": "BMG",
-        "crest": "https://crests.football-data.org/18.png",
-        "score": 1
-      },
-      "tv": {
-        "known": true,
-        "channels": [
-          "Sky"
-        ],
-        "free": false,
-        "note": "Konferenz auf DAZN"
-      },
-      "odds": {
-        "known": false
-      },
-      "prediction": {
-        "available": false
-      }
-    },
-    {
-      "id": "fd-565879",
-      "competition": "Bundesliga",
-      "competitionStage": "12. Spieltag",
-      "dateLocal": "2026-12-05",
-      "kickoff": "2026-12-05T15:30:00+01:00",
-      "kickoffKnown": true,
-      "status": "finished",
-      "minute": null,
-      "home": {
-        "name": "RB Leipzig",
-        "short": "RBL",
-        "crest": "https://crests.football-data.org/721.png",
-        "score": 1
-      },
-      "away": {
-        "name": "1. FSV Mainz 05",
-        "short": "M05",
-        "crest": "https://crests.football-data.org/15.png",
-        "score": 3
-      },
-      "tv": {
-        "known": true,
-        "channels": [
-          "Sky"
-        ],
-        "free": false,
-        "note": "Konferenz auf DAZN"
-      },
-      "odds": {
-        "known": false
-      },
-      "prediction": {
-        "available": false
-      }
-    },
-    {
-      "id": "fd-565881",
-      "competition": "Bundesliga",
-      "competitionStage": "12. Spieltag",
-      "dateLocal": "2026-12-05",
-      "kickoff": "2026-12-05T15:30:00+01:00",
-      "kickoffKnown": true,
-      "status": "finished",
-      "minute": null,
-      "home": {
-        "name": "SC Freiburg",
-        "short": "SCF",
-        "crest": "https://crests.football-data.org/17.png",
-        "score": 1
-      },
-      "away": {
-        "name": "TSG 1899 Hoffenheim",
-        "short": "TSG",
-        "crest": "https://crests.football-data.org/2.png",
-        "score": 1
-      },
-      "tv": {
-        "known": true,
-        "channels": [
-          "Sky"
-        ],
-        "free": false,
-        "note": "Konferenz auf DAZN"
-      },
-      "odds": {
-        "known": false
-      },
-      "prediction": {
-        "available": false
-      }
-    },
-    {
-      "id": "fd-565883",
-      "competition": "Bundesliga",
-      "competitionStage": "12. Spieltag",
-      "dateLocal": "2026-12-05",
-      "kickoff": "2026-12-05T15:30:00+01:00",
-      "kickoffKnown": true,
-      "status": "finished",
-      "minute": null,
-      "home": {
-        "name": "FC Augsburg",
-        "short": "FCA",
-        "crest": "https://crests.football-data.org/16.png",
-        "score": 2
-      },
-      "away": {
-        "name": "1. FC Köln",
-        "short": "KOE",
-        "crest": "https://crests.football-data.org/1.png",
-        "score": 0
-      },
-      "tv": {
-        "known": true,
-        "channels": [
-          "Sky"
-        ],
-        "free": false,
-        "note": "Konferenz auf DAZN"
-      },
-      "odds": {
-        "known": false
-      },
-      "prediction": {
-        "available": false
-      }
-    },
-    {
-      "id": "fd-565878",
-      "competition": "Bundesliga",
-      "competitionStage": "12. Spieltag",
-      "dateLocal": "2026-12-05",
-      "kickoff": "2026-12-05T18:30:00+01:00",
-      "kickoffKnown": true,
-      "status": "finished",
-      "minute": null,
-      "home": {
-        "name": "Eintracht Frankfurt",
-        "short": "SGE",
-        "crest": "https://crests.football-data.org/19.png",
-        "score": 2
-      },
-      "away": {
-        "name": "SV Werder Bremen",
-        "short": "SVW",
-        "crest": "https://crests.football-data.org/12.png",
-        "score": 1
-      },
-      "tv": {
-        "known": true,
-        "channels": [
-          "Sky"
-        ],
-        "free": false,
-        "note": null
-      },
-      "odds": {
-        "known": false
-      },
-      "prediction": {
-        "available": false
-      }
-    },
     {
       "id": "fd-565876",
       "competition": "Bundesliga",
@@ -320,12 +104,10 @@
       "tv": {
         "known": true,
         "channels": [
-          "DAZN 1",
-          "DAZN 2",
-          "Sky"
+          "DAZN"
         ],
         "free": false,
-        "note": null
+        "note": "Dienstags-Topspiel bei Amazon Prime Video"
       },
       "odds": {
         "known": false
@@ -358,11 +140,10 @@
       "tv": {
         "known": true,
         "channels": [
-          "DAZN 2",
-          "Sky"
+          "DAZN"
         ],
         "free": false,
-        "note": null
+        "note": "Dienstags-Topspiel bei Amazon Prime Video"
       },
       "odds": {
         "known": false
@@ -395,11 +176,10 @@
       "tv": {
         "known": true,
         "channels": [
-          "DAZN 2",
-          "Sky"
+          "DAZN"
         ],
         "free": false,
-        "note": null
+        "note": "Dienstags-Topspiel bei Amazon Prime Video"
       },
       "odds": {
         "known": false
@@ -432,11 +212,10 @@
       "tv": {
         "known": true,
         "channels": [
-          "DAZN 2",
-          "Sky"
+          "DAZN"
         ],
         "free": false,
-        "note": null
+        "note": "Dienstags-Topspiel bei Amazon Prime Video"
       },
       "odds": {
         "known": false
@@ -469,10 +248,10 @@
       "tv": {
         "known": true,
         "channels": [
-          "Sky"
+          "DAZN"
         ],
         "free": false,
-        "note": null
+        "note": "Dienstags-Topspiel bei Amazon Prime Video"
       },
       "odds": {
         "known": false
@@ -505,11 +284,10 @@
       "tv": {
         "known": true,
         "channels": [
-          "DAZN 2",
-          "Sky"
+          "DAZN"
         ],
         "free": false,
-        "note": null
+        "note": "Dienstags-Topspiel bei Amazon Prime Video"
       },
       "odds": {
         "known": false
@@ -542,11 +320,10 @@
       "tv": {
         "known": true,
         "channels": [
-          "DAZN 2",
-          "Sky"
+          "DAZN"
         ],
         "free": false,
-        "note": null
+        "note": "Dienstags-Topspiel bei Amazon Prime Video"
       },
       "odds": {
         "known": false
@@ -579,12 +356,10 @@
       "tv": {
         "known": true,
         "channels": [
-          "DAZN 1",
-          "DAZN 2",
-          "Sky"
+          "DAZN"
         ],
         "free": false,
-        "note": null
+        "note": "Dienstags-Topspiel bei Amazon Prime Video"
       },
       "odds": {
         "known": false
@@ -617,11 +392,10 @@
       "tv": {
         "known": true,
         "channels": [
-          "DAZN 2",
-          "Sky"
+          "DAZN"
         ],
         "free": false,
-        "note": null
+        "note": "Dienstags-Topspiel bei Amazon Prime Video"
       },
       "odds": {
         "known": false
@@ -671,16 +445,16 @@
         "confidence": 0.65,
         "probs": {
           "home": 0.65,
-          "draw": 0.25,
-          "away": 0.1
+          "draw": 0.2,
+          "away": 0.15
         },
         "reasons": [
-          "Real Betis hat Heimvorteil",
-          "Como 1907 zeigt schwache Auswärtsform",
-          "Real Betis ist in besserer Verfassung"
+          "Starke Heimform von Real Betis",
+          "Como 1907 mit schwacher Auswärtsbilanz",
+          "Real Betis hat mehr Qualität im Kader"
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-08T09:54:56.673901+00:00"
+        "generatedAt": "2026-12-09T09:46:30.800119+00:00"
       }
     },
     {
@@ -719,20 +493,20 @@
       "prediction": {
         "available": true,
         "outcome": "Sieg Shakhtar Donetsk",
-        "scoreline": "1:2",
-        "confidence": 0.4,
+        "scoreline": "0:2",
+        "confidence": 0.5,
         "probs": {
-          "home": 0.3,
+          "home": 0.2,
           "draw": 0.3,
-          "away": 0.4
+          "away": 0.5
         },
         "reasons": [
-          "Shakhtar Donetsk hat die bessere aktuelle Form und ist international erfahrener.",
-          "Slovan Bratislava hat bereits keine Chance mehr auf das Weiterkommen und spielt ohne Druck.",
-          "Shakhtar Donetsk benötigt einen Sieg, um sich für die nächste Runde zu qualifizieren."
+          "Shakhtar Donetsk hat die deutlich bessere Form in den letzten Spielen",
+          "Slovan Bratislava hat bereits keine Chance mehr auf das Weiterkommen",
+          "Shakhtar Donetsk benötigt einen Sieg für die K.o.-Phase"
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-08T09:54:58.293587+00:00"
+        "generatedAt": "2026-12-09T09:46:32.506956+00:00"
       }
     },
     {
@@ -770,21 +544,21 @@
       },
       "prediction": {
         "available": true,
-        "outcome": "Sieg Arsenal FC",
-        "scoreline": "2:1",
-        "confidence": 0.55,
+        "outcome": "Unentschieden",
+        "scoreline": "1:1",
+        "confidence": 0.4,
         "probs": {
-          "home": 0.55,
-          "draw": 0.25,
+          "home": 0.4,
+          "draw": 0.4,
           "away": 0.2
         },
         "reasons": [
-          "Arsenal hat Heimvorteil und ist in guter Form",
-          "Real Madrid hat bereits das Weiterkommen gesichert und könnte rotieren",
-          "Arsenal benötigt einen Sieg für die Gruppenphase-Platzierung"
+          "Arsenal zuletzt stark in Form, besonders zuhause.",
+          "Real Madrid hat die Erfahrung und Qualität, auch auswärts zu punkten.",
+          "Beide Teams könnten auf ein Unentschieden spielen, um die Gruppenphase zu sichern."
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-08T09:54:59.940744+00:00"
+        "generatedAt": "2026-12-09T09:46:34.347088+00:00"
       }
     },
     {
@@ -832,12 +606,12 @@
           "away": 0.4
         },
         "reasons": [
-          "Dortmunds Form zuletzt schwankend",
-          "Inter hat die stabilere Defensive",
-          "Auswärtsstärke von Inter in der Champions League"
+          "Dortmund hat bereits die nächste Runde erreicht und könnte rotieren.",
+          "Inter benötigt einen Sieg, um sicher weiterzukommen.",
+          "Inter zeigte zuletzt eine stabilere Leistungen in der Liga."
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-08T09:55:01.474119+00:00"
+        "generatedAt": "2026-12-09T09:46:35.984118+00:00"
       }
     },
     {
@@ -886,10 +660,10 @@
         "reasons": [
           "PSV mit starker Heimform in der Gruppenphase",
           "Atlético defensiv stabil, aber auswärts oft torarm",
-          "Beide Teams benötigen mindestens einen Punkt für das Weiterkommen"
+          "Beide Teams haben gute Chancen auf das Weiterkommen, was zu einem vorsichtigen Spiel führen könnte"
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-08T09:55:02.996133+00:00"
+        "generatedAt": "2026-12-09T09:46:37.703742+00:00"
       }
     },
     {
@@ -936,12 +710,12 @@
           "away": 0.1
         },
         "reasons": [
-          "Liverpool hat Heimvorteil und starke Offensive",
-          "Porto ist bereits ausgeschieden und hat wenig zu gewinnen",
-          "Liverpool benötigt einen Sieg für die Gruppenphase-Platzierung"
+          "Liverpool hat eine starke Heimbilanz in der Champions League.",
+          "Porto hat in dieser Saison auswärts Probleme gezeigt.",
+          "Liverpool ist in besserer Form und hat mehr Qualität im Kader."
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-08T09:55:04.633790+00:00"
+        "generatedAt": "2026-12-09T09:46:39.437985+00:00"
       }
     },
     {
@@ -1015,21 +789,21 @@
       },
       "prediction": {
         "available": true,
-        "outcome": "Sieg Fenerbahçe SK",
-        "scoreline": "1:2",
+        "outcome": "Unentschieden",
+        "scoreline": "1:1",
         "confidence": 0.4,
         "probs": {
-          "home": 0.3,
-          "draw": 0.3,
-          "away": 0.4
+          "home": 0.4,
+          "draw": 0.4,
+          "away": 0.2
         },
         "reasons": [
-          "Fenerbahçe hat die bessere aktuelle Form",
-          "LASK hat bereits keine Chance mehr auf das Weiterkommen",
-          "Fenerbahçe benötigt einen Sieg für die Europa League Qualifikation"
+          "LASK zu Hause stark, aber Fenerbahce mit guter Auswärtsform",
+          "Beide Teams brauchen Punkte, um weiterzukommen",
+          "Fenerbahce hat die höhere individuelle Qualität"
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-08T09:55:06.221553+00:00"
+        "generatedAt": "2026-12-09T09:46:41.126834+00:00"
       }
     },
     {
@@ -1068,20 +842,20 @@
       "prediction": {
         "available": true,
         "outcome": "Sieg VfB Stuttgart",
-        "scoreline": "2:1",
-        "confidence": 0.55,
+        "scoreline": "1:0",
+        "confidence": 0.6,
         "probs": {
-          "home": 0.55,
+          "home": 0.6,
           "draw": 0.25,
-          "away": 0.2
+          "away": 0.15
         },
         "reasons": [
-          "Stuttgart in guter Form und heimstark",
-          "Lille mit Auswärtsschwächen in der Liga",
-          "Stuttgart benötigt Sieg für Weiterkommen"
+          "Stuttgart hat Heimvorteil und ist in guter Form",
+          "Lille hat zuletzt auswärts geschwächelt",
+          "Beide Teams haben unterschiedliche Ziele in diesem Spiel"
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-08T09:55:07.841892+00:00"
+        "generatedAt": "2026-12-09T09:46:43.064718+00:00"
       }
     },
     {
@@ -1124,16 +898,16 @@
         "confidence": 0.55,
         "probs": {
           "home": 0.55,
-          "draw": 0.25,
-          "away": 0.2
+          "draw": 0.3,
+          "away": 0.15
         },
         "reasons": [
-          "HSV mit starker Heimbilanz",
-          "Schalke kämpft mit Auswärtsschwäche",
-          "Formkurve spricht leicht für HSV"
+          "HSV mit starker Heimform in dieser Saison",
+          "Schalke kämpft auswärts mit Konstanz",
+          "Tabellarisch sind beide Teams eng beieinander, der Heimvorteil gibt den Ausschlag"
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-08T09:55:09.352946+00:00"
+        "generatedAt": "2026-12-09T09:46:44.781266+00:00"
       }
     },
     {
@@ -1227,19 +1001,19 @@
         "available": true,
         "outcome": "Sieg VfB Stuttgart",
         "scoreline": "2:0",
-        "confidence": 0.65,
+        "confidence": 0.6,
         "probs": {
-          "home": 0.65,
-          "draw": 0.2,
+          "home": 0.6,
+          "draw": 0.25,
           "away": 0.15
         },
         "reasons": [
-          "Starke Heimform des VfB Stuttgart",
-          "Aktuell schwache Auswärtsform von Union Berlin",
-          "VfB Stuttgart hat die klar bessere Tabellensituation"
+          "Stuttgart in starker Form und heimstark",
+          "Union Berlin mit Formschwankungen auswärts",
+          "Stuttgarts Offensivstärke gegen Unions defensive Anfälligkeit"
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-08T09:55:11.535632+00:00"
+        "generatedAt": "2026-12-09T09:46:46.615327+00:00"
       }
     },
     {
@@ -1285,12 +1059,12 @@
           "away": 0.15
         },
         "reasons": [
-          "Dortmund hat Heimvorteil und starke Offensive",
-          "Augsburg zeigt zuletzt schwankende Leistungen",
-          "Dortmunds Tabellenposition motiviert zu einem Sieg"
+          "Dortmund hat eine starke Heimbilanz",
+          "Augsburg ist auswärts anfällig",
+          "Dortmunds Offensive ist gut in Form"
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-08T09:55:13.051377+00:00"
+        "generatedAt": "2026-12-09T09:46:48.276685+00:00"
       }
     },
     {
@@ -1385,16 +1159,16 @@
         "confidence": 0.4,
         "probs": {
           "home": 0.4,
-          "draw": 0.4,
-          "away": 0.2
+          "draw": 0.35,
+          "away": 0.25
         },
         "reasons": [
           "Gladbach heimstark, aber unkonstant",
-          "Frankfurt defensiv stabil, aber auswärts schwächer",
-          "Beide Teams im Mittelfeld der Tabelle ohne klaren Vorteil"
+          "Frankfurt in guter Verfassung, aber auswärts anfällig",
+          "Beide Teams haben ähnliche defensive Stärken und Schwächen"
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-08T09:55:14.530267+00:00"
+        "generatedAt": "2026-12-09T09:46:50.077030+00:00"
       }
     },
     {
@@ -1441,12 +1215,12 @@
           "away": 0.2
         },
         "reasons": [
-          "Mainz heimstark, aber Freiburg konstant",
-          "Beide Teams defensiv solide",
-          "Formkurve beider Teams zuletzt ausgeglichen"
+          "Mainz mit Heimvorteil, aber schwankender Form",
+          "Freiburg defensiv stabil, aber auswärts oft unauffällig",
+          "Beide Teams im Tabellenmittelfeld ohne klaren Aufwärtstrend"
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-08T09:55:16.000548+00:00"
+        "generatedAt": "2026-12-09T09:46:51.830244+00:00"
       }
     },
     {
@@ -1577,9 +1351,10 @@
       "tv": {
         "known": true,
         "channels": [
+          "Sat.1",
           "Sky"
         ],
-        "free": false,
+        "free": true,
         "note": null
       },
       "odds": {
