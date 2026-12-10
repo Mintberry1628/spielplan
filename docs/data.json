@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T02:26:24.089002+00:00",
+  "generatedAt": "2026-12-10T17:45:03.698095+00:00",
   "timezone": "Europe/Berlin",
   "isSample": false,
   "favoriteTeams": [
@@ -339,19 +339,19 @@
       "dateLocal": "2026-12-09",
       "kickoff": "2026-12-09T18:45:00+01:00",
       "kickoffKnown": true,
-      "status": "scheduled",
+      "status": "finished",
       "minute": null,
       "home": {
         "name": "Real Betis Balompié",
         "short": "BET",
         "crest": "https://crests.football-data.org/90.png",
-        "score": null
+        "score": 0
       },
       "away": {
         "name": "Como 1907",
         "short": "COM",
         "crest": "https://crests.football-data.org/7397.png",
-        "score": null
+        "score": 0
       },
       "tv": {
         "known": true,
@@ -365,22 +365,7 @@
         "known": false
       },
       "prediction": {
-        "available": true,
-        "outcome": "Sieg Real Betis Balompié",
-        "scoreline": "2:0",
-        "confidence": 0.65,
-        "probs": {
-          "home": 0.65,
-          "draw": 0.2,
-          "away": 0.15
-        },
-        "reasons": [
-          "Starke Heimform von Real Betis",
-          "Como 1907 mit schwacher Auswärtsbilanz",
-          "Real Betis hat mehr Qualität im Kader"
-        ],
-        "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-09T09:46:30.800119+00:00"
+        "available": false
       }
     },
     {
@@ -390,19 +375,19 @@
       "dateLocal": "2026-12-09",
       "kickoff": "2026-12-09T18:45:00+01:00",
       "kickoffKnown": true,
-      "status": "scheduled",
+      "status": "finished",
       "minute": null,
       "home": {
         "name": "ŠK Slovan Bratislava",
         "short": "SBA",
         "crest": "https://crests.football-data.org/7509.png",
-        "score": null
+        "score": 0
       },
       "away": {
         "name": "FK Shakhtar Donetsk",
         "short": "SHD",
         "crest": "https://crests.football-data.org/1887.png",
-        "score": null
+        "score": 3
       },
       "tv": {
         "known": true,
@@ -416,22 +401,7 @@
         "known": false
       },
       "prediction": {
-        "available": true,
-        "outcome": "Sieg Shakhtar Donetsk",
-        "scoreline": "0:2",
-        "confidence": 0.5,
-        "probs": {
-          "home": 0.2,
-          "draw": 0.3,
-          "away": 0.5
-        },
-        "reasons": [
-          "Shakhtar Donetsk hat die deutlich bessere Form in den letzten Spielen",
-          "Slovan Bratislava hat bereits keine Chance mehr auf das Weiterkommen",
-          "Shakhtar Donetsk benötigt einen Sieg für die K.o.-Phase"
-        ],
-        "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-09T09:46:32.506956+00:00"
+        "available": false
       }
     },
     {
@@ -441,19 +411,19 @@
       "dateLocal": "2026-12-09",
       "kickoff": "2026-12-09T21:00:00+01:00",
       "kickoffKnown": true,
-      "status": "scheduled",
+      "status": "finished",
       "minute": null,
       "home": {
         "name": "Arsenal FC",
         "short": "ARS",
         "crest": "https://crests.football-data.org/57.png",
-        "score": null
+        "score": 2
       },
       "away": {
         "name": "Real Madrid CF",
         "short": "RMA",
         "crest": "https://crests.football-data.org/86.png",
-        "score": null
+        "score": 4
       },
       "tv": {
         "known": true,
@@ -467,22 +437,7 @@
         "known": false
       },
       "prediction": {
-        "available": true,
-        "outcome": "Unentschieden",
-        "scoreline": "1:1",
-        "confidence": 0.4,
-        "probs": {
-          "home": 0.4,
-          "draw": 0.4,
-          "away": 0.2
-        },
-        "reasons": [
-          "Arsenal zuletzt stark in Form, besonders zuhause.",
-          "Real Madrid hat die Erfahrung und Qualität, auch auswärts zu punkten.",
-          "Beide Teams könnten auf ein Unentschieden spielen, um die Gruppenphase zu sichern."
-        ],
-        "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-09T09:46:34.347088+00:00"
+        "available": false
       }
     },
     {
@@ -492,19 +447,19 @@
       "dateLocal": "2026-12-09",
       "kickoff": "2026-12-09T21:00:00+01:00",
       "kickoffKnown": true,
-      "status": "scheduled",
+      "status": "finished",
       "minute": null,
       "home": {
         "name": "Borussia Dortmund",
         "short": "BVB",
         "crest": "https://crests.football-data.org/4.png",
-        "score": null
+        "score": 2
       },
       "away": {
         "name": "FC Internazionale Milano",
         "short": "INT",
         "crest": "https://crests.football-data.org/108.png",
-        "score": null
+        "score": 1
       },
       "tv": {
         "known": true,
@@ -518,22 +473,7 @@
         "known": false
       },
       "prediction": {
-        "available": true,
-        "outcome": "Sieg FC Internazionale Milano",
-        "scoreline": "1:2",
-        "confidence": 0.4,
-        "probs": {
-          "home": 0.3,
-          "draw": 0.3,
-          "away": 0.4
-        },
-        "reasons": [
-          "Dortmund hat bereits die nächste Runde erreicht und könnte rotieren.",
-          "Inter benötigt einen Sieg, um sicher weiterzukommen.",
-          "Inter zeigte zuletzt eine stabilere Leistungen in der Liga."
-        ],
-        "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-09T09:46:35.984118+00:00"
+        "available": false
       }
     },
     {
@@ -543,19 +483,19 @@
       "dateLocal": "2026-12-09",
       "kickoff": "2026-12-09T21:00:00+01:00",
       "kickoffKnown": true,
-      "status": "scheduled",
+      "status": "finished",
       "minute": null,
       "home": {
         "name": "PSV",
         "short": "PSV",
         "crest": "https://crests.football-data.org/674.png",
-        "score": null
+        "score": 1
       },
       "away": {
         "name": "Club Atlético de Madrid",
         "short": "ATL",
         "crest": "https://crests.football-data.org/78.png",
-        "score": null
+        "score": 1
       },
       "tv": {
         "known": true,
@@ -569,22 +509,7 @@
         "known": false
       },
       "prediction": {
-        "available": true,
-        "outcome": "Unentschieden",
-        "scoreline": "1:1",
-        "confidence": 0.4,
-        "probs": {
-          "home": 0.4,
-          "draw": 0.4,
-          "away": 0.2
-        },
-        "reasons": [
-          "PSV mit starker Heimform in der Gruppenphase",
-          "Atlético defensiv stabil, aber auswärts oft torarm",
-          "Beide Teams haben gute Chancen auf das Weiterkommen, was zu einem vorsichtigen Spiel führen könnte"
-        ],
-        "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-09T09:46:37.703742+00:00"
+        "available": false
       }
     },
     {
@@ -594,19 +519,19 @@
       "dateLocal": "2026-12-09",
       "kickoff": "2026-12-09T21:00:00+01:00",
       "kickoffKnown": true,
-      "status": "scheduled",
+      "status": "finished",
       "minute": null,
       "home": {
         "name": "Liverpool FC",
         "short": "LIV",
         "crest": "https://crests.football-data.org/64.png",
-        "score": null
+        "score": 1
       },
       "away": {
         "name": "FC Porto",
         "short": "FCP",
         "crest": "https://crests.football-data.org/503.png",
-        "score": null
+        "score": 2
       },
       "tv": {
         "known": true,
@@ -620,22 +545,7 @@
         "known": false
       },
       "prediction": {
-        "available": true,
-        "outcome": "Sieg Liverpool FC",
-        "scoreline": "3:1",
-        "confidence": 0.7,
-        "probs": {
-          "home": 0.7,
-          "draw": 0.2,
-          "away": 0.1
-        },
-        "reasons": [
-          "Liverpool hat eine starke Heimbilanz in der Champions League.",
-          "Porto hat in dieser Saison auswärts Probleme gezeigt.",
-          "Liverpool ist in besserer Form und hat mehr Qualität im Kader."
-        ],
-        "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-09T09:46:39.437985+00:00"
+        "available": false
       }
     },
     {
@@ -645,19 +555,19 @@
       "dateLocal": "2026-12-09",
       "kickoff": "2026-12-09T21:00:00+01:00",
       "kickoffKnown": true,
-      "status": "scheduled",
+      "status": "finished",
       "minute": null,
       "home": {
         "name": "Racing Club de Lens",
         "short": "RCL",
         "crest": "https://crests.football-data.org/546.png",
-        "score": null
+        "score": 4
       },
       "away": {
         "name": "FK Bodø/Glimt",
         "short": "FK",
         "crest": "https://crests.football-data.org/5721.png",
-        "score": null
+        "score": 0
       },
       "tv": {
         "known": true,
@@ -681,19 +591,19 @@
       "dateLocal": "2026-12-09",
       "kickoff": "2026-12-09T21:00:00+01:00",
       "kickoffKnown": true,
-      "status": "scheduled",
+      "status": "finished",
       "minute": null,
       "home": {
         "name": "LASK Linz",
         "short": "LIN",
         "crest": "https://crests.football-data.org/2016.png",
-        "score": null
+        "score": 2
       },
       "away": {
         "name": "Fenerbahçe SK",
         "short": "FEN",
         "crest": "https://crests.football-data.org/613.png",
-        "score": null
+        "score": 2
       },
       "tv": {
         "known": true,
@@ -707,22 +617,7 @@
         "known": false
       },
       "prediction": {
-        "available": true,
-        "outcome": "Unentschieden",
-        "scoreline": "1:1",
-        "confidence": 0.4,
-        "probs": {
-          "home": 0.4,
-          "draw": 0.4,
-          "away": 0.2
-        },
-        "reasons": [
-          "LASK zu Hause stark, aber Fenerbahce mit guter Auswärtsform",
-          "Beide Teams brauchen Punkte, um weiterzukommen",
-          "Fenerbahce hat die höhere individuelle Qualität"
-        ],
-        "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-09T09:46:41.126834+00:00"
+        "available": false
       }
     },
     {
@@ -732,19 +627,19 @@
       "dateLocal": "2026-12-09",
       "kickoff": "2026-12-09T21:00:00+01:00",
       "kickoffKnown": true,
-      "status": "scheduled",
+      "status": "finished",
       "minute": null,
       "home": {
         "name": "VfB Stuttgart",
         "short": "VFB",
         "crest": "https://crests.football-data.org/10.png",
-        "score": null
+        "score": 0
       },
       "away": {
         "name": "Lille OSC",
         "short": "LIL",
         "crest": "https://crests.football-data.org/521.png",
-        "score": null
+        "score": 1
       },
       "tv": {
         "known": true,
@@ -758,22 +653,7 @@
         "known": false
       },
       "prediction": {
-        "available": true,
-        "outcome": "Sieg VfB Stuttgart",
-        "scoreline": "1:0",
-        "confidence": 0.6,
-        "probs": {
-          "home": 0.6,
-          "draw": 0.25,
-          "away": 0.15
-        },
-        "reasons": [
-          "Stuttgart hat Heimvorteil und ist in guter Form",
-          "Lille hat zuletzt auswärts geschwächelt",
-          "Beide Teams haben unterschiedliche Ziele in diesem Spiel"
-        ],
-        "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-09T09:46:43.064718+00:00"
+        "available": false
       }
     },
     {
@@ -816,16 +696,16 @@
         "confidence": 0.55,
         "probs": {
           "home": 0.55,
-          "draw": 0.3,
-          "away": 0.15
+          "draw": 0.25,
+          "away": 0.2
         },
         "reasons": [
-          "HSV mit starker Heimform in dieser Saison",
-          "Schalke kämpft auswärts mit Konstanz",
-          "Tabellarisch sind beide Teams eng beieinander, der Heimvorteil gibt den Ausschlag"
+          "HSV mit starker Heimform",
+          "Schalke kämpft auswärts",
+          "Tabellarische Dichte spricht für Heimsieg"
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-09T09:46:44.781266+00:00"
+        "generatedAt": "2026-12-10T17:44:54.633157+00:00"
       }
     },
     {
@@ -927,11 +807,11 @@
         },
         "reasons": [
           "Stuttgart in starker Form und heimstark",
-          "Union Berlin mit Formschwankungen auswärts",
-          "Stuttgarts Offensivstärke gegen Unions defensive Anfälligkeit"
+          "Union Berlin mit schwacher Auswärtsbilanz",
+          "Stuttgarts offensive Durchschlagskraft"
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-09T09:46:46.615327+00:00"
+        "generatedAt": "2026-12-10T17:44:56.190490+00:00"
       }
     },
     {
@@ -977,12 +857,12 @@
           "away": 0.15
         },
         "reasons": [
-          "Dortmund hat eine starke Heimbilanz",
-          "Augsburg ist auswärts anfällig",
-          "Dortmunds Offensive ist gut in Form"
+          "Dortmunds starke Heimform",
+          "Augsburgs Auswärtsschwäche",
+          "Qualitativer Unterschied im Kader"
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-09T09:46:48.276685+00:00"
+        "generatedAt": "2026-12-10T17:44:57.955487+00:00"
       }
     },
     {
@@ -1020,7 +900,22 @@
         "known": false
       },
       "prediction": {
-        "available": false
+        "available": true,
+        "outcome": "Sieg RB Leipzig",
+        "scoreline": "1:2",
+        "confidence": 0.4,
+        "probs": {
+          "home": 0.3,
+          "draw": 0.3,
+          "away": 0.4
+        },
+        "reasons": [
+          "Kölns schwache Heimform",
+          "Leipzigs offensive Stärke",
+          "Kölns defensive Anfälligkeit"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generatedAt": "2026-12-10T17:44:59.444529+00:00"
       }
     },
     {
@@ -1057,21 +952,21 @@
       },
       "prediction": {
         "available": true,
-        "outcome": "Unentschieden",
-        "scoreline": "1:1",
-        "confidence": 0.4,
+        "outcome": "Sieg Borussia Mönchengladbach",
+        "scoreline": "2:1",
+        "confidence": 0.5,
         "probs": {
-          "home": 0.4,
-          "draw": 0.35,
-          "away": 0.25
+          "home": 0.5,
+          "draw": 0.3,
+          "away": 0.2
         },
         "reasons": [
-          "Gladbach heimstark, aber unkonstant",
-          "Frankfurt in guter Verfassung, aber auswärts anfällig",
-          "Beide Teams haben ähnliche defensive Stärken und Schwächen"
+          "Gladbach hat Heimvorteil",
+          "Frankfurt zuletzt formschwach",
+          "Gladbachs Offensive zuletzt stabil"
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-09T09:46:50.077030+00:00"
+        "generatedAt": "2026-12-10T17:45:01.052403+00:00"
       }
     },
     {
@@ -1118,12 +1013,12 @@
           "away": 0.2
         },
         "reasons": [
-          "Mainz mit Heimvorteil, aber schwankender Form",
-          "Freiburg defensiv stabil, aber auswärts oft unauffällig",
-          "Beide Teams im Tabellenmittelfeld ohne klaren Aufwärtstrend"
+          "Mainz ist zuhause stark, aber Freiburgs Defensive ist schwer zu knacken.",
+          "Beide Teams zeigten zuletzt wechselhafte Leistungen.",
+          "Die Tabellensituation ist eng, beide brauchen Punkte, was zu einem vorsichtigen Spiel führen könnte."
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-09T09:46:51.830244+00:00"
+        "generatedAt": "2026-12-10T17:45:02.697765+00:00"
       }
     },
     {
