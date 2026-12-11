@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T17:45:03.698095+00:00",
+  "generatedAt": "2026-12-11T08:54:59.646561+00:00",
   "timezone": "Europe/Berlin",
   "isSample": false,
   "favoriteTeams": [
@@ -732,9 +732,9 @@
       "tv": {
         "known": true,
         "channels": [
+          "DAZN 1",
           "Sky",
-          "DAZN",
-          "WOW"
+          "DAZN"
         ],
         "free": false,
         "note": null
@@ -744,21 +744,21 @@
       },
       "prediction": {
         "available": true,
-        "outcome": "Sieg Heim",
-        "scoreline": "2:1",
-        "confidence": 0.55,
+        "outcome": "Unentschieden",
+        "scoreline": "1:1",
+        "confidence": 0.4,
         "probs": {
-          "home": 0.55,
-          "draw": 0.25,
+          "home": 0.4,
+          "draw": 0.4,
           "away": 0.2
         },
         "reasons": [
-          "Paderborn hat Heimvorteil",
-          "Elversberg in schwacher Form",
-          "Paderborns offensive Stärke"
+          "Beide Teams kämpfen um den Klassenerhalt und sind formschwach.",
+          "Paderborn hat einen leichten Heimvorteil, aber Elversberg ist auswärts oft zäh.",
+          "Die knappe Tabellensituation deutet auf ein vorsichtiges Spiel beider Seiten hin."
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-10T02:26:17.498304+00:00"
+        "generatedAt": "2026-12-11T08:54:46.842613+00:00"
       }
     },
     {
@@ -785,9 +785,9 @@
       "tv": {
         "known": true,
         "channels": [
+          "DAZN 1",
           "Sky",
-          "DAZN",
-          "WOW"
+          "DAZN"
         ],
         "free": false,
         "note": null
@@ -838,6 +838,7 @@
       "tv": {
         "known": true,
         "channels": [
+          "DAZN 1",
           "Sky"
         ],
         "free": false,
@@ -889,9 +890,9 @@
       "tv": {
         "known": true,
         "channels": [
+          "DAZN 1",
           "Sky",
-          "DAZN",
-          "WOW"
+          "DAZN"
         ],
         "free": false,
         "note": null
@@ -993,6 +994,7 @@
       "tv": {
         "known": true,
         "channels": [
+          "DAZN 1",
           "DAZN",
           "Sky"
         ],
@@ -1045,6 +1047,7 @@
       "tv": {
         "known": true,
         "channels": [
+          "DAZN 2",
           "DAZN",
           "Sky"
         ],
@@ -1055,22 +1058,7 @@
         "known": false
       },
       "prediction": {
-        "available": true,
-        "outcome": "Sieg FC Bayern München",
-        "scoreline": "1:3",
-        "confidence": 0.6,
-        "probs": {
-          "home": 0.2,
-          "draw": 0.2,
-          "away": 0.6
-        },
-        "reasons": [
-          "Bayern mit klar besserer Form und Tabellenplatzierung",
-          "Hoffenheim hat mehrere wichtige Ausfälle zu beklagen",
-          "Bayern hat eine starke Auswärtsbilanz gegen Hoffenheim"
-        ],
-        "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-10T02:26:19.731911+00:00"
+        "available": false
       }
     },
     {
@@ -1097,6 +1085,7 @@
       "tv": {
         "known": true,
         "channels": [
+          "DAZN 1",
           "DAZN",
           "Sky"
         ],
@@ -1110,19 +1099,19 @@
         "available": true,
         "outcome": "Sieg Bayer 04 Leverkusen",
         "scoreline": "1:3",
-        "confidence": 0.6,
+        "confidence": 0.5,
         "probs": {
           "home": 0.2,
-          "draw": 0.2,
-          "away": 0.6
+          "draw": 0.3,
+          "away": 0.5
         },
         "reasons": [
-          "Leverkusen ist in überragender Verfassung und ungeschlagen.",
-          "Bremen hat zuletzt schwankende Leistungen gezeigt.",
-          "Leverkusen hat die individuell stärkere Mannschaft."
+          "Leverkusen in starker Verfassung",
+          "Bremen mit Auswärtsschwächen",
+          "Leverkusen hat die individuell besseren Spieler"
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-10T02:26:21.371495+00:00"
+        "generatedAt": "2026-12-11T08:54:49.022251+00:00"
       }
     },
     {
@@ -1169,12 +1158,12 @@
           "away": 0.05
         },
         "reasons": [
-          "FC Bayern München ist in überragender Verfassung und hat eine starke Heimform.",
-          "SV Werder Bremen hat auswärts große Schwierigkeiten und eine negative Bilanz gegen Bayern.",
-          "Der Kader von Bayern ist deutlich stärker und tiefer besetzt."
+          "FC Bayern München mit starker Heimbilanz",
+          "SV Werder Bremen in schwacher Verfassung auswärts",
+          "Deutlicher Qualitätsunterschied im Kader"
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-10T02:26:23.088676+00:00"
+        "generatedAt": "2026-12-11T08:54:50.634589+00:00"
       }
     },
     {
@@ -1212,7 +1201,22 @@
         "known": false
       },
       "prediction": {
-        "available": false
+        "available": true,
+        "outcome": "Sieg Hamburger SV",
+        "scoreline": "1:2",
+        "confidence": 0.4,
+        "probs": {
+          "home": 0.3,
+          "draw": 0.3,
+          "away": 0.4
+        },
+        "reasons": [
+          "Elversberg mit schwacher Heimbilanz",
+          "HSV in guter Form auswärts",
+          "Elversberg kämpft um den Klassenerhalt, HSV um den Aufstieg"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generatedAt": "2026-12-11T08:54:52.253087+00:00"
       }
     },
     {
@@ -1250,7 +1254,22 @@
         "known": false
       },
       "prediction": {
-        "available": false
+        "available": true,
+        "outcome": "Sieg Bayer 04 Leverkusen",
+        "scoreline": "3:1",
+        "confidence": 0.65,
+        "probs": {
+          "home": 0.65,
+          "draw": 0.2,
+          "away": 0.15
+        },
+        "reasons": [
+          "Leverkusen ist in überragender Verfassung und ungeschlagen.",
+          "Frankfurt zeigt zuletzt schwankende Leistungen.",
+          "Leverkusen hat einen starken Heimvorteil und eine offensive Dominanz."
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generatedAt": "2026-12-11T08:54:53.875230+00:00"
       }
     },
     {
@@ -1288,7 +1307,22 @@
         "known": false
       },
       "prediction": {
-        "available": false
+        "available": true,
+        "outcome": "Sieg Heim",
+        "scoreline": "1:0",
+        "confidence": 0.55,
+        "probs": {
+          "home": 0.55,
+          "draw": 0.3,
+          "away": 0.15
+        },
+        "reasons": [
+          "Mainz mit starker Heimbilanz gegen Köln",
+          "Köln in schwacher Form auswärts",
+          "Mainz braucht Punkte im Abstiegskampf"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generatedAt": "2026-12-11T08:54:55.507430+00:00"
       }
     },
     {
@@ -1326,7 +1360,22 @@
         "known": false
       },
       "prediction": {
-        "available": false
+        "available": true,
+        "outcome": "Sieg FC Augsburg",
+        "scoreline": "2:0",
+        "confidence": 0.6,
+        "probs": {
+          "home": 0.6,
+          "draw": 0.25,
+          "away": 0.15
+        },
+        "reasons": [
+          "Augsburg ist heimstark und in guter Form",
+          "Paderborn hat auswärts Schwächen",
+          "Augsburg hat die bessere Tabellensituation"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generatedAt": "2026-12-11T08:54:57.052089+00:00"
       }
     },
     {
@@ -1362,7 +1411,22 @@
         "known": false
       },
       "prediction": {
-        "available": false
+        "available": true,
+        "outcome": "Sieg RB Leipzig",
+        "scoreline": "2:1",
+        "confidence": 0.55,
+        "probs": {
+          "home": 0.55,
+          "draw": 0.25,
+          "away": 0.2
+        },
+        "reasons": [
+          "RB Leipzig mit starker Heimform in dieser Saison",
+          "Borussia Dortmund zuletzt auswärts anfällig",
+          "Leipzig hat die bessere Ausgangslage in der Tabelle"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generatedAt": "2026-12-11T08:54:58.646259+00:00"
       }
     },
     {
@@ -1389,7 +1453,8 @@
       "tv": {
         "known": true,
         "channels": [
-          "DAZN"
+          "DAZN",
+          "Sky"
         ],
         "free": false,
         "note": null
@@ -1425,7 +1490,8 @@
       "tv": {
         "known": true,
         "channels": [
-          "DAZN"
+          "DAZN",
+          "Sky"
         ],
         "free": false,
         "note": null
@@ -1461,7 +1527,8 @@
       "tv": {
         "known": true,
         "channels": [
-          "DAZN"
+          "DAZN",
+          "Sky"
         ],
         "free": false,
         "note": null
