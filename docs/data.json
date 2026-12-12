@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T02:10:25.283847+00:00",
+  "generatedAt": "2026-12-12T17:45:22.295324+00:00",
   "timezone": "Europe/Berlin",
   "isSample": false,
   "favoriteTeams": [
@@ -390,19 +390,19 @@
       "dateLocal": "2026-12-12",
       "kickoff": "2026-12-12T15:30:00+01:00",
       "kickoffKnown": true,
-      "status": "scheduled",
+      "status": "finished",
       "minute": null,
       "home": {
         "name": "SC Paderborn 07",
         "short": "SCP",
         "crest": "https://crests.football-data.org/29.png",
-        "score": null
+        "score": 1
       },
       "away": {
         "name": "SV 07 Elversberg",
         "short": "ELV",
         "crest": "https://crests.football-data.org/719.png",
-        "score": null
+        "score": 4
       },
       "tv": {
         "known": true,
@@ -418,22 +418,7 @@
         "known": false
       },
       "prediction": {
-        "available": true,
-        "outcome": "Unentschieden",
-        "scoreline": "1:1",
-        "confidence": 0.4,
-        "probs": {
-          "home": 0.4,
-          "draw": 0.4,
-          "away": 0.2
-        },
-        "reasons": [
-          "Beide Teams kämpfen um den Klassenerhalt und sind formschwach.",
-          "Paderborn hat einen leichten Heimvorteil, aber Elversberg ist auswärts oft zäh.",
-          "Die knappe Tabellensituation deutet auf ein vorsichtiges Spiel beider Seiten hin."
-        ],
-        "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-11T08:54:46.842613+00:00"
+        "available": false
       }
     },
     {
@@ -443,19 +428,19 @@
       "dateLocal": "2026-12-12",
       "kickoff": "2026-12-12T15:30:00+01:00",
       "kickoffKnown": true,
-      "status": "scheduled",
+      "status": "finished",
       "minute": null,
       "home": {
         "name": "VfB Stuttgart",
         "short": "VFB",
         "crest": "https://crests.football-data.org/10.png",
-        "score": null
+        "score": 2
       },
       "away": {
         "name": "1. FC Union Berlin",
         "short": "UNB",
         "crest": "https://crests.football-data.org/28.png",
-        "score": null
+        "score": 1
       },
       "tv": {
         "known": true,
@@ -471,22 +456,7 @@
         "known": false
       },
       "prediction": {
-        "available": true,
-        "outcome": "Sieg VfB Stuttgart",
-        "scoreline": "2:0",
-        "confidence": 0.6,
-        "probs": {
-          "home": 0.6,
-          "draw": 0.25,
-          "away": 0.15
-        },
-        "reasons": [
-          "Stuttgart in starker Form und heimstark",
-          "Union Berlin mit Formschwankungen auswärts",
-          "Stuttgarts offensive Durchschlagskraft"
-        ],
-        "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-12T02:10:12.896536+00:00"
+        "available": false
       }
     },
     {
@@ -496,19 +466,19 @@
       "dateLocal": "2026-12-12",
       "kickoff": "2026-12-12T15:30:00+01:00",
       "kickoffKnown": true,
-      "status": "scheduled",
+      "status": "finished",
       "minute": null,
       "home": {
         "name": "Borussia Dortmund",
         "short": "BVB",
         "crest": "https://crests.football-data.org/4.png",
-        "score": null
+        "score": 4
       },
       "away": {
         "name": "FC Augsburg",
         "short": "FCA",
         "crest": "https://crests.football-data.org/16.png",
-        "score": null
+        "score": 2
       },
       "tv": {
         "known": true,
@@ -533,19 +503,19 @@
       "dateLocal": "2026-12-12",
       "kickoff": "2026-12-12T15:30:00+01:00",
       "kickoffKnown": true,
-      "status": "scheduled",
+      "status": "finished",
       "minute": null,
       "home": {
         "name": "1. FC Köln",
         "short": "KOE",
         "crest": "https://crests.football-data.org/1.png",
-        "score": null
+        "score": 4
       },
       "away": {
         "name": "RB Leipzig",
         "short": "RBL",
         "crest": "https://crests.football-data.org/721.png",
-        "score": null
+        "score": 1
       },
       "tv": {
         "known": true,
@@ -561,22 +531,7 @@
         "known": false
       },
       "prediction": {
-        "available": true,
-        "outcome": "Sieg RB Leipzig",
-        "scoreline": "1:2",
-        "confidence": 0.4,
-        "probs": {
-          "home": 0.3,
-          "draw": 0.3,
-          "away": 0.4
-        },
-        "reasons": [
-          "Kölns schwache Heimform",
-          "Leipzigs offensive Stärke",
-          "Kölns defensive Anfälligkeit"
-        ],
-        "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-12T02:10:14.943191+00:00"
+        "available": false
       }
     },
     {
@@ -586,19 +541,19 @@
       "dateLocal": "2026-12-12",
       "kickoff": "2026-12-12T18:30:00+01:00",
       "kickoffKnown": true,
-      "status": "scheduled",
+      "status": "live",
       "minute": null,
       "home": {
         "name": "Borussia Mönchengladbach",
         "short": "BMG",
         "crest": "https://crests.football-data.org/18.png",
-        "score": null
+        "score": 1
       },
       "away": {
         "name": "Eintracht Frankfurt",
         "short": "SGE",
         "crest": "https://crests.football-data.org/19.png",
-        "score": null
+        "score": 0
       },
       "tv": {
         "known": true,
@@ -781,12 +736,12 @@
           "away": 0.5
         },
         "reasons": [
-          "Leverkusen in starker Verfassung",
-          "Bremen mit Auswärtsschwächen",
-          "Leverkusen hat die individuell besseren Spieler"
+          "Leverkusen in starker Verfassung und offensiv gefährlich",
+          "Bremen zuletzt inkonsistent mit Abwehrproblemen",
+          "Leverkusen hat die bessere Bilanz in direkten Duellen"
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-11T08:54:49.022251+00:00"
+        "generatedAt": "2026-12-12T17:45:11.530305+00:00"
       }
     },
     {
@@ -825,20 +780,20 @@
       "prediction": {
         "available": true,
         "outcome": "Sieg FC Bayern München",
-        "scoreline": "3:0",
-        "confidence": 0.8,
+        "scoreline": "3:1",
+        "confidence": 0.75,
         "probs": {
-          "home": 0.8,
+          "home": 0.75,
           "draw": 0.15,
-          "away": 0.05
+          "away": 0.1
         },
         "reasons": [
-          "FC Bayern München mit starker Heimbilanz",
-          "SV Werder Bremen in schwacher Verfassung auswärts",
-          "Deutlicher Qualitätsunterschied im Kader"
+          "Bayern mit starker Heimbilanz",
+          "Bremen in schwacher Verfassung",
+          "Bayern hat die individuell besseren Spieler"
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-11T08:54:50.634589+00:00"
+        "generatedAt": "2026-12-12T17:45:13.070098+00:00"
       }
     },
     {
@@ -887,11 +842,11 @@
         },
         "reasons": [
           "Elversberg mit schwacher Heimbilanz",
-          "HSV in guter Form auswärts",
+          "HSV in guter Verfassung auswärts",
           "Elversberg kämpft um den Klassenerhalt, HSV um den Aufstieg"
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-11T08:54:52.253087+00:00"
+        "generatedAt": "2026-12-12T17:45:14.623036+00:00"
       }
     },
     {
@@ -939,12 +894,12 @@
           "away": 0.15
         },
         "reasons": [
-          "Leverkusen ist in überragender Verfassung und ungeschlagen.",
-          "Frankfurt zeigt zuletzt schwankende Leistungen.",
-          "Leverkusen hat einen starken Heimvorteil und eine offensive Dominanz."
+          "Leverkusen ist in exzellenter Form und ungeschlagen.",
+          "Frankfurt hat zuletzt schwankende Leistungen gezeigt.",
+          "Leverkusen hat einen starken Heimvorteil und eine hohe Tordifferenz."
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-11T08:54:53.875230+00:00"
+        "generatedAt": "2026-12-12T17:45:16.334128+00:00"
       }
     },
     {
@@ -992,12 +947,12 @@
           "away": 0.15
         },
         "reasons": [
-          "Mainz mit starker Heimbilanz gegen Köln",
-          "Köln in schwacher Form auswärts",
-          "Mainz braucht Punkte im Abstiegskampf"
+          "Mainz mit Heimvorteil und stabilerer Defensive",
+          "Köln schwächelt auswärts und in der Offensive",
+          "Beide Teams kämpfen um den Klassenerhalt, was zu einem knappen Spiel führt"
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-11T08:54:55.507430+00:00"
+        "generatedAt": "2026-12-12T17:45:17.951519+00:00"
       }
     },
     {
@@ -1045,12 +1000,12 @@
           "away": 0.15
         },
         "reasons": [
-          "Augsburg ist heimstark und in guter Form",
-          "Paderborn hat auswärts Schwächen",
-          "Augsburg hat die bessere Tabellensituation"
+          "Augsburg mit starker Heimform und stabiler Defensive",
+          "Paderborn auswärts oft anfällig und offensiv harmlos",
+          "Augsburg hat im Saisonverlauf konstant gepunktet, Paderborn kämpft um den Anschluss"
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-11T08:54:57.052089+00:00"
+        "generatedAt": "2026-12-12T17:45:19.698868+00:00"
       }
     },
     {
@@ -1096,12 +1051,12 @@
           "away": 0.2
         },
         "reasons": [
-          "RB Leipzig mit starker Heimform in dieser Saison",
-          "Borussia Dortmund zuletzt auswärts anfällig",
-          "Leipzig hat die bessere Ausgangslage in der Tabelle"
+          "RB Leipzig hat eine starke Heimbilanz",
+          "Borussia Dortmund zeigt auswärts Schwächen in der Defensive",
+          "Leipzig ist in der Tabelle besser platziert und hat mehr Konstanz"
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-11T08:54:58.646259+00:00"
+        "generatedAt": "2026-12-12T17:45:21.294914+00:00"
       }
     },
     {
