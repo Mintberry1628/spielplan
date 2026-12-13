@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T17:45:22.295324+00:00",
+  "generatedAt": "2026-12-13T07:19:57.093413+00:00",
   "timezone": "Europe/Berlin",
   "isSample": false,
   "favoriteTeams": [
@@ -9,349 +9,25 @@
   ],
   "matches": [
     {
-      "id": "fd-575422",
-      "competition": "Champions League",
-      "competitionStage": "Ligaphase · 6. Spieltag",
-      "dateLocal": "2026-12-09",
-      "kickoff": "2026-12-09T18:45:00+01:00",
-      "kickoffKnown": true,
-      "status": "finished",
-      "minute": null,
-      "home": {
-        "name": "Real Betis Balompié",
-        "short": "BET",
-        "crest": "https://crests.football-data.org/90.png",
-        "score": 0
-      },
-      "away": {
-        "name": "Como 1907",
-        "short": "COM",
-        "crest": "https://crests.football-data.org/7397.png",
-        "score": 0
-      },
-      "tv": {
-        "known": true,
-        "channels": [
-          "DAZN"
-        ],
-        "free": false,
-        "note": "Dienstags-Topspiel bei Amazon Prime Video"
-      },
-      "odds": {
-        "known": false
-      },
-      "prediction": {
-        "available": false
-      }
-    },
-    {
-      "id": "fd-575423",
-      "competition": "Champions League",
-      "competitionStage": "Ligaphase · 6. Spieltag",
-      "dateLocal": "2026-12-09",
-      "kickoff": "2026-12-09T18:45:00+01:00",
-      "kickoffKnown": true,
-      "status": "finished",
-      "minute": null,
-      "home": {
-        "name": "ŠK Slovan Bratislava",
-        "short": "SBA",
-        "crest": "https://crests.football-data.org/7509.png",
-        "score": 0
-      },
-      "away": {
-        "name": "FK Shakhtar Donetsk",
-        "short": "SHD",
-        "crest": "https://crests.football-data.org/1887.png",
-        "score": 3
-      },
-      "tv": {
-        "known": true,
-        "channels": [
-          "DAZN"
-        ],
-        "free": false,
-        "note": "Dienstags-Topspiel bei Amazon Prime Video"
-      },
-      "odds": {
-        "known": false
-      },
-      "prediction": {
-        "available": false
-      }
-    },
-    {
-      "id": "fd-575280",
-      "competition": "Champions League",
-      "competitionStage": "Ligaphase · 6. Spieltag",
-      "dateLocal": "2026-12-09",
-      "kickoff": "2026-12-09T21:00:00+01:00",
-      "kickoffKnown": true,
-      "status": "finished",
-      "minute": null,
-      "home": {
-        "name": "Arsenal FC",
-        "short": "ARS",
-        "crest": "https://crests.football-data.org/57.png",
-        "score": 2
-      },
-      "away": {
-        "name": "Real Madrid CF",
-        "short": "RMA",
-        "crest": "https://crests.football-data.org/86.png",
-        "score": 4
-      },
-      "tv": {
-        "known": true,
-        "channels": [
-          "DAZN"
-        ],
-        "free": false,
-        "note": "Dienstags-Topspiel bei Amazon Prime Video"
-      },
-      "odds": {
-        "known": false
-      },
-      "prediction": {
-        "available": false
-      }
-    },
-    {
-      "id": "fd-575286",
-      "competition": "Champions League",
-      "competitionStage": "Ligaphase · 6. Spieltag",
-      "dateLocal": "2026-12-09",
-      "kickoff": "2026-12-09T21:00:00+01:00",
-      "kickoffKnown": true,
-      "status": "finished",
-      "minute": null,
-      "home": {
-        "name": "Borussia Dortmund",
-        "short": "BVB",
-        "crest": "https://crests.football-data.org/4.png",
-        "score": 2
-      },
-      "away": {
-        "name": "FC Internazionale Milano",
-        "short": "INT",
-        "crest": "https://crests.football-data.org/108.png",
-        "score": 1
-      },
-      "tv": {
-        "known": true,
-        "channels": [
-          "DAZN"
-        ],
-        "free": false,
-        "note": "Dienstags-Topspiel bei Amazon Prime Video"
-      },
-      "odds": {
-        "known": false
-      },
-      "prediction": {
-        "available": false
-      }
-    },
-    {
-      "id": "fd-575290",
-      "competition": "Champions League",
-      "competitionStage": "Ligaphase · 6. Spieltag",
-      "dateLocal": "2026-12-09",
-      "kickoff": "2026-12-09T21:00:00+01:00",
-      "kickoffKnown": true,
-      "status": "finished",
-      "minute": null,
-      "home": {
-        "name": "PSV",
-        "short": "PSV",
-        "crest": "https://crests.football-data.org/674.png",
-        "score": 1
-      },
-      "away": {
-        "name": "Club Atlético de Madrid",
-        "short": "ATL",
-        "crest": "https://crests.football-data.org/78.png",
-        "score": 1
-      },
-      "tv": {
-        "known": true,
-        "channels": [
-          "DAZN"
-        ],
-        "free": false,
-        "note": "Dienstags-Topspiel bei Amazon Prime Video"
-      },
-      "odds": {
-        "known": false
-      },
-      "prediction": {
-        "available": false
-      }
-    },
-    {
-      "id": "fd-575295",
-      "competition": "Champions League",
-      "competitionStage": "Ligaphase · 6. Spieltag",
-      "dateLocal": "2026-12-09",
-      "kickoff": "2026-12-09T21:00:00+01:00",
-      "kickoffKnown": true,
-      "status": "finished",
-      "minute": null,
-      "home": {
-        "name": "Liverpool FC",
-        "short": "LIV",
-        "crest": "https://crests.football-data.org/64.png",
-        "score": 1
-      },
-      "away": {
-        "name": "FC Porto",
-        "short": "FCP",
-        "crest": "https://crests.football-data.org/503.png",
-        "score": 2
-      },
-      "tv": {
-        "known": true,
-        "channels": [
-          "DAZN"
-        ],
-        "free": false,
-        "note": "Dienstags-Topspiel bei Amazon Prime Video"
-      },
-      "odds": {
-        "known": false
-      },
-      "prediction": {
-        "available": false
-      }
-    },
-    {
-      "id": "fd-575315",
-      "competition": "Champions League",
-      "competitionStage": "Ligaphase · 6. Spieltag",
-      "dateLocal": "2026-12-09",
-      "kickoff": "2026-12-09T21:00:00+01:00",
-      "kickoffKnown": true,
-      "status": "finished",
-      "minute": null,
-      "home": {
-        "name": "Racing Club de Lens",
-        "short": "RCL",
-        "crest": "https://crests.football-data.org/546.png",
-        "score": 4
-      },
-      "away": {
-        "name": "FK Bodø/Glimt",
-        "short": "FK",
-        "crest": "https://crests.football-data.org/5721.png",
-        "score": 0
-      },
-      "tv": {
-        "known": true,
-        "channels": [
-          "DAZN"
-        ],
-        "free": false,
-        "note": "Dienstags-Topspiel bei Amazon Prime Video"
-      },
-      "odds": {
-        "known": false
-      },
-      "prediction": {
-        "available": false
-      }
-    },
-    {
-      "id": "fd-575317",
-      "competition": "Champions League",
-      "competitionStage": "Ligaphase · 6. Spieltag",
-      "dateLocal": "2026-12-09",
-      "kickoff": "2026-12-09T21:00:00+01:00",
-      "kickoffKnown": true,
-      "status": "finished",
-      "minute": null,
-      "home": {
-        "name": "LASK Linz",
-        "short": "LIN",
-        "crest": "https://crests.football-data.org/2016.png",
-        "score": 2
-      },
-      "away": {
-        "name": "Fenerbahçe SK",
-        "short": "FEN",
-        "crest": "https://crests.football-data.org/613.png",
-        "score": 2
-      },
-      "tv": {
-        "known": true,
-        "channels": [
-          "DAZN"
-        ],
-        "free": false,
-        "note": "Dienstags-Topspiel bei Amazon Prime Video"
-      },
-      "odds": {
-        "known": false
-      },
-      "prediction": {
-        "available": false
-      }
-    },
-    {
-      "id": "fd-575322",
-      "competition": "Champions League",
-      "competitionStage": "Ligaphase · 6. Spieltag",
-      "dateLocal": "2026-12-09",
-      "kickoff": "2026-12-09T21:00:00+01:00",
-      "kickoffKnown": true,
-      "status": "finished",
-      "minute": null,
-      "home": {
-        "name": "VfB Stuttgart",
-        "short": "VFB",
-        "crest": "https://crests.football-data.org/10.png",
-        "score": 0
-      },
-      "away": {
-        "name": "Lille OSC",
-        "short": "LIL",
-        "crest": "https://crests.football-data.org/521.png",
-        "score": 1
-      },
-      "tv": {
-        "known": true,
-        "channels": [
-          "DAZN"
-        ],
-        "free": false,
-        "note": "Dienstags-Topspiel bei Amazon Prime Video"
-      },
-      "odds": {
-        "known": false
-      },
-      "prediction": {
-        "available": false
-      }
-    },
-    {
       "id": "fd-565888",
       "competition": "Bundesliga",
       "competitionStage": "13. Spieltag",
       "dateLocal": "2026-12-11",
       "kickoff": "2026-12-11T20:30:00+01:00",
       "kickoffKnown": true,
-      "status": "scheduled",
+      "status": "finished",
       "minute": null,
       "home": {
         "name": "Hamburger SV",
         "short": "HSV",
         "crest": "https://crests.football-data.org/7.png",
-        "score": null
+        "score": 1
       },
       "away": {
         "name": "FC Schalke 04",
         "short": "S04",
         "crest": "https://crests.football-data.org/6.png",
-        "score": null
+        "score": 3
       },
       "tv": {
         "known": true,
@@ -365,22 +41,7 @@
         "known": false
       },
       "prediction": {
-        "available": true,
-        "outcome": "Sieg Hamburger SV",
-        "scoreline": "2:1",
-        "confidence": 0.55,
-        "probs": {
-          "home": 0.55,
-          "draw": 0.25,
-          "away": 0.2
-        },
-        "reasons": [
-          "HSV mit starker Heimform",
-          "Schalke kämpft auswärts mit der Defensive",
-          "Tabellarisch sind beide Teams nah beieinander, aber der Heimvorteil spricht für Hamburg."
-        ],
-        "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-12T02:10:11.213086+00:00"
+        "available": false
       }
     },
     {
@@ -407,12 +68,10 @@
       "tv": {
         "known": true,
         "channels": [
-          "DAZN 1",
-          "Sky",
-          "DAZN"
+          "Sky"
         ],
         "free": false,
-        "note": null
+        "note": "Konferenz auf DAZN"
       },
       "odds": {
         "known": false
@@ -445,12 +104,10 @@
       "tv": {
         "known": true,
         "channels": [
-          "DAZN 1",
-          "Sky",
-          "DAZN"
+          "Sky"
         ],
         "free": false,
-        "note": null
+        "note": "Konferenz auf DAZN"
       },
       "odds": {
         "known": false
@@ -483,11 +140,10 @@
       "tv": {
         "known": true,
         "channels": [
-          "DAZN 1",
           "Sky"
         ],
         "free": false,
-        "note": null
+        "note": "Konferenz auf DAZN"
       },
       "odds": {
         "known": false
@@ -520,12 +176,10 @@
       "tv": {
         "known": true,
         "channels": [
-          "DAZN 1",
-          "Sky",
-          "DAZN"
+          "Sky"
         ],
         "free": false,
-        "note": null
+        "note": "Konferenz auf DAZN"
       },
       "odds": {
         "known": false
@@ -541,19 +195,19 @@
       "dateLocal": "2026-12-12",
       "kickoff": "2026-12-12T18:30:00+01:00",
       "kickoffKnown": true,
-      "status": "live",
+      "status": "finished",
       "minute": null,
       "home": {
         "name": "Borussia Mönchengladbach",
         "short": "BMG",
         "crest": "https://crests.football-data.org/18.png",
-        "score": 1
+        "score": 2
       },
       "away": {
         "name": "Eintracht Frankfurt",
         "short": "SGE",
         "crest": "https://crests.football-data.org/19.png",
-        "score": 0
+        "score": 2
       },
       "tv": {
         "known": true,
@@ -567,22 +221,7 @@
         "known": false
       },
       "prediction": {
-        "available": true,
-        "outcome": "Unentschieden",
-        "scoreline": "1:1",
-        "confidence": 0.4,
-        "probs": {
-          "home": 0.4,
-          "draw": 0.4,
-          "away": 0.2
-        },
-        "reasons": [
-          "Gladbach heimstark, aber unkonstant",
-          "Frankfurt in guter Form, aber auswärts schwächer",
-          "Beide Teams auf ähnlichem Niveau, ausgeglichene Partie zu erwarten"
-        ],
-        "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-12T02:10:16.474567+00:00"
+        "available": false
       }
     },
     {
@@ -630,12 +269,12 @@
           "away": 0.2
         },
         "reasons": [
-          "Mainz heimstark gegen defensivstarke Freiburger",
-          "Beide Teams zuletzt mit durchwachsenen Ergebnissen",
-          "Freiburgs Auswärtsbilanz ist ausbaufähig"
+          "Mainz heimstark, aber Freiburg konstant",
+          "Beide Teams defensiv stabil",
+          "Keine klaren Vorteile in der aktuellen Form"
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-12T02:10:18.064869+00:00"
+        "generatedAt": "2026-12-13T07:19:51.043586+00:00"
       }
     },
     {
@@ -683,12 +322,12 @@
           "away": 0.6
         },
         "reasons": [
-          "Bayern ist Tabellenführer und in Topform",
-          "Hoffenheim hat zuletzt schwache Ergebnisse geliefert",
-          "Bayern hat eine positive Bilanz gegen Hoffenheim"
+          "Bayern mit starker Saisonleistung und breiterem Kader",
+          "Hoffenheim zuletzt inkonsistent mit Ausfällen",
+          "Historisch klare Überlegenheit des FC Bayern München"
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-12T02:10:19.661295+00:00"
+        "generatedAt": "2026-12-13T07:19:52.563078+00:00"
       }
     },
     {
@@ -1103,12 +742,12 @@
           "away": 0.2
         },
         "reasons": [
-          "Freiburg ist zu Hause stark, aber Stuttgart in guter Form.",
-          "Beide Teams defensiv solide, wenige Gegentore.",
-          "Direkte Duelle oft knapp und umkämpft."
+          "Freiburg zuhause stabil, aber offensiv limitiert",
+          "Stuttgart in guter Form, aber auswärts schwächer",
+          "Beide Teams kämpfen um Europa-Plätze, was zu einem vorsichtigen Spiel führt"
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-12T02:10:21.207336+00:00"
+        "generatedAt": "2026-12-13T07:19:54.055456+00:00"
       }
     },
     {
@@ -1145,22 +784,7 @@
         "known": false
       },
       "prediction": {
-        "available": true,
-        "outcome": "Sieg Heim",
-        "scoreline": "2:1",
-        "confidence": 0.55,
-        "probs": {
-          "home": 0.55,
-          "draw": 0.25,
-          "away": 0.2
-        },
-        "reasons": [
-          "Union Berlin zuletzt heimstark",
-          "Hoffenheim auswärts anfällig",
-          "Beide Teams im Mittelfeld der Tabelle mit ähnlicher Form"
-        ],
-        "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-12T02:10:22.718043+00:00"
+        "available": false
       }
     },
     {
@@ -1207,12 +831,12 @@
           "away": 0.2
         },
         "reasons": [
-          "Schalke mit Heimvorteil, aber schwankender Form",
-          "Gladbach defensiv stabil, aber offensiv schwach",
-          "Beide Teams im Abstiegskampf, daher vorsichtiges Spiel erwartet"
+          "Schalke zeigt zuletzt kämpferische Leistungen im heimischen Stadion.",
+          "Gladbachs Auswärtsbilanz ist ausbaufähig, aber sie sind schwer zu schlagen.",
+          "Beide Teams sind im Tabellenkeller und werden auf Sicherheit bedacht sein."
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-12T02:10:24.283473+00:00"
+        "generatedAt": "2026-12-13T07:19:56.093070+00:00"
       }
     },
     {
