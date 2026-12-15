@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T18:33:54.908276+00:00",
+  "generatedAt": "2026-12-15T15:16:40.078267+00:00",
   "timezone": "Europe/Berlin",
   "isSample": false,
   "favoriteTeams": [
@@ -8,42 +8,6 @@
     "Bosnien"
   ],
   "matches": [
-    {
-      "id": "fd-565888",
-      "competition": "Bundesliga",
-      "competitionStage": "13. Spieltag",
-      "dateLocal": "2026-12-11",
-      "kickoff": "2026-12-11T20:30:00+01:00",
-      "kickoffKnown": true,
-      "status": "finished",
-      "minute": null,
-      "home": {
-        "name": "Hamburger SV",
-        "short": "HSV",
-        "crest": "https://crests.football-data.org/7.png",
-        "score": 1
-      },
-      "away": {
-        "name": "FC Schalke 04",
-        "short": "S04",
-        "crest": "https://crests.football-data.org/6.png",
-        "score": 3
-      },
-      "tv": {
-        "known": true,
-        "channels": [
-          "Sky"
-        ],
-        "free": false,
-        "note": null
-      },
-      "odds": {
-        "known": false
-      },
-      "prediction": {
-        "available": false
-      }
-    },
     {
       "id": "fd-565884",
       "competition": "Bundesliga",
@@ -376,12 +340,12 @@
           "away": 0.05
         },
         "reasons": [
-          "FC Bayern München ist in Topform und hat eine starke Heimbilanz.",
-          "SV Werder Bremen hat auswärts Schwierigkeiten und eine negative Tordifferenz.",
-          "Der Kader des FC Bayern ist deutlich stärker und tiefer besetzt."
+          "FC Bayern ist in überragender Form und hat die letzten 10 Heimspiele gewonnen.",
+          "Werder Bremen hat auswärts große Probleme und nur 2 der letzten 10 Auswärtsspiele gewonnen.",
+          "FC Bayern hat eine positive Bilanz gegen Werder Bremen und wird den Heimvorteil nutzen."
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-14T00:32:35.900811+00:00"
+        "generatedAt": "2026-12-15T15:16:28.336109+00:00"
       }
     },
     {
@@ -419,22 +383,7 @@
         "known": false
       },
       "prediction": {
-        "available": true,
-        "outcome": "Sieg Hamburger SV",
-        "scoreline": "1:2",
-        "confidence": 0.4,
-        "probs": {
-          "home": 0.3,
-          "draw": 0.3,
-          "away": 0.4
-        },
-        "reasons": [
-          "Elversberg mit schwacher Heimbilanz",
-          "HSV in guter Verfassung auswärts",
-          "Tabellarische Dichte spricht für HSV"
-        ],
-        "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-14T18:33:50.742401+00:00"
+        "available": false
       }
     },
     {
@@ -482,12 +431,12 @@
           "away": 0.15
         },
         "reasons": [
-          "Leverkusen ist in überragender Verfassung und ungeschlagen.",
-          "Frankfurt hat zuletzt schwankende Leistungen gezeigt.",
-          "Leverkusen hat einen starken Heimvorteil und eine hohe Tordifferenz."
+          "Leverkusen ist in überragender Form und ungeschlagen",
+          "Frankfurt hat zuletzt schwankende Leistungen gezeigt",
+          "Leverkusen hat einen starken Heimvorteil und eine hohe Tordifferenz"
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-14T00:32:38.254172+00:00"
+        "generatedAt": "2026-12-15T15:16:30.480667+00:00"
       }
     },
     {
@@ -525,22 +474,7 @@
         "known": false
       },
       "prediction": {
-        "available": true,
-        "outcome": "Sieg Heim",
-        "scoreline": "2:1",
-        "confidence": 0.5,
-        "probs": {
-          "home": 0.5,
-          "draw": 0.3,
-          "away": 0.2
-        },
-        "reasons": [
-          "Mainz hat Heimvorteil und ist in besserer Form",
-          "Kölns Auswärtsschwäche",
-          "Direkter Vergleich spricht leicht für Mainz"
-        ],
-        "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-14T00:32:39.818697+00:00"
+        "available": false
       }
     },
     {
@@ -588,12 +522,12 @@
           "away": 0.15
         },
         "reasons": [
-          "Augsburg in guter Form und heimstark",
-          "Paderborn schwächelt auswärts",
-          "Augsburgs höhere individuelle Qualität"
+          "Augsburg in guter Form, Paderborn schwächelt auswärts",
+          "Augsburg hat Heimvorteil und die bessere Tabellensituation",
+          "Paderborn kassiert viele Gegentore"
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-14T00:32:41.349497+00:00"
+        "generatedAt": "2026-12-15T15:16:32.716341+00:00"
       }
     },
     {
@@ -639,12 +573,12 @@
           "away": 0.2
         },
         "reasons": [
-          "RB Leipzig hat eine starke Heimform.",
-          "Borussia Dortmund hat zuletzt auswärts Schwächen gezeigt.",
-          "Leipzig hat die bessere Tabellensituation und mehr Konstanz."
+          "Leipzig hat Heimvorteil",
+          "Dortmunds Auswärtsform schwankend",
+          "Leipzig kämpft um Champions League Plätze"
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-14T00:32:42.882016+00:00"
+        "generatedAt": "2026-12-15T15:16:34.266442+00:00"
       }
     },
     {
@@ -682,21 +616,21 @@
       },
       "prediction": {
         "available": true,
-        "outcome": "Sieg VfB Stuttgart",
-        "scoreline": "1:2",
+        "outcome": "Unentschieden",
+        "scoreline": "1:1",
         "confidence": 0.4,
         "probs": {
-          "home": 0.35,
-          "draw": 0.25,
-          "away": 0.4
+          "home": 0.4,
+          "draw": 0.4,
+          "away": 0.2
         },
         "reasons": [
-          "Freiburg zuletzt schwankend",
-          "Stuttgart in guter Form",
-          "Stuttgart hat die bessere Offensive"
+          "Freiburg zu Hause stabil",
+          "Stuttgart auswärts gefährlich",
+          "beide Teams zuletzt unauffällig"
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-14T18:33:52.259950+00:00"
+        "generatedAt": "2026-12-15T15:16:35.879715+00:00"
       }
     },
     {
@@ -743,12 +677,12 @@
           "away": 0.2
         },
         "reasons": [
-          "Union Berlin zuletzt stabiler",
+          "Union Berlin zuletzt heimstark",
           "Hoffenheim auswärts anfällig",
-          "Union Berlin mit Heimstärke"
+          "Beide Teams im Mittelfeld der Tabelle mit ähnlicher Form, Heimvorteil entscheidend"
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-14T00:32:44.415219+00:00"
+        "generatedAt": "2026-12-15T15:16:37.485982+00:00"
       }
     },
     {
@@ -786,21 +720,21 @@
       },
       "prediction": {
         "available": true,
-        "outcome": "Sieg FC Schalke 04",
-        "scoreline": "2:1",
-        "confidence": 0.5,
+        "outcome": "Unentschieden",
+        "scoreline": "1:1",
+        "confidence": 0.4,
         "probs": {
-          "home": 0.5,
-          "draw": 0.3,
+          "home": 0.4,
+          "draw": 0.4,
           "away": 0.2
         },
         "reasons": [
-          "Schalke mit starkem Heimvorteil",
-          "Gladbachs Auswärtsform schwach",
-          "Schalke kämpft um den Klassenerhalt, höhere Motivation"
+          "Schalke mit Heimvorteil, aber schwankender Form",
+          "Gladbach defensiv stabil, aber auswärts oft schwach",
+          "Beide Teams im Tabellenkeller, Punktgewinn für beide realistisch"
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-14T18:33:53.907997+00:00"
+        "generatedAt": "2026-12-15T15:16:39.077943+00:00"
       }
     },
     {
