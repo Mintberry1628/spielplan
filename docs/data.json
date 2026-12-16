@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T08:22:50.210902+00:00",
+  "generatedAt": "2026-12-16T19:18:11.926450+00:00",
   "timezone": "Europe/Berlin",
   "isSample": false,
   "favoriteTeams": [
@@ -160,12 +160,12 @@
           "away": 0.05
         },
         "reasons": [
-          "FC Bayern ist in überragender Form und hat die letzten 10 Heimspiele gewonnen.",
-          "Werder Bremen hat auswärts große Probleme und nur 2 der letzten 10 Auswärtsspiele gewonnen.",
-          "FC Bayern hat eine positive Bilanz gegen Werder Bremen und wird den Heimvorteil nutzen."
+          "Bayern ist in überragender Form und hat eine starke Heimbilanz.",
+          "Bremen kämpft mit Verletzungssorgen und schwacher Auswärtsform.",
+          "Deutlicher Qualitätsunterschied zwischen den beiden Teams."
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-15T15:16:28.336109+00:00"
+        "generatedAt": "2026-12-16T19:18:01.164206+00:00"
       }
     },
     {
@@ -264,12 +264,12 @@
           "away": 0.15
         },
         "reasons": [
-          "Leverkusen ist in überragender Form und ungeschlagen",
-          "Frankfurt hat zuletzt schwankende Leistungen gezeigt",
-          "Leverkusen hat einen starken Heimvorteil und eine hohe Tordifferenz"
+          "Leverkusen ist in überragender Verfassung und ungeschlagen.",
+          "Frankfurt zeigt zuletzt schwankende Leistungen.",
+          "Leverkusen hat einen starken Heimvorteil und die bessere Offensive."
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-15T15:16:30.480667+00:00"
+        "generatedAt": "2026-12-16T19:18:02.820656+00:00"
       }
     },
     {
@@ -370,12 +370,12 @@
           "away": 0.15
         },
         "reasons": [
-          "Augsburg in guter Form, Paderborn schwächelt auswärts",
-          "Augsburg hat Heimvorteil und die bessere Tabellensituation",
-          "Paderborn kassiert viele Gegentore"
+          "Augsburg mit starker Heimform",
+          "Paderborn schwächelt auswärts",
+          "Augsburgs höhere individuelle Qualität"
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-15T15:16:32.716341+00:00"
+        "generatedAt": "2026-12-16T19:18:04.356712+00:00"
       }
     },
     {
@@ -421,12 +421,12 @@
           "away": 0.2
         },
         "reasons": [
-          "Leipzig hat Heimvorteil",
-          "Dortmunds Auswärtsform schwankend",
-          "Leipzig kämpft um Champions League Plätze"
+          "Leipzig hat eine starke Heimform",
+          "Dortmunds Auswärtsbilanz ist schwach",
+          "Leipzig hat die bessere Tabellensituation"
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-15T15:16:34.266442+00:00"
+        "generatedAt": "2026-12-16T19:18:05.971155+00:00"
       }
     },
     {
@@ -473,12 +473,12 @@
           "away": 0.2
         },
         "reasons": [
-          "Freiburg zu Hause stabil",
-          "Stuttgart auswärts gefährlich",
-          "beide Teams zuletzt unauffällig"
+          "Freiburg zu Hause schwer zu schlagen",
+          "Stuttgart in guter Form, aber auswärts schwächer",
+          "Beide Teams defensiv stabil"
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-15T15:16:35.879715+00:00"
+        "generatedAt": "2026-12-16T19:18:07.669863+00:00"
       }
     },
     {
@@ -518,19 +518,19 @@
         "available": true,
         "outcome": "Sieg Heim",
         "scoreline": "2:1",
-        "confidence": 0.55,
+        "confidence": 0.5,
         "probs": {
-          "home": 0.55,
-          "draw": 0.25,
+          "home": 0.5,
+          "draw": 0.3,
           "away": 0.2
         },
         "reasons": [
           "Union Berlin zuletzt heimstark",
           "Hoffenheim auswärts anfällig",
-          "Beide Teams im Mittelfeld der Tabelle mit ähnlicher Form, Heimvorteil entscheidend"
+          "Kämpferische Einstellung von Union"
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-15T15:16:37.485982+00:00"
+        "generatedAt": "2026-12-16T19:18:09.302833+00:00"
       }
     },
     {
@@ -568,21 +568,21 @@
       },
       "prediction": {
         "available": true,
-        "outcome": "Unentschieden",
-        "scoreline": "1:1",
-        "confidence": 0.4,
+        "outcome": "Sieg FC Schalke 04",
+        "scoreline": "2:1",
+        "confidence": 0.5,
         "probs": {
-          "home": 0.4,
-          "draw": 0.4,
+          "home": 0.5,
+          "draw": 0.3,
           "away": 0.2
         },
         "reasons": [
-          "Schalke mit Heimvorteil, aber schwankender Form",
-          "Gladbach defensiv stabil, aber auswärts oft schwach",
-          "Beide Teams im Tabellenkeller, Punktgewinn für beide realistisch"
+          "Schalke mit starkem Heimvorteil",
+          "Gladbach zuletzt formschwach",
+          "Schalke kämpft um den Klassenerhalt und wird alles geben"
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-15T15:16:39.077943+00:00"
+        "generatedAt": "2026-12-16T19:18:10.926151+00:00"
       }
     },
     {
@@ -3484,119 +3484,11 @@
       }
     },
     {
-      "id": "oldb-89500",
-      "competition": "DFB-Pokal",
-      "competitionStage": "Viertelfinale",
-      "dateLocal": "2027-02-02",
-      "kickoff": "2027-02-02T15:30:00+01:00",
-      "kickoffKnown": true,
-      "status": "scheduled",
-      "minute": null,
-      "home": {
-        "name": "FC Augsburg",
-        "short": "Augsburg",
-        "crest": "https://i.imgur.com/sdE62e2.png",
-        "score": null
-      },
-      "away": {
-        "name": "FC Bayern München",
-        "short": "Bayern",
-        "crest": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Logo_FC_Bayern_M%C3%BCnchen_%282002%E2%80%932017%29.svg",
-        "score": null
-      },
-      "tv": {
-        "known": true,
-        "channels": [
-          "Sky"
-        ],
-        "free": false,
-        "note": "ausgewählte Spiele frei im ZDF/ARD/Sat.1"
-      },
-      "odds": {
-        "known": false
-      },
-      "prediction": {
-        "available": false
-      }
-    },
-    {
-      "id": "oldb-89501",
-      "competition": "DFB-Pokal",
-      "competitionStage": "Viertelfinale",
-      "dateLocal": "2027-02-02",
-      "kickoff": "2027-02-02T15:30:00+01:00",
-      "kickoffKnown": true,
-      "status": "scheduled",
-      "minute": null,
-      "home": {
-        "name": "SV Darmstadt 98",
-        "short": "Darmstadt",
-        "crest": "https://upload.wikimedia.org/wikipedia/commons/e/e5/SV_Darmstadt_98_Logo.svg",
-        "score": null
-      },
-      "away": {
-        "name": "RB Leipzig",
-        "short": "Leipzig",
-        "crest": "https://i.imgur.com/Rpwsjz1.png",
-        "score": null
-      },
-      "tv": {
-        "known": true,
-        "channels": [
-          "Sky"
-        ],
-        "free": false,
-        "note": "ausgewählte Spiele frei im ZDF/ARD/Sat.1"
-      },
-      "odds": {
-        "known": false
-      },
-      "prediction": {
-        "available": false
-      }
-    },
-    {
-      "id": "oldb-89502",
-      "competition": "DFB-Pokal",
-      "competitionStage": "Viertelfinale",
-      "dateLocal": "2027-02-02",
-      "kickoff": "2027-02-02T15:30:00+01:00",
-      "kickoffKnown": true,
-      "status": "scheduled",
-      "minute": null,
-      "home": {
-        "name": "Holstein Kiel",
-        "short": "Kiel",
-        "crest": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Holstein_Kiel_Logo.svg/330px-Holstein_Kiel_Logo.svg.png",
-        "score": null
-      },
-      "away": {
-        "name": "VfB Stuttgart",
-        "short": "Stuttgart",
-        "crest": "https://i.imgur.com/v0tkpNx.png",
-        "score": null
-      },
-      "tv": {
-        "known": true,
-        "channels": [
-          "Sky"
-        ],
-        "free": false,
-        "note": "ausgewählte Spiele frei im ZDF/ARD/Sat.1"
-      },
-      "odds": {
-        "known": false
-      },
-      "prediction": {
-        "available": false
-      }
-    },
-    {
       "id": "oldb-89503",
       "competition": "DFB-Pokal",
       "competitionStage": "Viertelfinale",
       "dateLocal": "2027-02-02",
-      "kickoff": "2027-02-02T15:30:00+01:00",
+      "kickoff": "2027-02-02T20:45:00+01:00",
       "kickoffKnown": true,
       "status": "scheduled",
       "minute": null,
@@ -3610,6 +3502,42 @@
         "name": "SC Freiburg",
         "short": "Freiburg",
         "crest": "https://i.imgur.com/r3mvi0h.png",
+        "score": null
+      },
+      "tv": {
+        "known": true,
+        "channels": [
+          "Sky"
+        ],
+        "free": false,
+        "note": "ausgewählte Spiele frei im ZDF/ARD/Sat.1"
+      },
+      "odds": {
+        "known": false
+      },
+      "prediction": {
+        "available": false
+      }
+    },
+    {
+      "id": "oldb-89500",
+      "competition": "DFB-Pokal",
+      "competitionStage": "Viertelfinale",
+      "dateLocal": "2027-02-03",
+      "kickoff": "2027-02-03T20:45:00+01:00",
+      "kickoffKnown": true,
+      "status": "scheduled",
+      "minute": null,
+      "home": {
+        "name": "FC Augsburg",
+        "short": "Augsburg",
+        "crest": "https://i.imgur.com/sdE62e2.png",
+        "score": null
+      },
+      "away": {
+        "name": "FC Bayern München",
+        "short": "Bayern",
+        "crest": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Logo_FC_Bayern_M%C3%BCnchen_%282002%E2%80%932017%29.svg",
         "score": null
       },
       "tv": {
@@ -3925,6 +3853,78 @@
         "channels": [],
         "free": false,
         "note": "Sendetermin steht noch nicht fest (i.d.R. Sky/DAZN)"
+      },
+      "odds": {
+        "known": false
+      },
+      "prediction": {
+        "available": false
+      }
+    },
+    {
+      "id": "oldb-89502",
+      "competition": "DFB-Pokal",
+      "competitionStage": "Viertelfinale",
+      "dateLocal": "2027-02-09",
+      "kickoff": "2027-02-09T20:45:00+01:00",
+      "kickoffKnown": true,
+      "status": "scheduled",
+      "minute": null,
+      "home": {
+        "name": "Holstein Kiel",
+        "short": "Kiel",
+        "crest": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Holstein_Kiel_Logo.svg/330px-Holstein_Kiel_Logo.svg.png",
+        "score": null
+      },
+      "away": {
+        "name": "VfB Stuttgart",
+        "short": "Stuttgart",
+        "crest": "https://i.imgur.com/v0tkpNx.png",
+        "score": null
+      },
+      "tv": {
+        "known": true,
+        "channels": [
+          "Sky"
+        ],
+        "free": false,
+        "note": "ausgewählte Spiele frei im ZDF/ARD/Sat.1"
+      },
+      "odds": {
+        "known": false
+      },
+      "prediction": {
+        "available": false
+      }
+    },
+    {
+      "id": "oldb-89501",
+      "competition": "DFB-Pokal",
+      "competitionStage": "Viertelfinale",
+      "dateLocal": "2027-02-10",
+      "kickoff": "2027-02-10T20:45:00+01:00",
+      "kickoffKnown": true,
+      "status": "scheduled",
+      "minute": null,
+      "home": {
+        "name": "SV Darmstadt 98",
+        "short": "Darmstadt",
+        "crest": "https://upload.wikimedia.org/wikipedia/commons/e/e5/SV_Darmstadt_98_Logo.svg",
+        "score": null
+      },
+      "away": {
+        "name": "RB Leipzig",
+        "short": "Leipzig",
+        "crest": "https://i.imgur.com/Rpwsjz1.png",
+        "score": null
+      },
+      "tv": {
+        "known": true,
+        "channels": [
+          "Sky"
+        ],
+        "free": false,
+        "note": "ausgewählte Spiele frei im ZDF/ARD/Sat.1"
       },
       "odds": {
         "known": false
