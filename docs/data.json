@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T01:42:57.437040+00:00",
+  "generatedAt": "2026-12-17T09:17:37.507717+00:00",
   "timezone": "Europe/Berlin",
   "isSample": false,
   "favoriteTeams": [
@@ -107,10 +107,10 @@
         "reasons": [
           "Elversberg mit schwacher Heimbilanz",
           "HSV in guter Verfassung auswärts",
-          "Tabellarisch engeres Mittelfeld für HSV"
+          "Elversberg kämpft um den Klassenerhalt, HSV um den Aufstieg"
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-16T08:22:47.482437+00:00"
+        "generatedAt": "2026-12-17T09:17:34.831071+00:00"
       }
     },
     {
@@ -200,21 +200,21 @@
       },
       "prediction": {
         "available": true,
-        "outcome": "Sieg Mainz 05",
+        "outcome": "Sieg Heim",
         "scoreline": "1:0",
         "confidence": 0.55,
         "probs": {
           "home": 0.55,
-          "draw": 0.25,
-          "away": 0.2
+          "draw": 0.3,
+          "away": 0.15
         },
         "reasons": [
-          "Mainz zuletzt heimstark",
-          "Köln auswärts schwach",
-          "Beide Teams im Abstiegskampf mit geringe Tordifferenz"
+          "Mainz mit Heimvorteil und zuletzt stabileren Leistungen",
+          "Köln kämpft mit Auswärtsschwäche und geringer Torgefahr",
+          "Beide Teams im Abstiegskampf, defensiver Fokus wahrscheinlich"
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-16T08:22:49.210467+00:00"
+        "generatedAt": "2026-12-17T09:17:36.507369+00:00"
       }
     },
     {
