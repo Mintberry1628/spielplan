@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T09:17:37.507717+00:00",
+  "generatedAt": "2026-12-17T17:40:35.846273+00:00",
   "timezone": "Europe/Berlin",
   "isSample": false,
   "favoriteTeams": [
@@ -52,12 +52,12 @@
           "away": 0.05
         },
         "reasons": [
-          "Bayern ist in überragender Form und hat eine starke Heimbilanz.",
-          "Bremen kämpft mit Verletzungssorgen und schwacher Auswärtsform.",
-          "Deutlicher Qualitätsunterschied zwischen den beiden Teams."
+          "Bayern mit starker Heimbilanz und hoher Tordifferenz",
+          "Bremen in schwacher Verfassung auswärts",
+          "Bayern hat die besseren individuellen Spieler"
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-16T19:18:01.164206+00:00"
+        "generatedAt": "2026-12-17T17:40:24.988700+00:00"
       }
     },
     {
@@ -156,12 +156,12 @@
           "away": 0.15
         },
         "reasons": [
-          "Leverkusen ist in überragender Verfassung und ungeschlagen.",
-          "Frankfurt zeigt zuletzt schwankende Leistungen.",
-          "Leverkusen hat einen starken Heimvorteil und die bessere Offensive."
+          "Leverkusen in starker Form und ungeschlagen",
+          "Frankfurt zuletzt inkonsistent",
+          "Leverkusen hat Heimvorteil und starke Offensive"
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-16T19:18:02.820656+00:00"
+        "generatedAt": "2026-12-17T17:40:26.632706+00:00"
       }
     },
     {
@@ -262,12 +262,12 @@
           "away": 0.15
         },
         "reasons": [
-          "Augsburg mit starker Heimform",
-          "Paderborn schwächelt auswärts",
-          "Augsburgs höhere individuelle Qualität"
+          "Augsburg ist heimstark und hat eine bessere Form",
+          "Paderborn hat auswärts Probleme und eine schwache Tordifferenz",
+          "Augsburg hat die klar bessere Tabellensituation"
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-16T19:18:04.356712+00:00"
+        "generatedAt": "2026-12-17T17:40:28.251573+00:00"
       }
     },
     {
@@ -313,12 +313,12 @@
           "away": 0.2
         },
         "reasons": [
-          "Leipzig hat eine starke Heimform",
-          "Dortmunds Auswärtsbilanz ist schwach",
-          "Leipzig hat die bessere Tabellensituation"
+          "RB Leipzig mit starker Heimform in dieser Saison.",
+          "Borussia Dortmund hat auswärts oft Schwierigkeiten gegen Top-Teams.",
+          "Leipzig hat die breitere und tiefere Kaderbreite für die englische Woche."
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-16T19:18:05.971155+00:00"
+        "generatedAt": "2026-12-17T17:40:29.918587+00:00"
       }
     },
     {
@@ -365,12 +365,12 @@
           "away": 0.2
         },
         "reasons": [
-          "Freiburg zu Hause schwer zu schlagen",
-          "Stuttgart in guter Form, aber auswärts schwächer",
-          "Beide Teams defensiv stabil"
+          "Freiburg zu Hause stark, aber Stuttgart in guter Form",
+          "Beide Teams defensiv solide",
+          "Ausgeglichene Tabellensituation und ähnliche Spielstile"
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-16T19:18:07.669863+00:00"
+        "generatedAt": "2026-12-17T17:40:31.540584+00:00"
       }
     },
     {
@@ -410,11 +410,11 @@
         "available": true,
         "outcome": "Sieg Heim",
         "scoreline": "2:1",
-        "confidence": 0.5,
+        "confidence": 0.55,
         "probs": {
-          "home": 0.5,
+          "home": 0.55,
           "draw": 0.3,
-          "away": 0.2
+          "away": 0.15
         },
         "reasons": [
           "Union Berlin zuletzt heimstark",
@@ -422,7 +422,7 @@
           "Kämpferische Einstellung von Union"
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-16T19:18:09.302833+00:00"
+        "generatedAt": "2026-12-17T17:40:33.111844+00:00"
       }
     },
     {
@@ -460,21 +460,21 @@
       },
       "prediction": {
         "available": true,
-        "outcome": "Sieg FC Schalke 04",
-        "scoreline": "2:1",
-        "confidence": 0.5,
+        "outcome": "Unentschieden",
+        "scoreline": "1:1",
+        "confidence": 0.4,
         "probs": {
-          "home": 0.5,
-          "draw": 0.3,
+          "home": 0.4,
+          "draw": 0.4,
           "away": 0.2
         },
         "reasons": [
-          "Schalke mit starkem Heimvorteil",
-          "Gladbach zuletzt formschwach",
-          "Schalke kämpft um den Klassenerhalt und wird alles geben"
+          "Schalke zeigt zuletzt kämpferische Leistungen, aber die Konstanz fehlt.",
+          "Gladbach ist auswärts oft schwer zu schlagen und defensiv stabil.",
+          "Beide Teams haben Probleme im Abschluss, was ein enges Spiel erwarten lässt."
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-16T19:18:10.926151+00:00"
+        "generatedAt": "2026-12-17T17:40:34.845990+00:00"
       }
     },
     {
