@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T03:59:50.852397+00:00",
+  "generatedAt": "2026-12-18T12:00:27.263658+00:00",
   "timezone": "Europe/Berlin",
   "isSample": false,
   "favoriteTeams": [
@@ -95,22 +95,7 @@
         "known": false
       },
       "prediction": {
-        "available": true,
-        "outcome": "Sieg Hamburger SV",
-        "scoreline": "1:2",
-        "confidence": 0.4,
-        "probs": {
-          "home": 0.3,
-          "draw": 0.3,
-          "away": 0.4
-        },
-        "reasons": [
-          "Elversberg mit schwacher Heimbilanz",
-          "HSV in guter Verfassung auswärts",
-          "Elversberg kämpft um den Klassenerhalt, HSV um den Aufstieg"
-        ],
-        "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-17T09:17:34.831071+00:00"
+        "available": false
       }
     },
     {
@@ -201,21 +186,21 @@
       },
       "prediction": {
         "available": true,
-        "outcome": "Sieg Heim",
+        "outcome": "Sieg 1. FSV Mainz 05",
         "scoreline": "1:0",
         "confidence": 0.55,
         "probs": {
           "home": 0.55,
-          "draw": 0.3,
-          "away": 0.15
+          "draw": 0.25,
+          "away": 0.2
         },
         "reasons": [
-          "Mainz mit Heimvorteil und zuletzt stabileren Leistungen",
-          "Köln kämpft mit Auswärtsschwäche und geringer Torgefahr",
-          "Beide Teams im Abstiegskampf, defensiver Fokus wahrscheinlich"
+          "Mainz mit Heimvorteil und leichter Formvorteil",
+          "Köln schwächelt auswärts und hat Probleme in der Offensive",
+          "Beide Teams sind im unteren Tabellendrittel und kämpfen um Punkte, was zu einem knappen Spiel führt"
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-17T09:17:36.507369+00:00"
+        "generatedAt": "2026-12-18T12:00:26.263354+00:00"
       }
     },
     {
@@ -3074,46 +3059,12 @@
       }
     },
     {
-      "id": "fd-565938",
-      "competition": "Bundesliga",
-      "competitionStage": "19. Spieltag",
-      "dateLocal": "2027-01-30",
-      "kickoff": "2027-01-30T01:00:00+01:00",
-      "kickoffKnown": false,
-      "status": "scheduled",
-      "minute": null,
-      "home": {
-        "name": "SV 07 Elversberg",
-        "short": "ELV",
-        "crest": "https://crests.football-data.org/719.png",
-        "score": null
-      },
-      "away": {
-        "name": "Borussia Mönchengladbach",
-        "short": "BMG",
-        "crest": "https://crests.football-data.org/18.png",
-        "score": null
-      },
-      "tv": {
-        "known": false,
-        "channels": [],
-        "free": false,
-        "note": "Sendetermin steht noch nicht fest (i.d.R. Sky/DAZN)"
-      },
-      "odds": {
-        "known": false
-      },
-      "prediction": {
-        "available": false
-      }
-    },
-    {
       "id": "fd-565939",
       "competition": "Bundesliga",
       "competitionStage": "19. Spieltag",
-      "dateLocal": "2027-01-30",
-      "kickoff": "2027-01-30T01:00:00+01:00",
-      "kickoffKnown": false,
+      "dateLocal": "2027-01-29",
+      "kickoff": "2027-01-29T20:30:00+01:00",
+      "kickoffKnown": true,
       "status": "scheduled",
       "minute": null,
       "home": {
@@ -3129,10 +3080,48 @@
         "score": null
       },
       "tv": {
-        "known": false,
-        "channels": [],
+        "known": true,
+        "channels": [
+          "Sky"
+        ],
         "free": false,
-        "note": "Sendetermin steht noch nicht fest (i.d.R. Sky/DAZN)"
+        "note": null
+      },
+      "odds": {
+        "known": false
+      },
+      "prediction": {
+        "available": false
+      }
+    },
+    {
+      "id": "fd-565938",
+      "competition": "Bundesliga",
+      "competitionStage": "19. Spieltag",
+      "dateLocal": "2027-01-30",
+      "kickoff": "2027-01-30T15:30:00+01:00",
+      "kickoffKnown": true,
+      "status": "scheduled",
+      "minute": null,
+      "home": {
+        "name": "SV 07 Elversberg",
+        "short": "ELV",
+        "crest": "https://crests.football-data.org/719.png",
+        "score": null
+      },
+      "away": {
+        "name": "Borussia Mönchengladbach",
+        "short": "BMG",
+        "crest": "https://crests.football-data.org/18.png",
+        "score": null
+      },
+      "tv": {
+        "known": true,
+        "channels": [
+          "Sky"
+        ],
+        "free": false,
+        "note": "Konferenz auf DAZN"
       },
       "odds": {
         "known": false
@@ -3146,8 +3135,8 @@
       "competition": "Bundesliga",
       "competitionStage": "19. Spieltag",
       "dateLocal": "2027-01-30",
-      "kickoff": "2027-01-30T01:00:00+01:00",
-      "kickoffKnown": false,
+      "kickoff": "2027-01-30T15:30:00+01:00",
+      "kickoffKnown": true,
       "status": "scheduled",
       "minute": null,
       "home": {
@@ -3163,10 +3152,12 @@
         "score": null
       },
       "tv": {
-        "known": false,
-        "channels": [],
+        "known": true,
+        "channels": [
+          "Sky"
+        ],
         "free": false,
-        "note": "Sendetermin steht noch nicht fest (i.d.R. Sky/DAZN)"
+        "note": "Konferenz auf DAZN"
       },
       "odds": {
         "known": false
@@ -3180,8 +3171,8 @@
       "competition": "Bundesliga",
       "competitionStage": "19. Spieltag",
       "dateLocal": "2027-01-30",
-      "kickoff": "2027-01-30T01:00:00+01:00",
-      "kickoffKnown": false,
+      "kickoff": "2027-01-30T15:30:00+01:00",
+      "kickoffKnown": true,
       "status": "scheduled",
       "minute": null,
       "home": {
@@ -3197,78 +3188,12 @@
         "score": null
       },
       "tv": {
-        "known": false,
-        "channels": [],
+        "known": true,
+        "channels": [
+          "Sky"
+        ],
         "free": false,
-        "note": "Sendetermin steht noch nicht fest (i.d.R. Sky/DAZN)"
-      },
-      "odds": {
-        "known": false
-      },
-      "prediction": {
-        "available": false
-      }
-    },
-    {
-      "id": "fd-565942",
-      "competition": "Bundesliga",
-      "competitionStage": "19. Spieltag",
-      "dateLocal": "2027-01-30",
-      "kickoff": "2027-01-30T01:00:00+01:00",
-      "kickoffKnown": false,
-      "status": "scheduled",
-      "minute": null,
-      "home": {
-        "name": "1. FC Köln",
-        "short": "KOE",
-        "crest": "https://crests.football-data.org/1.png",
-        "score": null
-      },
-      "away": {
-        "name": "VfB Stuttgart",
-        "short": "VFB",
-        "crest": "https://crests.football-data.org/10.png",
-        "score": null
-      },
-      "tv": {
-        "known": false,
-        "channels": [],
-        "free": false,
-        "note": "Sendetermin steht noch nicht fest (i.d.R. Sky/DAZN)"
-      },
-      "odds": {
-        "known": false
-      },
-      "prediction": {
-        "available": false
-      }
-    },
-    {
-      "id": "fd-565943",
-      "competition": "Bundesliga",
-      "competitionStage": "19. Spieltag",
-      "dateLocal": "2027-01-30",
-      "kickoff": "2027-01-30T01:00:00+01:00",
-      "kickoffKnown": false,
-      "status": "scheduled",
-      "minute": null,
-      "home": {
-        "name": "1. FC Union Berlin",
-        "short": "UNB",
-        "crest": "https://crests.football-data.org/28.png",
-        "score": null
-      },
-      "away": {
-        "name": "Bayer 04 Leverkusen",
-        "short": "B04",
-        "crest": "https://crests.football-data.org/3.png",
-        "score": null
-      },
-      "tv": {
-        "known": false,
-        "channels": [],
-        "free": false,
-        "note": "Sendetermin steht noch nicht fest (i.d.R. Sky/DAZN)"
+        "note": "Konferenz auf DAZN"
       },
       "odds": {
         "known": false
@@ -3282,8 +3207,8 @@
       "competition": "Bundesliga",
       "competitionStage": "19. Spieltag",
       "dateLocal": "2027-01-30",
-      "kickoff": "2027-01-30T01:00:00+01:00",
-      "kickoffKnown": false,
+      "kickoff": "2027-01-30T15:30:00+01:00",
+      "kickoffKnown": true,
       "status": "scheduled",
       "minute": null,
       "home": {
@@ -3299,44 +3224,12 @@
         "score": null
       },
       "tv": {
-        "known": false,
-        "channels": [],
+        "known": true,
+        "channels": [
+          "Sky"
+        ],
         "free": false,
-        "note": "Sendetermin steht noch nicht fest (i.d.R. Sky/DAZN)"
-      },
-      "odds": {
-        "known": false
-      },
-      "prediction": {
-        "available": false
-      }
-    },
-    {
-      "id": "fd-565945",
-      "competition": "Bundesliga",
-      "competitionStage": "19. Spieltag",
-      "dateLocal": "2027-01-30",
-      "kickoff": "2027-01-30T01:00:00+01:00",
-      "kickoffKnown": false,
-      "status": "scheduled",
-      "minute": null,
-      "home": {
-        "name": "Borussia Dortmund",
-        "short": "BVB",
-        "crest": "https://crests.football-data.org/4.png",
-        "score": null
-      },
-      "away": {
-        "name": "TSG 1899 Hoffenheim",
-        "short": "TSG",
-        "crest": "https://crests.football-data.org/2.png",
-        "score": null
-      },
-      "tv": {
-        "known": false,
-        "channels": [],
-        "free": false,
-        "note": "Sendetermin steht noch nicht fest (i.d.R. Sky/DAZN)"
+        "note": "Konferenz auf DAZN"
       },
       "odds": {
         "known": false
@@ -3350,8 +3243,8 @@
       "competition": "Bundesliga",
       "competitionStage": "19. Spieltag",
       "dateLocal": "2027-01-30",
-      "kickoff": "2027-01-30T01:00:00+01:00",
-      "kickoffKnown": false,
+      "kickoff": "2027-01-30T18:30:00+01:00",
+      "kickoffKnown": true,
       "status": "scheduled",
       "minute": null,
       "home": {
@@ -3367,10 +3260,120 @@
         "score": null
       },
       "tv": {
-        "known": false,
-        "channels": [],
+        "known": true,
+        "channels": [
+          "Sky"
+        ],
         "free": false,
-        "note": "Sendetermin steht noch nicht fest (i.d.R. Sky/DAZN)"
+        "note": null
+      },
+      "odds": {
+        "known": false
+      },
+      "prediction": {
+        "available": false
+      }
+    },
+    {
+      "id": "fd-565943",
+      "competition": "Bundesliga",
+      "competitionStage": "19. Spieltag",
+      "dateLocal": "2027-01-31",
+      "kickoff": "2027-01-31T15:30:00+01:00",
+      "kickoffKnown": true,
+      "status": "scheduled",
+      "minute": null,
+      "home": {
+        "name": "1. FC Union Berlin",
+        "short": "UNB",
+        "crest": "https://crests.football-data.org/28.png",
+        "score": null
+      },
+      "away": {
+        "name": "Bayer 04 Leverkusen",
+        "short": "B04",
+        "crest": "https://crests.football-data.org/3.png",
+        "score": null
+      },
+      "tv": {
+        "known": true,
+        "channels": [
+          "DAZN"
+        ],
+        "free": false,
+        "note": null
+      },
+      "odds": {
+        "known": false
+      },
+      "prediction": {
+        "available": false
+      }
+    },
+    {
+      "id": "fd-565945",
+      "competition": "Bundesliga",
+      "competitionStage": "19. Spieltag",
+      "dateLocal": "2027-01-31",
+      "kickoff": "2027-01-31T17:30:00+01:00",
+      "kickoffKnown": true,
+      "status": "scheduled",
+      "minute": null,
+      "home": {
+        "name": "Borussia Dortmund",
+        "short": "BVB",
+        "crest": "https://crests.football-data.org/4.png",
+        "score": null
+      },
+      "away": {
+        "name": "TSG 1899 Hoffenheim",
+        "short": "TSG",
+        "crest": "https://crests.football-data.org/2.png",
+        "score": null
+      },
+      "tv": {
+        "known": true,
+        "channels": [
+          "DAZN"
+        ],
+        "free": false,
+        "note": null
+      },
+      "odds": {
+        "known": false
+      },
+      "prediction": {
+        "available": false
+      }
+    },
+    {
+      "id": "fd-565942",
+      "competition": "Bundesliga",
+      "competitionStage": "19. Spieltag",
+      "dateLocal": "2027-01-31",
+      "kickoff": "2027-01-31T19:30:00+01:00",
+      "kickoffKnown": true,
+      "status": "scheduled",
+      "minute": null,
+      "home": {
+        "name": "1. FC Köln",
+        "short": "KOE",
+        "crest": "https://crests.football-data.org/1.png",
+        "score": null
+      },
+      "away": {
+        "name": "VfB Stuttgart",
+        "short": "VFB",
+        "crest": "https://crests.football-data.org/10.png",
+        "score": null
+      },
+      "tv": {
+        "known": true,
+        "channels": [
+          "DAZN"
+        ],
+        "free": false,
+        "note": null
       },
       "odds": {
         "known": false
