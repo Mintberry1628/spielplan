@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T17:38:53.487055+00:00",
+  "generatedAt": "2026-12-18T21:37:16.285165+00:00",
   "timezone": "Europe/Berlin",
   "isSample": false,
   "favoriteTeams": [
@@ -15,19 +15,19 @@
       "dateLocal": "2026-12-18",
       "kickoff": "2026-12-18T20:30:00+01:00",
       "kickoffKnown": true,
-      "status": "scheduled",
+      "status": "finished",
       "minute": null,
       "home": {
         "name": "FC Bayern München",
         "short": "FCB",
         "crest": "https://crests.football-data.org/5.png",
-        "score": null
+        "score": 2
       },
       "away": {
         "name": "SV Werder Bremen",
         "short": "SVW",
         "crest": "https://crests.football-data.org/12.png",
-        "score": null
+        "score": 0
       },
       "tv": {
         "known": true,
@@ -42,22 +42,7 @@
         "known": false
       },
       "prediction": {
-        "available": true,
-        "outcome": "Sieg FC Bayern München",
-        "scoreline": "3:0",
-        "confidence": 0.8,
-        "probs": {
-          "home": 0.8,
-          "draw": 0.15,
-          "away": 0.05
-        },
-        "reasons": [
-          "FC Bayern ist in überragender Verfassung und hat eine starke Offensive.",
-          "Werder Bremen hat zuletzt schwankende Leistungen gezeigt und viele Ausfälle zu beklagen.",
-          "Die Heimstärke des FC Bayern ist ein klarer Vorteil."
-        ],
-        "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-18T17:38:41.305905+00:00"
+        "available": false
       }
     },
     {
