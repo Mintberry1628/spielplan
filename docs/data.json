@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T12:00:27.263658+00:00",
+  "generatedAt": "2026-12-18T17:38:53.487055+00:00",
   "timezone": "Europe/Berlin",
   "isSample": false,
   "favoriteTeams": [
@@ -52,12 +52,12 @@
           "away": 0.05
         },
         "reasons": [
-          "Bayern mit starker Heimbilanz und hoher Tordifferenz",
-          "Bremen in schwacher Verfassung auswärts",
-          "Bayern hat die besseren individuellen Spieler"
+          "FC Bayern ist in überragender Verfassung und hat eine starke Offensive.",
+          "Werder Bremen hat zuletzt schwankende Leistungen gezeigt und viele Ausfälle zu beklagen.",
+          "Die Heimstärke des FC Bayern ist ein klarer Vorteil."
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-17T17:40:24.988700+00:00"
+        "generatedAt": "2026-12-18T17:38:41.305905+00:00"
       }
     },
     {
@@ -95,7 +95,22 @@
         "known": false
       },
       "prediction": {
-        "available": false
+        "available": true,
+        "outcome": "Sieg Hamburger SV",
+        "scoreline": "1:2",
+        "confidence": 0.4,
+        "probs": {
+          "home": 0.3,
+          "draw": 0.3,
+          "away": 0.4
+        },
+        "reasons": [
+          "Elversberg mit schwacher Heimbilanz",
+          "HSV in besserer Verfassung",
+          "HSV hat mehr Qualität im Kader"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generatedAt": "2026-12-18T17:38:42.821263+00:00"
       }
     },
     {
@@ -142,12 +157,12 @@
           "away": 0.15
         },
         "reasons": [
-          "Leverkusen in starker Form und ungeschlagen",
-          "Frankfurt zuletzt inkonsistent",
-          "Leverkusen hat Heimvorteil und starke Offensive"
+          "Leverkusen ist in überragender Form und ungeschlagen.",
+          "Frankfurt hat zuletzt schwankende Leistungen gezeigt.",
+          "Leverkusen hat einen starken Heimvorteil und eine offensive Dominanz."
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-17T17:40:26.632706+00:00"
+        "generatedAt": "2026-12-18T17:38:44.391841+00:00"
       }
     },
     {
@@ -248,12 +263,12 @@
           "away": 0.15
         },
         "reasons": [
-          "Augsburg ist heimstark und hat eine bessere Form",
-          "Paderborn hat auswärts Probleme und eine schwache Tordifferenz",
-          "Augsburg hat die klar bessere Tabellensituation"
+          "Augsburg mit starker Heimform und Tabellenmittelfeld",
+          "Paderborn schwache Auswärtsbilanz und Abstiegskampf",
+          "Augsburgs Defensive stabil, Paderborns Offensive harmlos"
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-17T17:40:28.251573+00:00"
+        "generatedAt": "2026-12-18T17:38:46.016967+00:00"
       }
     },
     {
@@ -299,12 +314,12 @@
           "away": 0.2
         },
         "reasons": [
-          "RB Leipzig mit starker Heimform in dieser Saison.",
-          "Borussia Dortmund hat auswärts oft Schwierigkeiten gegen Top-Teams.",
-          "Leipzig hat die breitere und tiefere Kaderbreite für die englische Woche."
+          "RB Leipzig hat eine starke Heimform",
+          "Borussia Dortmund fehlt es an Konstanz in der Fremde",
+          "Leipzig hat die bessere Tabellensituation"
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-17T17:40:29.918587+00:00"
+        "generatedAt": "2026-12-18T17:38:47.621646+00:00"
       }
     },
     {
@@ -352,12 +367,12 @@
           "away": 0.2
         },
         "reasons": [
-          "Freiburg zu Hause stark, aber Stuttgart in guter Form",
-          "Beide Teams defensiv solide",
-          "Ausgeglichene Tabellensituation und ähnliche Spielstile"
+          "Freiburg heimstark, aber unkonstant",
+          "Stuttgart in guter Form, aber auswärts schwächer",
+          "Beide Teams defensiv stabil"
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-17T17:40:31.540584+00:00"
+        "generatedAt": "2026-12-18T17:38:49.275714+00:00"
       }
     },
     {
@@ -398,19 +413,19 @@
         "available": true,
         "outcome": "Sieg Heim",
         "scoreline": "2:1",
-        "confidence": 0.55,
+        "confidence": 0.5,
         "probs": {
-          "home": 0.55,
+          "home": 0.5,
           "draw": 0.3,
-          "away": 0.15
+          "away": 0.2
         },
         "reasons": [
-          "Union Berlin zuletzt heimstark",
-          "Hoffenheim auswärts anfällig",
-          "Kämpferische Einstellung von Union"
+          "Union Berlin mit starker Heimform in dieser Saison",
+          "Hoffenheim zuletzt auswärts anfällig",
+          "Beide Teams kämpfen um Europa-Plätze, was für Spannung sorgt"
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-17T17:40:33.111844+00:00"
+        "generatedAt": "2026-12-18T17:38:50.899105+00:00"
       }
     },
     {
@@ -458,12 +473,12 @@
           "away": 0.2
         },
         "reasons": [
-          "Schalke zeigt zuletzt kämpferische Leistungen, aber die Konstanz fehlt.",
-          "Gladbach ist auswärts oft schwer zu schlagen und defensiv stabil.",
-          "Beide Teams haben Probleme im Abschluss, was ein enges Spiel erwarten lässt."
+          "Schalke mit Heimvorteil, aber schwankender Form",
+          "Gladbach auswärts oft defensivstark",
+          "Beide Teams im Tabellenkeller unter Druck"
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-17T17:40:34.845990+00:00"
+        "generatedAt": "2026-12-18T17:38:52.486765+00:00"
       }
     },
     {
@@ -3455,182 +3470,12 @@
       }
     },
     {
-      "id": "fd-565947",
-      "competition": "Bundesliga",
-      "competitionStage": "20. Spieltag",
-      "dateLocal": "2027-02-06",
-      "kickoff": "2027-02-06T01:00:00+01:00",
-      "kickoffKnown": false,
-      "status": "scheduled",
-      "minute": null,
-      "home": {
-        "name": "Eintracht Frankfurt",
-        "short": "SGE",
-        "crest": "https://crests.football-data.org/19.png",
-        "score": null
-      },
-      "away": {
-        "name": "1. FSV Mainz 05",
-        "short": "M05",
-        "crest": "https://crests.football-data.org/15.png",
-        "score": null
-      },
-      "tv": {
-        "known": false,
-        "channels": [],
-        "free": false,
-        "note": "Sendetermin steht noch nicht fest (i.d.R. Sky/DAZN)"
-      },
-      "odds": {
-        "known": false
-      },
-      "prediction": {
-        "available": false
-      }
-    },
-    {
-      "id": "fd-565948",
-      "competition": "Bundesliga",
-      "competitionStage": "20. Spieltag",
-      "dateLocal": "2027-02-06",
-      "kickoff": "2027-02-06T01:00:00+01:00",
-      "kickoffKnown": false,
-      "status": "scheduled",
-      "minute": null,
-      "home": {
-        "name": "Borussia Mönchengladbach",
-        "short": "BMG",
-        "crest": "https://crests.football-data.org/18.png",
-        "score": null
-      },
-      "away": {
-        "name": "SC Freiburg",
-        "short": "SCF",
-        "crest": "https://crests.football-data.org/17.png",
-        "score": null
-      },
-      "tv": {
-        "known": false,
-        "channels": [],
-        "free": false,
-        "note": "Sendetermin steht noch nicht fest (i.d.R. Sky/DAZN)"
-      },
-      "odds": {
-        "known": false
-      },
-      "prediction": {
-        "available": false
-      }
-    },
-    {
-      "id": "fd-565949",
-      "competition": "Bundesliga",
-      "competitionStage": "20. Spieltag",
-      "dateLocal": "2027-02-06",
-      "kickoff": "2027-02-06T01:00:00+01:00",
-      "kickoffKnown": false,
-      "status": "scheduled",
-      "minute": null,
-      "home": {
-        "name": "FC Schalke 04",
-        "short": "S04",
-        "crest": "https://crests.football-data.org/6.png",
-        "score": null
-      },
-      "away": {
-        "name": "1. FC Union Berlin",
-        "short": "UNB",
-        "crest": "https://crests.football-data.org/28.png",
-        "score": null
-      },
-      "tv": {
-        "known": false,
-        "channels": [],
-        "free": false,
-        "note": "Sendetermin steht noch nicht fest (i.d.R. Sky/DAZN)"
-      },
-      "odds": {
-        "known": false
-      },
-      "prediction": {
-        "available": false
-      }
-    },
-    {
-      "id": "fd-565950",
-      "competition": "Bundesliga",
-      "competitionStage": "20. Spieltag",
-      "dateLocal": "2027-02-06",
-      "kickoff": "2027-02-06T01:00:00+01:00",
-      "kickoffKnown": false,
-      "status": "scheduled",
-      "minute": null,
-      "home": {
-        "name": "Hamburger SV",
-        "short": "HSV",
-        "crest": "https://crests.football-data.org/7.png",
-        "score": null
-      },
-      "away": {
-        "name": "RB Leipzig",
-        "short": "RBL",
-        "crest": "https://crests.football-data.org/721.png",
-        "score": null
-      },
-      "tv": {
-        "known": false,
-        "channels": [],
-        "free": false,
-        "note": "Sendetermin steht noch nicht fest (i.d.R. Sky/DAZN)"
-      },
-      "odds": {
-        "known": false
-      },
-      "prediction": {
-        "available": false
-      }
-    },
-    {
-      "id": "fd-565951",
-      "competition": "Bundesliga",
-      "competitionStage": "20. Spieltag",
-      "dateLocal": "2027-02-06",
-      "kickoff": "2027-02-06T01:00:00+01:00",
-      "kickoffKnown": false,
-      "status": "scheduled",
-      "minute": null,
-      "home": {
-        "name": "Bayer 04 Leverkusen",
-        "short": "B04",
-        "crest": "https://crests.football-data.org/3.png",
-        "score": null
-      },
-      "away": {
-        "name": "FC Augsburg",
-        "short": "FCA",
-        "crest": "https://crests.football-data.org/16.png",
-        "score": null
-      },
-      "tv": {
-        "known": false,
-        "channels": [],
-        "free": false,
-        "note": "Sendetermin steht noch nicht fest (i.d.R. Sky/DAZN)"
-      },
-      "odds": {
-        "known": false
-      },
-      "prediction": {
-        "available": false
-      }
-    },
-    {
       "id": "fd-565952",
       "competition": "Bundesliga",
       "competitionStage": "20. Spieltag",
-      "dateLocal": "2027-02-06",
-      "kickoff": "2027-02-06T01:00:00+01:00",
-      "kickoffKnown": false,
+      "dateLocal": "2027-02-05",
+      "kickoff": "2027-02-05T20:30:00+01:00",
+      "kickoffKnown": true,
       "status": "scheduled",
       "minute": null,
       "home": {
@@ -3646,10 +3491,156 @@
         "score": null
       },
       "tv": {
-        "known": false,
-        "channels": [],
+        "known": true,
+        "channels": [
+          "Sky"
+        ],
         "free": false,
-        "note": "Sendetermin steht noch nicht fest (i.d.R. Sky/DAZN)"
+        "note": null
+      },
+      "odds": {
+        "known": false
+      },
+      "prediction": {
+        "available": false
+      }
+    },
+    {
+      "id": "fd-565947",
+      "competition": "Bundesliga",
+      "competitionStage": "20. Spieltag",
+      "dateLocal": "2027-02-06",
+      "kickoff": "2027-02-06T15:30:00+01:00",
+      "kickoffKnown": true,
+      "status": "scheduled",
+      "minute": null,
+      "home": {
+        "name": "Eintracht Frankfurt",
+        "short": "SGE",
+        "crest": "https://crests.football-data.org/19.png",
+        "score": null
+      },
+      "away": {
+        "name": "1. FSV Mainz 05",
+        "short": "M05",
+        "crest": "https://crests.football-data.org/15.png",
+        "score": null
+      },
+      "tv": {
+        "known": true,
+        "channels": [
+          "Sky"
+        ],
+        "free": false,
+        "note": "Konferenz auf DAZN"
+      },
+      "odds": {
+        "known": false
+      },
+      "prediction": {
+        "available": false
+      }
+    },
+    {
+      "id": "fd-565948",
+      "competition": "Bundesliga",
+      "competitionStage": "20. Spieltag",
+      "dateLocal": "2027-02-06",
+      "kickoff": "2027-02-06T15:30:00+01:00",
+      "kickoffKnown": true,
+      "status": "scheduled",
+      "minute": null,
+      "home": {
+        "name": "Borussia Mönchengladbach",
+        "short": "BMG",
+        "crest": "https://crests.football-data.org/18.png",
+        "score": null
+      },
+      "away": {
+        "name": "SC Freiburg",
+        "short": "SCF",
+        "crest": "https://crests.football-data.org/17.png",
+        "score": null
+      },
+      "tv": {
+        "known": true,
+        "channels": [
+          "Sky"
+        ],
+        "free": false,
+        "note": "Konferenz auf DAZN"
+      },
+      "odds": {
+        "known": false
+      },
+      "prediction": {
+        "available": false
+      }
+    },
+    {
+      "id": "fd-565949",
+      "competition": "Bundesliga",
+      "competitionStage": "20. Spieltag",
+      "dateLocal": "2027-02-06",
+      "kickoff": "2027-02-06T15:30:00+01:00",
+      "kickoffKnown": true,
+      "status": "scheduled",
+      "minute": null,
+      "home": {
+        "name": "FC Schalke 04",
+        "short": "S04",
+        "crest": "https://crests.football-data.org/6.png",
+        "score": null
+      },
+      "away": {
+        "name": "1. FC Union Berlin",
+        "short": "UNB",
+        "crest": "https://crests.football-data.org/28.png",
+        "score": null
+      },
+      "tv": {
+        "known": true,
+        "channels": [
+          "Sky"
+        ],
+        "free": false,
+        "note": "Konferenz auf DAZN"
+      },
+      "odds": {
+        "known": false
+      },
+      "prediction": {
+        "available": false
+      }
+    },
+    {
+      "id": "fd-565951",
+      "competition": "Bundesliga",
+      "competitionStage": "20. Spieltag",
+      "dateLocal": "2027-02-06",
+      "kickoff": "2027-02-06T15:30:00+01:00",
+      "kickoffKnown": true,
+      "status": "scheduled",
+      "minute": null,
+      "home": {
+        "name": "Bayer 04 Leverkusen",
+        "short": "B04",
+        "crest": "https://crests.football-data.org/3.png",
+        "score": null
+      },
+      "away": {
+        "name": "FC Augsburg",
+        "short": "FCA",
+        "crest": "https://crests.football-data.org/16.png",
+        "score": null
+      },
+      "tv": {
+        "known": true,
+        "channels": [
+          "Sky"
+        ],
+        "free": false,
+        "note": "Konferenz auf DAZN"
       },
       "odds": {
         "known": false
@@ -3663,8 +3654,8 @@
       "competition": "Bundesliga",
       "competitionStage": "20. Spieltag",
       "dateLocal": "2027-02-06",
-      "kickoff": "2027-02-06T01:00:00+01:00",
-      "kickoffKnown": false,
+      "kickoff": "2027-02-06T15:30:00+01:00",
+      "kickoffKnown": true,
       "status": "scheduled",
       "minute": null,
       "home": {
@@ -3680,10 +3671,48 @@
         "score": null
       },
       "tv": {
-        "known": false,
-        "channels": [],
+        "known": true,
+        "channels": [
+          "Sky"
+        ],
         "free": false,
-        "note": "Sendetermin steht noch nicht fest (i.d.R. Sky/DAZN)"
+        "note": "Konferenz auf DAZN"
+      },
+      "odds": {
+        "known": false
+      },
+      "prediction": {
+        "available": false
+      }
+    },
+    {
+      "id": "fd-565950",
+      "competition": "Bundesliga",
+      "competitionStage": "20. Spieltag",
+      "dateLocal": "2027-02-06",
+      "kickoff": "2027-02-06T18:30:00+01:00",
+      "kickoffKnown": true,
+      "status": "scheduled",
+      "minute": null,
+      "home": {
+        "name": "Hamburger SV",
+        "short": "HSV",
+        "crest": "https://crests.football-data.org/7.png",
+        "score": null
+      },
+      "away": {
+        "name": "RB Leipzig",
+        "short": "RBL",
+        "crest": "https://crests.football-data.org/721.png",
+        "score": null
+      },
+      "tv": {
+        "known": true,
+        "channels": [
+          "Sky"
+        ],
+        "free": false,
+        "note": null
       },
       "odds": {
         "known": false
@@ -3696,9 +3725,9 @@
       "id": "fd-565954",
       "competition": "Bundesliga",
       "competitionStage": "20. Spieltag",
-      "dateLocal": "2027-02-06",
-      "kickoff": "2027-02-06T01:00:00+01:00",
-      "kickoffKnown": false,
+      "dateLocal": "2027-02-07",
+      "kickoff": "2027-02-07T15:30:00+01:00",
+      "kickoffKnown": true,
       "status": "scheduled",
       "minute": null,
       "home": {
@@ -3714,10 +3743,12 @@
         "score": null
       },
       "tv": {
-        "known": false,
-        "channels": [],
+        "known": true,
+        "channels": [
+          "DAZN"
+        ],
         "free": false,
-        "note": "Sendetermin steht noch nicht fest (i.d.R. Sky/DAZN)"
+        "note": null
       },
       "odds": {
         "known": false
@@ -3730,9 +3761,9 @@
       "id": "fd-565955",
       "competition": "Bundesliga",
       "competitionStage": "20. Spieltag",
-      "dateLocal": "2027-02-06",
-      "kickoff": "2027-02-06T01:00:00+01:00",
-      "kickoffKnown": false,
+      "dateLocal": "2027-02-07",
+      "kickoff": "2027-02-07T17:30:00+01:00",
+      "kickoffKnown": true,
       "status": "scheduled",
       "minute": null,
       "home": {
@@ -3748,10 +3779,12 @@
         "score": null
       },
       "tv": {
-        "known": false,
-        "channels": [],
+        "known": true,
+        "channels": [
+          "DAZN"
+        ],
         "free": false,
-        "note": "Sendetermin steht noch nicht fest (i.d.R. Sky/DAZN)"
+        "note": null
       },
       "odds": {
         "known": false
@@ -3833,31 +3866,33 @@
       }
     },
     {
-      "id": "fd-565956",
+      "id": "fd-565959",
       "competition": "Bundesliga",
       "competitionStage": "21. Spieltag",
-      "dateLocal": "2027-02-13",
-      "kickoff": "2027-02-13T01:00:00+01:00",
-      "kickoffKnown": false,
+      "dateLocal": "2027-02-12",
+      "kickoff": "2027-02-12T20:30:00+01:00",
+      "kickoffKnown": true,
       "status": "scheduled",
       "minute": null,
       "home": {
-        "name": "1. FC Köln",
-        "short": "KOE",
-        "crest": "https://crests.football-data.org/1.png",
+        "name": "SV 07 Elversberg",
+        "short": "ELV",
+        "crest": "https://crests.football-data.org/719.png",
         "score": null
       },
       "away": {
-        "name": "Hamburger SV",
-        "short": "HSV",
-        "crest": "https://crests.football-data.org/7.png",
+        "name": "FC Schalke 04",
+        "short": "S04",
+        "crest": "https://crests.football-data.org/6.png",
         "score": null
       },
       "tv": {
-        "known": false,
-        "channels": [],
+        "known": true,
+        "channels": [
+          "Sky"
+        ],
         "free": false,
-        "note": "Sendetermin steht noch nicht fest (i.d.R. Sky/DAZN)"
+        "note": null
       },
       "odds": {
         "known": false
@@ -3871,8 +3906,8 @@
       "competition": "Bundesliga",
       "competitionStage": "21. Spieltag",
       "dateLocal": "2027-02-13",
-      "kickoff": "2027-02-13T01:00:00+01:00",
-      "kickoffKnown": false,
+      "kickoff": "2027-02-13T15:30:00+01:00",
+      "kickoffKnown": true,
       "status": "scheduled",
       "minute": null,
       "home": {
@@ -3888,10 +3923,12 @@
         "score": null
       },
       "tv": {
-        "known": false,
-        "channels": [],
+        "known": true,
+        "channels": [
+          "Sky"
+        ],
         "free": false,
-        "note": "Sendetermin steht noch nicht fest (i.d.R. Sky/DAZN)"
+        "note": "Konferenz auf DAZN"
       },
       "odds": {
         "known": false
@@ -3905,8 +3942,8 @@
       "competition": "Bundesliga",
       "competitionStage": "21. Spieltag",
       "dateLocal": "2027-02-13",
-      "kickoff": "2027-02-13T01:00:00+01:00",
-      "kickoffKnown": false,
+      "kickoff": "2027-02-13T15:30:00+01:00",
+      "kickoffKnown": true,
       "status": "scheduled",
       "minute": null,
       "home": {
@@ -3922,44 +3959,12 @@
         "score": null
       },
       "tv": {
-        "known": false,
-        "channels": [],
+        "known": true,
+        "channels": [
+          "Sky"
+        ],
         "free": false,
-        "note": "Sendetermin steht noch nicht fest (i.d.R. Sky/DAZN)"
-      },
-      "odds": {
-        "known": false
-      },
-      "prediction": {
-        "available": false
-      }
-    },
-    {
-      "id": "fd-565959",
-      "competition": "Bundesliga",
-      "competitionStage": "21. Spieltag",
-      "dateLocal": "2027-02-13",
-      "kickoff": "2027-02-13T01:00:00+01:00",
-      "kickoffKnown": false,
-      "status": "scheduled",
-      "minute": null,
-      "home": {
-        "name": "SV 07 Elversberg",
-        "short": "ELV",
-        "crest": "https://crests.football-data.org/719.png",
-        "score": null
-      },
-      "away": {
-        "name": "FC Schalke 04",
-        "short": "S04",
-        "crest": "https://crests.football-data.org/6.png",
-        "score": null
-      },
-      "tv": {
-        "known": false,
-        "channels": [],
-        "free": false,
-        "note": "Sendetermin steht noch nicht fest (i.d.R. Sky/DAZN)"
+        "note": "Konferenz auf DAZN"
       },
       "odds": {
         "known": false
@@ -3973,8 +3978,8 @@
       "competition": "Bundesliga",
       "competitionStage": "21. Spieltag",
       "dateLocal": "2027-02-13",
-      "kickoff": "2027-02-13T01:00:00+01:00",
-      "kickoffKnown": false,
+      "kickoff": "2027-02-13T15:30:00+01:00",
+      "kickoffKnown": true,
       "status": "scheduled",
       "minute": null,
       "home": {
@@ -3990,10 +3995,12 @@
         "score": null
       },
       "tv": {
-        "known": false,
-        "channels": [],
+        "known": true,
+        "channels": [
+          "Sky"
+        ],
         "free": false,
-        "note": "Sendetermin steht noch nicht fest (i.d.R. Sky/DAZN)"
+        "note": "Konferenz auf DAZN"
       },
       "odds": {
         "known": false
@@ -4007,8 +4014,8 @@
       "competition": "Bundesliga",
       "competitionStage": "21. Spieltag",
       "dateLocal": "2027-02-13",
-      "kickoff": "2027-02-13T01:00:00+01:00",
-      "kickoffKnown": false,
+      "kickoff": "2027-02-13T15:30:00+01:00",
+      "kickoffKnown": true,
       "status": "scheduled",
       "minute": null,
       "home": {
@@ -4024,78 +4031,12 @@
         "score": null
       },
       "tv": {
-        "known": false,
-        "channels": [],
+        "known": true,
+        "channels": [
+          "Sky"
+        ],
         "free": false,
-        "note": "Sendetermin steht noch nicht fest (i.d.R. Sky/DAZN)"
-      },
-      "odds": {
-        "known": false
-      },
-      "prediction": {
-        "available": false
-      }
-    },
-    {
-      "id": "fd-565962",
-      "competition": "Bundesliga",
-      "competitionStage": "21. Spieltag",
-      "dateLocal": "2027-02-13",
-      "kickoff": "2027-02-13T01:00:00+01:00",
-      "kickoffKnown": false,
-      "status": "scheduled",
-      "minute": null,
-      "home": {
-        "name": "SC Freiburg",
-        "short": "SCF",
-        "crest": "https://crests.football-data.org/17.png",
-        "score": null
-      },
-      "away": {
-        "name": "Eintracht Frankfurt",
-        "short": "SGE",
-        "crest": "https://crests.football-data.org/19.png",
-        "score": null
-      },
-      "tv": {
-        "known": false,
-        "channels": [],
-        "free": false,
-        "note": "Sendetermin steht noch nicht fest (i.d.R. Sky/DAZN)"
-      },
-      "odds": {
-        "known": false
-      },
-      "prediction": {
-        "available": false
-      }
-    },
-    {
-      "id": "fd-565963",
-      "competition": "Bundesliga",
-      "competitionStage": "21. Spieltag",
-      "dateLocal": "2027-02-13",
-      "kickoff": "2027-02-13T01:00:00+01:00",
-      "kickoffKnown": false,
-      "status": "scheduled",
-      "minute": null,
-      "home": {
-        "name": "FC Augsburg",
-        "short": "FCA",
-        "crest": "https://crests.football-data.org/16.png",
-        "score": null
-      },
-      "away": {
-        "name": "SV Werder Bremen",
-        "short": "SVW",
-        "crest": "https://crests.football-data.org/12.png",
-        "score": null
-      },
-      "tv": {
-        "known": false,
-        "channels": [],
-        "free": false,
-        "note": "Sendetermin steht noch nicht fest (i.d.R. Sky/DAZN)"
+        "note": "Konferenz auf DAZN"
       },
       "odds": {
         "known": false
@@ -4109,8 +4050,8 @@
       "competition": "Bundesliga",
       "competitionStage": "21. Spieltag",
       "dateLocal": "2027-02-13",
-      "kickoff": "2027-02-13T01:00:00+01:00",
-      "kickoffKnown": false,
+      "kickoff": "2027-02-13T15:30:00+01:00",
+      "kickoffKnown": true,
       "status": "scheduled",
       "minute": null,
       "home": {
@@ -4126,10 +4067,120 @@
         "score": null
       },
       "tv": {
-        "known": false,
-        "channels": [],
+        "known": true,
+        "channels": [
+          "Sky"
+        ],
         "free": false,
-        "note": "Sendetermin steht noch nicht fest (i.d.R. Sky/DAZN)"
+        "note": "Konferenz auf DAZN"
+      },
+      "odds": {
+        "known": false
+      },
+      "prediction": {
+        "available": false
+      }
+    },
+    {
+      "id": "fd-565956",
+      "competition": "Bundesliga",
+      "competitionStage": "21. Spieltag",
+      "dateLocal": "2027-02-13",
+      "kickoff": "2027-02-13T18:30:00+01:00",
+      "kickoffKnown": true,
+      "status": "scheduled",
+      "minute": null,
+      "home": {
+        "name": "1. FC Köln",
+        "short": "KOE",
+        "crest": "https://crests.football-data.org/1.png",
+        "score": null
+      },
+      "away": {
+        "name": "Hamburger SV",
+        "short": "HSV",
+        "crest": "https://crests.football-data.org/7.png",
+        "score": null
+      },
+      "tv": {
+        "known": true,
+        "channels": [
+          "Sky"
+        ],
+        "free": false,
+        "note": null
+      },
+      "odds": {
+        "known": false
+      },
+      "prediction": {
+        "available": false
+      }
+    },
+    {
+      "id": "fd-565963",
+      "competition": "Bundesliga",
+      "competitionStage": "21. Spieltag",
+      "dateLocal": "2027-02-14",
+      "kickoff": "2027-02-14T15:30:00+01:00",
+      "kickoffKnown": true,
+      "status": "scheduled",
+      "minute": null,
+      "home": {
+        "name": "FC Augsburg",
+        "short": "FCA",
+        "crest": "https://crests.football-data.org/16.png",
+        "score": null
+      },
+      "away": {
+        "name": "SV Werder Bremen",
+        "short": "SVW",
+        "crest": "https://crests.football-data.org/12.png",
+        "score": null
+      },
+      "tv": {
+        "known": true,
+        "channels": [
+          "DAZN"
+        ],
+        "free": false,
+        "note": null
+      },
+      "odds": {
+        "known": false
+      },
+      "prediction": {
+        "available": false
+      }
+    },
+    {
+      "id": "fd-565962",
+      "competition": "Bundesliga",
+      "competitionStage": "21. Spieltag",
+      "dateLocal": "2027-02-14",
+      "kickoff": "2027-02-14T17:30:00+01:00",
+      "kickoffKnown": true,
+      "status": "scheduled",
+      "minute": null,
+      "home": {
+        "name": "SC Freiburg",
+        "short": "SCF",
+        "crest": "https://crests.football-data.org/17.png",
+        "score": null
+      },
+      "away": {
+        "name": "Eintracht Frankfurt",
+        "short": "SGE",
+        "crest": "https://crests.football-data.org/19.png",
+        "score": null
+      },
+      "tv": {
+        "known": true,
+        "channels": [
+          "DAZN"
+        ],
+        "free": false,
+        "note": null
       },
       "odds": {
         "known": false
@@ -4142,9 +4193,9 @@
       "id": "fd-565965",
       "competition": "Bundesliga",
       "competitionStage": "22. Spieltag",
-      "dateLocal": "2027-02-20",
-      "kickoff": "2027-02-20T01:00:00+01:00",
-      "kickoffKnown": false,
+      "dateLocal": "2027-02-19",
+      "kickoff": "2027-02-19T20:30:00+01:00",
+      "kickoffKnown": true,
       "status": "scheduled",
       "minute": null,
       "home": {
@@ -4160,10 +4211,12 @@
         "score": null
       },
       "tv": {
-        "known": false,
-        "channels": [],
+        "known": true,
+        "channels": [
+          "Sky"
+        ],
         "free": false,
-        "note": "Sendetermin steht noch nicht fest (i.d.R. Sky/DAZN)"
+        "note": null
       },
       "odds": {
         "known": false
@@ -4177,8 +4230,8 @@
       "competition": "Bundesliga",
       "competitionStage": "22. Spieltag",
       "dateLocal": "2027-02-20",
-      "kickoff": "2027-02-20T01:00:00+01:00",
-      "kickoffKnown": false,
+      "kickoff": "2027-02-20T15:30:00+01:00",
+      "kickoffKnown": true,
       "status": "scheduled",
       "minute": null,
       "home": {
@@ -4194,10 +4247,156 @@
         "score": null
       },
       "tv": {
-        "known": false,
-        "channels": [],
+        "known": true,
+        "channels": [
+          "Sky"
+        ],
         "free": false,
-        "note": "Sendetermin steht noch nicht fest (i.d.R. Sky/DAZN)"
+        "note": "Konferenz auf DAZN"
+      },
+      "odds": {
+        "known": false
+      },
+      "prediction": {
+        "available": false
+      }
+    },
+    {
+      "id": "fd-565968",
+      "competition": "Bundesliga",
+      "competitionStage": "22. Spieltag",
+      "dateLocal": "2027-02-20",
+      "kickoff": "2027-02-20T15:30:00+01:00",
+      "kickoffKnown": true,
+      "status": "scheduled",
+      "minute": null,
+      "home": {
+        "name": "SV Werder Bremen",
+        "short": "SVW",
+        "crest": "https://crests.football-data.org/12.png",
+        "score": null
+      },
+      "away": {
+        "name": "Borussia Dortmund",
+        "short": "BVB",
+        "crest": "https://crests.football-data.org/4.png",
+        "score": null
+      },
+      "tv": {
+        "known": true,
+        "channels": [
+          "Sky"
+        ],
+        "free": false,
+        "note": "Konferenz auf DAZN"
+      },
+      "odds": {
+        "known": false
+      },
+      "prediction": {
+        "available": false
+      }
+    },
+    {
+      "id": "fd-565972",
+      "competition": "Bundesliga",
+      "competitionStage": "22. Spieltag",
+      "dateLocal": "2027-02-20",
+      "kickoff": "2027-02-20T15:30:00+01:00",
+      "kickoffKnown": true,
+      "status": "scheduled",
+      "minute": null,
+      "home": {
+        "name": "FC Bayern München",
+        "short": "FCB",
+        "crest": "https://crests.football-data.org/5.png",
+        "score": null
+      },
+      "away": {
+        "name": "FC Augsburg",
+        "short": "FCA",
+        "crest": "https://crests.football-data.org/16.png",
+        "score": null
+      },
+      "tv": {
+        "known": true,
+        "channels": [
+          "Sky"
+        ],
+        "free": false,
+        "note": "Konferenz auf DAZN"
+      },
+      "odds": {
+        "known": false
+      },
+      "prediction": {
+        "available": false
+      }
+    },
+    {
+      "id": "fd-565973",
+      "competition": "Bundesliga",
+      "competitionStage": "22. Spieltag",
+      "dateLocal": "2027-02-20",
+      "kickoff": "2027-02-20T15:30:00+01:00",
+      "kickoffKnown": true,
+      "status": "scheduled",
+      "minute": null,
+      "home": {
+        "name": "SV 07 Elversberg",
+        "short": "ELV",
+        "crest": "https://crests.football-data.org/719.png",
+        "score": null
+      },
+      "away": {
+        "name": "1. FC Union Berlin",
+        "short": "UNB",
+        "crest": "https://crests.football-data.org/28.png",
+        "score": null
+      },
+      "tv": {
+        "known": true,
+        "channels": [
+          "Sky"
+        ],
+        "free": false,
+        "note": "Konferenz auf DAZN"
+      },
+      "odds": {
+        "known": false
+      },
+      "prediction": {
+        "available": false
+      }
+    },
+    {
+      "id": "fd-565971",
+      "competition": "Bundesliga",
+      "competitionStage": "22. Spieltag",
+      "dateLocal": "2027-02-20",
+      "kickoff": "2027-02-20T18:30:00+01:00",
+      "kickoffKnown": true,
+      "status": "scheduled",
+      "minute": null,
+      "home": {
+        "name": "Eintracht Frankfurt",
+        "short": "SGE",
+        "crest": "https://crests.football-data.org/19.png",
+        "score": null
+      },
+      "away": {
+        "name": "RB Leipzig",
+        "short": "RBL",
+        "crest": "https://crests.football-data.org/721.png",
+        "score": null
+      },
+      "tv": {
+        "known": true,
+        "channels": [
+          "Sky"
+        ],
+        "free": false,
+        "note": null
       },
       "odds": {
         "known": false
@@ -4210,9 +4409,9 @@
       "id": "fd-565967",
       "competition": "Bundesliga",
       "competitionStage": "22. Spieltag",
-      "dateLocal": "2027-02-20",
-      "kickoff": "2027-02-20T01:00:00+01:00",
-      "kickoffKnown": false,
+      "dateLocal": "2027-02-21",
+      "kickoff": "2027-02-21T15:30:00+01:00",
+      "kickoffKnown": true,
       "status": "scheduled",
       "minute": null,
       "home": {
@@ -4228,44 +4427,12 @@
         "score": null
       },
       "tv": {
-        "known": false,
-        "channels": [],
+        "known": true,
+        "channels": [
+          "DAZN"
+        ],
         "free": false,
-        "note": "Sendetermin steht noch nicht fest (i.d.R. Sky/DAZN)"
-      },
-      "odds": {
-        "known": false
-      },
-      "prediction": {
-        "available": false
-      }
-    },
-    {
-      "id": "fd-565968",
-      "competition": "Bundesliga",
-      "competitionStage": "22. Spieltag",
-      "dateLocal": "2027-02-20",
-      "kickoff": "2027-02-20T01:00:00+01:00",
-      "kickoffKnown": false,
-      "status": "scheduled",
-      "minute": null,
-      "home": {
-        "name": "SV Werder Bremen",
-        "short": "SVW",
-        "crest": "https://crests.football-data.org/12.png",
-        "score": null
-      },
-      "away": {
-        "name": "Borussia Dortmund",
-        "short": "BVB",
-        "crest": "https://crests.football-data.org/4.png",
-        "score": null
-      },
-      "tv": {
-        "known": false,
-        "channels": [],
-        "free": false,
-        "note": "Sendetermin steht noch nicht fest (i.d.R. Sky/DAZN)"
+        "note": null
       },
       "odds": {
         "known": false
@@ -4278,9 +4445,9 @@
       "id": "fd-565969",
       "competition": "Bundesliga",
       "competitionStage": "22. Spieltag",
-      "dateLocal": "2027-02-20",
-      "kickoff": "2027-02-20T01:00:00+01:00",
-      "kickoffKnown": false,
+      "dateLocal": "2027-02-21",
+      "kickoff": "2027-02-21T17:30:00+01:00",
+      "kickoffKnown": true,
       "status": "scheduled",
       "minute": null,
       "home": {
@@ -4296,10 +4463,12 @@
         "score": null
       },
       "tv": {
-        "known": false,
-        "channels": [],
+        "known": true,
+        "channels": [
+          "DAZN"
+        ],
         "free": false,
-        "note": "Sendetermin steht noch nicht fest (i.d.R. Sky/DAZN)"
+        "note": null
       },
       "odds": {
         "known": false
@@ -4312,9 +4481,9 @@
       "id": "fd-565970",
       "competition": "Bundesliga",
       "competitionStage": "22. Spieltag",
-      "dateLocal": "2027-02-20",
-      "kickoff": "2027-02-20T01:00:00+01:00",
-      "kickoffKnown": false,
+      "dateLocal": "2027-02-21",
+      "kickoff": "2027-02-21T19:30:00+01:00",
+      "kickoffKnown": true,
       "status": "scheduled",
       "minute": null,
       "home": {
@@ -4330,112 +4499,12 @@
         "score": null
       },
       "tv": {
-        "known": false,
-        "channels": [],
+        "known": true,
+        "channels": [
+          "DAZN"
+        ],
         "free": false,
-        "note": "Sendetermin steht noch nicht fest (i.d.R. Sky/DAZN)"
-      },
-      "odds": {
-        "known": false
-      },
-      "prediction": {
-        "available": false
-      }
-    },
-    {
-      "id": "fd-565971",
-      "competition": "Bundesliga",
-      "competitionStage": "22. Spieltag",
-      "dateLocal": "2027-02-20",
-      "kickoff": "2027-02-20T01:00:00+01:00",
-      "kickoffKnown": false,
-      "status": "scheduled",
-      "minute": null,
-      "home": {
-        "name": "Eintracht Frankfurt",
-        "short": "SGE",
-        "crest": "https://crests.football-data.org/19.png",
-        "score": null
-      },
-      "away": {
-        "name": "RB Leipzig",
-        "short": "RBL",
-        "crest": "https://crests.football-data.org/721.png",
-        "score": null
-      },
-      "tv": {
-        "known": false,
-        "channels": [],
-        "free": false,
-        "note": "Sendetermin steht noch nicht fest (i.d.R. Sky/DAZN)"
-      },
-      "odds": {
-        "known": false
-      },
-      "prediction": {
-        "available": false
-      }
-    },
-    {
-      "id": "fd-565972",
-      "competition": "Bundesliga",
-      "competitionStage": "22. Spieltag",
-      "dateLocal": "2027-02-20",
-      "kickoff": "2027-02-20T01:00:00+01:00",
-      "kickoffKnown": false,
-      "status": "scheduled",
-      "minute": null,
-      "home": {
-        "name": "FC Bayern München",
-        "short": "FCB",
-        "crest": "https://crests.football-data.org/5.png",
-        "score": null
-      },
-      "away": {
-        "name": "FC Augsburg",
-        "short": "FCA",
-        "crest": "https://crests.football-data.org/16.png",
-        "score": null
-      },
-      "tv": {
-        "known": false,
-        "channels": [],
-        "free": false,
-        "note": "Sendetermin steht noch nicht fest (i.d.R. Sky/DAZN)"
-      },
-      "odds": {
-        "known": false
-      },
-      "prediction": {
-        "available": false
-      }
-    },
-    {
-      "id": "fd-565973",
-      "competition": "Bundesliga",
-      "competitionStage": "22. Spieltag",
-      "dateLocal": "2027-02-20",
-      "kickoff": "2027-02-20T01:00:00+01:00",
-      "kickoffKnown": false,
-      "status": "scheduled",
-      "minute": null,
-      "home": {
-        "name": "SV 07 Elversberg",
-        "short": "ELV",
-        "crest": "https://crests.football-data.org/719.png",
-        "score": null
-      },
-      "away": {
-        "name": "1. FC Union Berlin",
-        "short": "UNB",
-        "crest": "https://crests.football-data.org/28.png",
-        "score": null
-      },
-      "tv": {
-        "known": false,
-        "channels": [],
-        "free": false,
-        "note": "Sendetermin steht noch nicht fest (i.d.R. Sky/DAZN)"
+        "note": null
       },
       "odds": {
         "known": false
