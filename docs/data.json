@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T03:56:25.574217+00:00",
+  "generatedAt": "2026-12-19T11:31:11.056802+00:00",
   "timezone": "Europe/Berlin",
   "isSample": false,
   "favoriteTeams": [
@@ -185,8 +185,8 @@
       },
       "prediction": {
         "available": true,
-        "outcome": "Sieg 1. FSV Mainz 05",
-        "scoreline": "1:0",
+        "outcome": "Sieg Mainz 05",
+        "scoreline": "2:1",
         "confidence": 0.55,
         "probs": {
           "home": 0.55,
@@ -194,12 +194,12 @@
           "away": 0.2
         },
         "reasons": [
-          "Mainz mit Heimvorteil und leichter Formvorteil",
-          "Köln schwächelt auswärts und hat Probleme in der Offensive",
-          "Beide Teams sind im unteren Tabellendrittel und kämpfen um Punkte, was zu einem knappen Spiel führt"
+          "Mainz mit starker Heimform",
+          "Köln kämpft auswärts",
+          "Tabellarische Situation spricht für Mainz"
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-18T12:00:26.263354+00:00"
+        "generatedAt": "2026-12-19T11:31:10.056422+00:00"
       }
     },
     {
