@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T11:31:11.056802+00:00",
+  "generatedAt": "2026-12-19T16:33:31.279996+00:00",
   "timezone": "Europe/Berlin",
   "isSample": false,
   "favoriteTeams": [
@@ -51,19 +51,19 @@
       "dateLocal": "2026-12-19",
       "kickoff": "2026-12-19T15:30:00+01:00",
       "kickoffKnown": true,
-      "status": "scheduled",
+      "status": "finished",
       "minute": null,
       "home": {
         "name": "SV 07 Elversberg",
         "short": "ELV",
         "crest": "https://crests.football-data.org/719.png",
-        "score": null
+        "score": 1
       },
       "away": {
         "name": "Hamburger SV",
         "short": "HSV",
         "crest": "https://crests.football-data.org/7.png",
-        "score": null
+        "score": 1
       },
       "tv": {
         "known": true,
@@ -79,22 +79,7 @@
         "known": false
       },
       "prediction": {
-        "available": true,
-        "outcome": "Sieg Hamburger SV",
-        "scoreline": "1:2",
-        "confidence": 0.4,
-        "probs": {
-          "home": 0.3,
-          "draw": 0.3,
-          "away": 0.4
-        },
-        "reasons": [
-          "Elversberg mit schwacher Heimbilanz",
-          "HSV in besserer Verfassung",
-          "HSV hat mehr Qualität im Kader"
-        ],
-        "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-18T17:38:42.821263+00:00"
+        "available": false
       }
     },
     {
@@ -104,19 +89,19 @@
       "dateLocal": "2026-12-19",
       "kickoff": "2026-12-19T15:30:00+01:00",
       "kickoffKnown": true,
-      "status": "scheduled",
+      "status": "finished",
       "minute": null,
       "home": {
         "name": "Bayer 04 Leverkusen",
         "short": "B04",
         "crest": "https://crests.football-data.org/3.png",
-        "score": null
+        "score": 4
       },
       "away": {
         "name": "Eintracht Frankfurt",
         "short": "SGE",
         "crest": "https://crests.football-data.org/19.png",
-        "score": null
+        "score": 1
       },
       "tv": {
         "known": true,
@@ -131,22 +116,7 @@
         "known": false
       },
       "prediction": {
-        "available": true,
-        "outcome": "Sieg Bayer 04 Leverkusen",
-        "scoreline": "3:1",
-        "confidence": 0.65,
-        "probs": {
-          "home": 0.65,
-          "draw": 0.2,
-          "away": 0.15
-        },
-        "reasons": [
-          "Leverkusen ist in überragender Form und ungeschlagen.",
-          "Frankfurt hat zuletzt schwankende Leistungen gezeigt.",
-          "Leverkusen hat einen starken Heimvorteil und eine offensive Dominanz."
-        ],
-        "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-18T17:38:44.391841+00:00"
+        "available": false
       }
     },
     {
@@ -156,19 +126,19 @@
       "dateLocal": "2026-12-19",
       "kickoff": "2026-12-19T15:30:00+01:00",
       "kickoffKnown": true,
-      "status": "scheduled",
+      "status": "finished",
       "minute": null,
       "home": {
         "name": "1. FSV Mainz 05",
         "short": "M05",
         "crest": "https://crests.football-data.org/15.png",
-        "score": null
+        "score": 2
       },
       "away": {
         "name": "1. FC Köln",
         "short": "KOE",
         "crest": "https://crests.football-data.org/1.png",
-        "score": null
+        "score": 2
       },
       "tv": {
         "known": true,
@@ -184,22 +154,7 @@
         "known": false
       },
       "prediction": {
-        "available": true,
-        "outcome": "Sieg Mainz 05",
-        "scoreline": "2:1",
-        "confidence": 0.55,
-        "probs": {
-          "home": 0.55,
-          "draw": 0.25,
-          "away": 0.2
-        },
-        "reasons": [
-          "Mainz mit starker Heimform",
-          "Köln kämpft auswärts",
-          "Tabellarische Situation spricht für Mainz"
-        ],
-        "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-19T11:31:10.056422+00:00"
+        "available": false
       }
     },
     {
@@ -209,19 +164,19 @@
       "dateLocal": "2026-12-19",
       "kickoff": "2026-12-19T15:30:00+01:00",
       "kickoffKnown": true,
-      "status": "scheduled",
+      "status": "finished",
       "minute": null,
       "home": {
         "name": "FC Augsburg",
         "short": "FCA",
         "crest": "https://crests.football-data.org/16.png",
-        "score": null
+        "score": 3
       },
       "away": {
         "name": "SC Paderborn 07",
         "short": "SCP",
         "crest": "https://crests.football-data.org/29.png",
-        "score": null
+        "score": 2
       },
       "tv": {
         "known": true,
@@ -237,22 +192,7 @@
         "known": false
       },
       "prediction": {
-        "available": true,
-        "outcome": "Sieg FC Augsburg",
-        "scoreline": "2:0",
-        "confidence": 0.6,
-        "probs": {
-          "home": 0.6,
-          "draw": 0.25,
-          "away": 0.15
-        },
-        "reasons": [
-          "Augsburg mit starker Heimform und Tabellenmittelfeld",
-          "Paderborn schwache Auswärtsbilanz und Abstiegskampf",
-          "Augsburgs Defensive stabil, Paderborns Offensive harmlos"
-        ],
-        "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-18T17:38:46.016967+00:00"
+        "available": false
       }
     },
     {
@@ -291,19 +231,19 @@
         "available": true,
         "outcome": "Sieg RB Leipzig",
         "scoreline": "2:1",
-        "confidence": 0.55,
+        "confidence": 0.5,
         "probs": {
-          "home": 0.55,
-          "draw": 0.25,
+          "home": 0.5,
+          "draw": 0.3,
           "away": 0.2
         },
         "reasons": [
           "RB Leipzig hat eine starke Heimform",
-          "Borussia Dortmund fehlt es an Konstanz in der Fremde",
-          "Leipzig hat die bessere Tabellensituation"
+          "Borussia Dortmund zuletzt auswärts anfällig",
+          "RB Leipzig hat die bessere Tabellensituation"
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-18T17:38:47.621646+00:00"
+        "generatedAt": "2026-12-19T16:33:25.397868+00:00"
       }
     },
     {
@@ -351,12 +291,12 @@
           "away": 0.2
         },
         "reasons": [
-          "Freiburg heimstark, aber unkonstant",
-          "Stuttgart in guter Form, aber auswärts schwächer",
-          "Beide Teams defensiv stabil"
+          "Freiburg heimstark, aber Stuttgart in guter Form",
+          "Beide Teams defensiv stabil",
+          "Direkter Vergleich oft ausgeglichen"
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-18T17:38:49.275714+00:00"
+        "generatedAt": "2026-12-19T16:33:26.974823+00:00"
       }
     },
     {
@@ -395,21 +335,21 @@
       },
       "prediction": {
         "available": true,
-        "outcome": "Sieg Heim",
-        "scoreline": "2:1",
-        "confidence": 0.5,
+        "outcome": "Unentschieden",
+        "scoreline": "1:1",
+        "confidence": 0.4,
         "probs": {
-          "home": 0.5,
-          "draw": 0.3,
+          "home": 0.4,
+          "draw": 0.4,
           "away": 0.2
         },
         "reasons": [
-          "Union Berlin mit starker Heimform in dieser Saison",
-          "Hoffenheim zuletzt auswärts anfällig",
-          "Beide Teams kämpfen um Europa-Plätze, was für Spannung sorgt"
+          "Union zuletzt formschwach",
+          "Hoffenheim auswärts stabil",
+          "Beide Teams defensivstark"
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-18T17:38:50.899105+00:00"
+        "generatedAt": "2026-12-19T16:33:28.551115+00:00"
       }
     },
     {
@@ -458,11 +398,11 @@
         },
         "reasons": [
           "Schalke mit Heimvorteil, aber schwankender Form",
-          "Gladbach auswärts oft defensivstark",
-          "Beide Teams im Tabellenkeller unter Druck"
+          "Gladbach defensiv stabil, aber offensiv limitiert",
+          "Beide Teams kämpfen um Punkte, Ergebnis offen"
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-18T17:38:52.486765+00:00"
+        "generatedAt": "2026-12-19T16:33:30.279666+00:00"
       }
     },
     {
