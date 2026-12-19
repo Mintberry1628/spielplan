@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T16:33:31.279996+00:00",
+  "generatedAt": "2026-12-19T20:54:13.057566+00:00",
   "timezone": "Europe/Berlin",
   "isSample": false,
   "favoriteTeams": [
@@ -51,19 +51,19 @@
       "dateLocal": "2026-12-19",
       "kickoff": "2026-12-19T15:30:00+01:00",
       "kickoffKnown": true,
-      "status": "finished",
+      "status": "scheduled",
       "minute": null,
       "home": {
         "name": "SV 07 Elversberg",
         "short": "ELV",
         "crest": "https://crests.football-data.org/719.png",
-        "score": 1
+        "score": null
       },
       "away": {
         "name": "Hamburger SV",
         "short": "HSV",
         "crest": "https://crests.football-data.org/7.png",
-        "score": 1
+        "score": null
       },
       "tv": {
         "known": true,
@@ -79,7 +79,22 @@
         "known": false
       },
       "prediction": {
-        "available": false
+        "available": true,
+        "outcome": "Sieg Hamburger SV",
+        "scoreline": "1:2",
+        "confidence": 0.4,
+        "probs": {
+          "home": 0.3,
+          "draw": 0.3,
+          "away": 0.4
+        },
+        "reasons": [
+          "Elversberg mit schwacher Form in den letzten Spielen",
+          "HSV zeigt sich auswärtsstark und offensiv gefährlich",
+          "Tabellarisch liegt der HSV deutlich vor Elversberg"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generatedAt": "2026-12-19T20:54:07.310025+00:00"
       }
     },
     {
@@ -89,19 +104,19 @@
       "dateLocal": "2026-12-19",
       "kickoff": "2026-12-19T15:30:00+01:00",
       "kickoffKnown": true,
-      "status": "finished",
+      "status": "scheduled",
       "minute": null,
       "home": {
         "name": "Bayer 04 Leverkusen",
         "short": "B04",
         "crest": "https://crests.football-data.org/3.png",
-        "score": 4
+        "score": null
       },
       "away": {
         "name": "Eintracht Frankfurt",
         "short": "SGE",
         "crest": "https://crests.football-data.org/19.png",
-        "score": 1
+        "score": null
       },
       "tv": {
         "known": true,
@@ -116,7 +131,22 @@
         "known": false
       },
       "prediction": {
-        "available": false
+        "available": true,
+        "outcome": "Sieg Bayer 04 Leverkusen",
+        "scoreline": "3:1",
+        "confidence": 0.65,
+        "probs": {
+          "home": 0.65,
+          "draw": 0.2,
+          "away": 0.15
+        },
+        "reasons": [
+          "Leverkusen in starker Form und ungeschlagen",
+          "Frankfurt mit Auswärtsschwäche und Verletzungssorgen",
+          "Leverkusen hat Heimvorteil und höhere Tabellenposition"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generatedAt": "2026-12-19T20:54:08.950224+00:00"
       }
     },
     {
@@ -126,19 +156,19 @@
       "dateLocal": "2026-12-19",
       "kickoff": "2026-12-19T15:30:00+01:00",
       "kickoffKnown": true,
-      "status": "finished",
+      "status": "scheduled",
       "minute": null,
       "home": {
         "name": "1. FSV Mainz 05",
         "short": "M05",
         "crest": "https://crests.football-data.org/15.png",
-        "score": 2
+        "score": null
       },
       "away": {
         "name": "1. FC Köln",
         "short": "KOE",
         "crest": "https://crests.football-data.org/1.png",
-        "score": 2
+        "score": null
       },
       "tv": {
         "known": true,
@@ -154,7 +184,22 @@
         "known": false
       },
       "prediction": {
-        "available": false
+        "available": true,
+        "outcome": "Sieg Mainz 05",
+        "scoreline": "2:1",
+        "confidence": 0.55,
+        "probs": {
+          "home": 0.55,
+          "draw": 0.25,
+          "away": 0.2
+        },
+        "reasons": [
+          "Mainz mit starker Heimform",
+          "Kölns Auswärtsschwäche",
+          "Direkter Vergleich spricht für Mainz"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generatedAt": "2026-12-19T20:54:10.489605+00:00"
       }
     },
     {
@@ -164,19 +209,19 @@
       "dateLocal": "2026-12-19",
       "kickoff": "2026-12-19T15:30:00+01:00",
       "kickoffKnown": true,
-      "status": "finished",
+      "status": "scheduled",
       "minute": null,
       "home": {
         "name": "FC Augsburg",
         "short": "FCA",
         "crest": "https://crests.football-data.org/16.png",
-        "score": 3
+        "score": null
       },
       "away": {
         "name": "SC Paderborn 07",
         "short": "SCP",
         "crest": "https://crests.football-data.org/29.png",
-        "score": 2
+        "score": null
       },
       "tv": {
         "known": true,
@@ -192,7 +237,22 @@
         "known": false
       },
       "prediction": {
-        "available": false
+        "available": true,
+        "outcome": "Sieg FC Augsburg",
+        "scoreline": "2:0",
+        "confidence": 0.6,
+        "probs": {
+          "home": 0.6,
+          "draw": 0.25,
+          "away": 0.15
+        },
+        "reasons": [
+          "Augsburg mit starker Heimbilanz",
+          "Paderborn schwache Auswärtsform",
+          "Augsburg im Aufwind, Paderborn im Abwind"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generatedAt": "2026-12-19T20:54:12.057181+00:00"
       }
     },
     {
