@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T21:45:13.867504+00:00",
+  "generatedAt": "2026-12-30T05:01:16.540363+00:00",
   "timezone": "Europe/Berlin",
   "isSample": false,
   "favoriteTeams": [
@@ -32,9 +32,10 @@
       "tv": {
         "known": true,
         "channels": [
+          "Sat.1",
           "Sky"
         ],
-        "free": false,
+        "free": true,
         "note": null
       },
       "odds": {
