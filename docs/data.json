@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T21:12:43.118055+00:00",
+  "generatedAt": "2027-01-01T05:28:55.910676+00:00",
   "timezone": "Europe/Berlin",
   "isSample": false,
   "favoriteTeams": [
@@ -52,12 +52,12 @@
           "away": 0.1
         },
         "reasons": [
-          "Dortmund in starker Form und heimstark",
-          "Mainz mit Auswärtsschwächen",
-          "Qualitätsunterschied im Kader"
+          "Dortmund hat Heimvorteil und starke Offensive",
+          "Mainz in schwacher Verfassung auswärts",
+          "Dortmunds Form spricht für sich"
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2026-12-31T05:05:30.594167+00:00"
+        "generatedAt": "2027-01-01T05:28:45.457850+00:00"
       }
     },
     {
@@ -95,7 +95,22 @@
         "known": false
       },
       "prediction": {
-        "available": false
+        "available": true,
+        "outcome": "Sieg VfB Stuttgart",
+        "scoreline": "2:1",
+        "confidence": 0.6,
+        "probs": {
+          "home": 0.6,
+          "draw": 0.25,
+          "away": 0.15
+        },
+        "reasons": [
+          "Stuttgart in starker Form und heimstark",
+          "Augsburg kämpft auswärts und hat Personalsorgen",
+          "Direkter Vergleich spricht leicht für Stuttgart"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generatedAt": "2027-01-01T05:28:46.959179+00:00"
       }
     },
     {
@@ -133,7 +148,22 @@
         "known": false
       },
       "prediction": {
-        "available": false
+        "available": true,
+        "outcome": "Unentschieden",
+        "scoreline": "1:1",
+        "confidence": 0.4,
+        "probs": {
+          "home": 0.4,
+          "draw": 0.4,
+          "away": 0.2
+        },
+        "reasons": [
+          "Köln zuletzt heimstark",
+          "Freiburg defensiv stabil",
+          "Beide Teams im Tabellenmittelfeld ohne klaren Vorteil"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generatedAt": "2027-01-01T05:28:48.498710+00:00"
       }
     },
     {
@@ -171,7 +201,22 @@
         "known": false
       },
       "prediction": {
-        "available": false
+        "available": true,
+        "outcome": "Sieg Eintracht Frankfurt",
+        "scoreline": "2:1",
+        "confidence": 0.6,
+        "probs": {
+          "home": 0.6,
+          "draw": 0.25,
+          "away": 0.15
+        },
+        "reasons": [
+          "Frankfurt ist heimstark und in guter Form.",
+          "Schalke hat auswärts Probleme und eine schwache Bilanz.",
+          "Frankfurts Tabellensituation gibt mehr Sicherheit."
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generatedAt": "2027-01-01T05:28:50.045488+00:00"
       }
     },
     {
@@ -209,7 +254,22 @@
         "known": false
       },
       "prediction": {
-        "available": false
+        "available": true,
+        "outcome": "Sieg TSG 1899 Hoffenheim",
+        "scoreline": "2:0",
+        "confidence": 0.7,
+        "probs": {
+          "home": 0.7,
+          "draw": 0.2,
+          "away": 0.1
+        },
+        "reasons": [
+          "Hoffenheim ist deutlich stärker besetzt und hat Heimvorteil",
+          "Elversberg zeigt auswärts zu wenig Durchschlagskraft",
+          "Hoffenheim ist in guter Form und will Anschluss an Europa halten"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generatedAt": "2027-01-01T05:28:51.518979+00:00"
       }
     },
     {
@@ -247,7 +307,22 @@
         "known": false
       },
       "prediction": {
-        "available": false
+        "available": true,
+        "outcome": "Sieg RB Leipzig",
+        "scoreline": "1:3",
+        "confidence": 0.6,
+        "probs": {
+          "home": 0.15,
+          "draw": 0.25,
+          "away": 0.6
+        },
+        "reasons": [
+          "RB Leipzig ist klarer Favorit aufgrund der deutlich besseren Kaderqualität und aktuellen Form.",
+          "SC Paderborn hat Heimvorteil, aber die Auswärtsstärke von Leipzig ist beachtlich.",
+          "Leipzig benötigt Punkte im Titelkampf, Paderborn kämpft gegen den Abstieg, was zu unterschiedlicher Motivation führen kann."
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generatedAt": "2027-01-01T05:28:53.229592+00:00"
       }
     },
     {
@@ -283,7 +358,22 @@
         "known": false
       },
       "prediction": {
-        "available": false
+        "available": true,
+        "outcome": "Sieg FC Bayern München",
+        "scoreline": "1:3",
+        "confidence": 0.6,
+        "probs": {
+          "home": 0.15,
+          "draw": 0.25,
+          "away": 0.6
+        },
+        "reasons": [
+          "Bayern München ist deutlich stärker besetzt und in besserer Form.",
+          "Mönchengladbach hat zuletzt schwankende Leistungen gezeigt.",
+          "Die Auswärtsbilanz von Bayern ist stark, trotz Heimvorteil für Gladbach."
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generatedAt": "2027-01-01T05:28:54.910385+00:00"
       }
     },
     {
@@ -310,7 +400,8 @@
       "tv": {
         "known": true,
         "channels": [
-          "DAZN"
+          "DAZN",
+          "Sky"
         ],
         "free": false,
         "note": null
@@ -346,7 +437,8 @@
       "tv": {
         "known": true,
         "channels": [
-          "DAZN"
+          "DAZN",
+          "Sky"
         ],
         "free": false,
         "note": null
