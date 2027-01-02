@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T21:35:40.789929+00:00",
+  "generatedAt": "2027-01-02T04:56:02.216351+00:00",
   "timezone": "Europe/Berlin",
   "isSample": false,
   "favoriteTeams": [
@@ -52,12 +52,12 @@
           "away": 0.1
         },
         "reasons": [
-          "Dortmund hat Heimvorteil und starke Offensive",
+          "Dortmund mit starker Heimbilanz",
           "Mainz in schwacher Verfassung auswärts",
-          "Dortmunds Form spricht für sich"
+          "Dortmunds Offensive übertrifft Mainzer Defensive"
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2027-01-01T05:28:45.457850+00:00"
+        "generatedAt": "2027-01-02T04:55:49.016262+00:00"
       }
     },
     {
@@ -97,7 +97,7 @@
       "prediction": {
         "available": true,
         "outcome": "Sieg VfB Stuttgart",
-        "scoreline": "2:1",
+        "scoreline": "2:0",
         "confidence": 0.6,
         "probs": {
           "home": 0.6,
@@ -106,11 +106,11 @@
         },
         "reasons": [
           "Stuttgart in starker Form und heimstark",
-          "Augsburg kämpft auswärts und hat Personalsorgen",
-          "Direkter Vergleich spricht leicht für Stuttgart"
+          "Augsburg mit Problemen in der Offensive",
+          "Stuttgarts höhere individuelle Qualität"
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2027-01-01T05:28:46.959179+00:00"
+        "generatedAt": "2027-01-02T04:55:50.520068+00:00"
       }
     },
     {
@@ -160,10 +160,10 @@
         "reasons": [
           "Köln zuletzt heimstark",
           "Freiburg defensiv stabil",
-          "Beide Teams im Tabellenmittelfeld ohne klaren Vorteil"
+          "Beide Teams im Mittelfeld der Tabelle mit ähnlichen Zielen"
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2027-01-01T05:28:48.498710+00:00"
+        "generatedAt": "2027-01-02T04:55:51.975585+00:00"
       }
     },
     {
@@ -209,12 +209,12 @@
           "away": 0.15
         },
         "reasons": [
-          "Frankfurt ist heimstark und in guter Form.",
-          "Schalke hat auswärts Probleme und eine schwache Bilanz.",
-          "Frankfurts Tabellensituation gibt mehr Sicherheit."
+          "Frankfurt mit starker Heimform und breiterem Kader",
+          "Schalke kämpft auswärts und hat Personalsorgen",
+          "Frankfurt hat die bessere Tabellensituation und mehr Konstanz"
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2027-01-01T05:28:50.045488+00:00"
+        "generatedAt": "2027-01-02T04:55:53.491048+00:00"
       }
     },
     {
@@ -262,12 +262,12 @@
           "away": 0.1
         },
         "reasons": [
-          "Hoffenheim ist deutlich stärker besetzt und hat Heimvorteil",
-          "Elversberg zeigt auswärts zu wenig Durchschlagskraft",
-          "Hoffenheim ist in guter Form und will Anschluss an Europa halten"
+          "Hoffenheim ist klarer Favorit aufgrund der deutlich besseren Tabellenposition und Form.",
+          "Elversberg zeigt auswärts große Schwächen und hat Probleme im Abschluss.",
+          "Der Heimvorteil spricht klar für Hoffenheim, das zu Hause eine solide Bilanz aufweist."
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2027-01-01T05:28:51.518979+00:00"
+        "generatedAt": "2027-01-02T04:55:55.134544+00:00"
       }
     },
     {
@@ -315,12 +315,12 @@
           "away": 0.6
         },
         "reasons": [
-          "RB Leipzig ist klarer Favorit aufgrund der deutlich besseren Kaderqualität und aktuellen Form.",
-          "SC Paderborn hat Heimvorteil, aber die Auswärtsstärke von Leipzig ist beachtlich.",
-          "Leipzig benötigt Punkte im Titelkampf, Paderborn kämpft gegen den Abstieg, was zu unterschiedlicher Motivation führen kann."
+          "RB Leipzig in besserer Form",
+          "SC Paderborn mit vielen Verletzten",
+          "RB Leipzig hat die höhere individuelle Qualität"
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2027-01-01T05:28:53.229592+00:00"
+        "generatedAt": "2027-01-02T04:55:56.591602+00:00"
       }
     },
     {
@@ -366,12 +366,12 @@
           "away": 0.6
         },
         "reasons": [
-          "Bayern München ist deutlich stärker besetzt und in besserer Form.",
-          "Mönchengladbach hat zuletzt schwankende Leistungen gezeigt.",
-          "Die Auswärtsbilanz von Bayern ist stark, trotz Heimvorteil für Gladbach."
+          "Bayern mit klarer Dominanz in den direkten Duellen",
+          "Gladbachs Form zuletzt inkonsistent",
+          "Bayern hat die höhere individuelle Qualität und Erfahrung"
         ],
         "model": "gemini-2.5-flash-lite",
-        "generatedAt": "2027-01-01T05:28:54.910385+00:00"
+        "generatedAt": "2027-01-02T04:55:58.168347+00:00"
       }
     },
     {
@@ -408,7 +408,22 @@
         "known": false
       },
       "prediction": {
-        "available": false
+        "available": true,
+        "outcome": "Sieg Werder Bremen",
+        "scoreline": "2:1",
+        "confidence": 0.55,
+        "probs": {
+          "home": 0.55,
+          "draw": 0.25,
+          "away": 0.2
+        },
+        "reasons": [
+          "Werder Bremen zuletzt formstark im heimischen Stadion",
+          "Union Berlin mit Auswärtsschwächen und vielen Verletzten",
+          "Werder Bremen hat die höhere Motivation aufgrund der Tabellensituation"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generatedAt": "2027-01-02T04:55:59.689868+00:00"
       }
     },
     {
@@ -445,7 +460,22 @@
         "known": false
       },
       "prediction": {
-        "available": false
+        "available": true,
+        "outcome": "Sieg Bayer 04 Leverkusen",
+        "scoreline": "1:2",
+        "confidence": 0.4,
+        "probs": {
+          "home": 0.3,
+          "draw": 0.3,
+          "away": 0.4
+        },
+        "reasons": [
+          "HSV mit schwankender Form",
+          "Leverkusen konstant stark in der Rückrunde",
+          "Leverkusen hat die bessere Offensive"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generatedAt": "2027-01-02T04:56:01.216012+00:00"
       }
     },
     {
